@@ -11,6 +11,8 @@ import { STUDIO_T, APPS } from './studio.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPSTR = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/app_strings.json'), 'utf8'));
 const SITE = 'https://digidaga-apps.github.io';
+// Google Search Console ownership check: only the studio root (index.html) needs it.
+const GOOGLE_VERIFY = '_z3Pok1uV_3z_Iuw-fsvqXsyEW5w7mO15_mXhzZbYLs';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, code) => s.replace(/\{(\w+)\}/g, (_, k) => { const v = APPSTR[code][k]; if (v == null) throw new Error(`${code}: no app string ${k}`); return v; });
 const mail = `<a class="mail" href="mailto:${EMAIL}" dir="ltr">${EMAIL}</a>`;
@@ -139,7 +141,7 @@ ${P.studio ? studioFooter(st) : appFooter(t, st)}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(en.title)}</title>
 <meta name="description" content="${esc(en.desc)}">
-<link rel="canonical" href="${SITE}/${P.file.replace(/index\.html$/, '')}">
+${P.studio ? `<meta name="google-site-verification" content="${GOOGLE_VERIFY}" />\n` : ''}<link rel="canonical" href="${SITE}/${P.file.replace(/index\.html$/, '')}">
 <link rel="icon" href="${up}assets/favicon-64.png" type="image/png">
 <meta name="theme-color" content="#3aa6ee">
 <link rel="stylesheet" href="${up}assets/site.css">
