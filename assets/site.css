@@ -88,3 +88,19 @@ p { margin: 0 0 .8em; }
   .shots img { border-radius: 12px; }
   .nav { order: 3; flex-basis: 100%; }
 }
+
+/* studio home: eyebrow, apps grid (one card per app, plus a quiet "more on the way" tile) */
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-weight: 800; font-size: 13px; color: #fff7d6; margin-bottom: .6em; }
+.apps-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.apps-grid .app-card { align-items: flex-start; }
+.app-card .cat { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--sky-d); margin-bottom: .3em; }
+.more-soon { justify-content: center; flex-direction: column; text-align: center; border-style: dashed; box-shadow: none; color: var(--muted); min-height: 160px; }
+.more-soon .plus { font-size: 34px; line-height: 1; opacity: .6; }
+.more-soon p { margin: 6px 0 0; }
+
+/* app pages: a quiet back link to the studio, then the app's own brand + sub-navigation */
+.back { color: #fff; opacity: .85; text-decoration: none; font-weight: 650; font-size: 14px; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.16); }
+.back:hover { opacity: 1; background: rgba(255,255,255,.26); }
+.brand-icon { width: 34px; height: 34px; border-radius: 10px; box-shadow: 0 2px 4px rgba(0,0,0,.18); }
+@media (max-width: 640px) { .apps-grid { grid-template-columns: 1fr; } .back { order: -1; } }
+[dir="rtl"] .back .arr { transform: none; }   /* ‹ is a mirrored character: RTL already shows it as › */

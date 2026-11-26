@@ -6,6 +6,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { T, LANGS, EMAIL, STUDIO, UPDATED, LEARN_ORDER, LEARN_ICON } from './content.mjs';
+import { STUDIO_T, APPS } from './studio.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPSTR = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/app_strings.json'), 'utf8'));
@@ -14,38 +15,54 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const fill = (s, code) => s.replace(/\{(\w+)\}/g, (_, k) => { const v = APPSTR[code][k]; if (v == null) throw new Error(`${code}: no app string ${k}`); return v; });
 const mail = `<a class="mail" href="mailto:${EMAIL}" dir="ltr">${EMAIL}</a>`;
 
-// page: 'home' | 'app' | 'privacy' | 'support'; up: '' at the root, '../' inside cryptex-vault/
-function header(t, page, up, code) {
-  const link = (key, href) => `<a href="${href}"${page === key ? ' aria-current="page"' : ''}>${esc(t.nav[key])}</a>`;
+// The studio root (index.html) has the studio's own header: Home · Apps · Contact. Every app page (cryptex-vault/*) has
+// the app's header: a small ‹ DigiDaga Apps back link, the app's icon and name, and its own sub-navigation.
+const langButtons = (label, code) => `<div class="langs" role="group" aria-label="${esc(label)}">${LANGS.map((l) => `<button type="button" data-set-lang="${l.code}" lang="${l.code}" title="${esc(l.name)}" aria-pressed="${l.code === code}">${l.tag}</button>`).join('')}</div>`;
+function studioHeader(st, code) {
   return `<header class="top"><div class="wrap top-in">
-  <a class="brand" href="${up}index.html"><span class="logo" aria-hidden="true">D</span><span>${STUDIO}</span></a>
-  <nav class="nav">${link('home', `${up}index.html`)}${link('app', `${up}cryptex-vault/index.html`)}${link('privacy', `${up}cryptex-vault/privacy.html`)}${link('support', `${up}cryptex-vault/support.html`)}</nav>
-  <div class="langs" role="group" aria-label="${esc(t.nav.lang)}">${LANGS.map((l) => `<button type="button" data-set-lang="${l.code}" lang="${l.code}" title="${esc(l.name)}"${l.code === code ? ' aria-pressed="true"' : ' aria-pressed="false"'}>${l.tag}</button>`).join('')}</div>
+  <a class="brand" href="index.html"><span class="logo" aria-hidden="true">D</span><span>${STUDIO}</span></a>
+  <nav class="nav"><a href="index.html" aria-current="page">${esc(st.nav.home)}</a><a href="#apps">${esc(st.nav.apps)}</a><a href="#contact">${esc(st.nav.contact)}</a></nav>
+  ${langButtons(T[code].nav.lang, code)}
 </div></header>`;
 }
-const footer = (t, up) => `<footer class="foot"><div class="wrap">
-  <p>${esc(t.footer)}</p>
-  <p><a href="${up}cryptex-vault/privacy.html">${esc(t.app.privacyLink)}</a> · <a href="${up}cryptex-vault/support.html">${esc(t.app.supportLink)}</a> · ${mail}</p>
+function appHeader(t, st, page, code) {
+  const link = (key, href) => `<a href="${href}"${page === key ? ' aria-current="page"' : ''}>${esc(t.nav[key])}</a>`;
+  return `<header class="top app-top"><div class="wrap top-in">
+  <a class="back" href="../index.html" aria-label="${esc(st.nav.back)}"><span class="arr" aria-hidden="true">‹</span> ${STUDIO}</a>
+  <a class="brand" href="index.html"><img src="img/icon-256.png" width="34" height="34" alt="" class="brand-icon"><span>Cryptex Vault</span></a>
+  <nav class="nav">${link('overview', 'index.html')}${link('privacy', 'privacy.html')}${link('support', 'support.html')}</nav>
+  ${langButtons(t.nav.lang, code)}
+</div></header>`;
+}
+const studioFooter = (st) => `<footer class="foot"><div class="wrap">
+  <p>${esc(st.footer)}</p>
+  <p>${mail}</p>
   <p class="small">© 2026 ${STUDIO}</p>
 </div></footer>`;
+const appFooter = (t, st) => `<footer class="foot"><div class="wrap">
+  <p>${esc(t.footer)}</p>
+  <p><a href="privacy.html">${esc(t.app.privacyLink)}</a> · <a href="support.html">${esc(t.app.supportLink)}</a> · ${mail}</p>
+  <p class="small">Cryptex Vault · © 2026 <a href="../index.html">${STUDIO}</a></p>
+</div></footer>`;
 
-function homeBody(t, code) {
-  const h = t.home;
+function homeBody(st, code) {
   return `<main>
 <section class="hero"><div class="wrap">
-  <h1>${esc(h.hero)}</h1>
-  <p class="lead">${esc(h.lead)}</p>
+  <p class="eyebrow">${esc(st.eyebrow)}</p>
+  <h1>${esc(st.hero)}</h1>
+  <p class="lead">${esc(st.lead)}</p>
 </div></section>
-<section class="wrap"><h2>${esc(h.valuesH)}</h2>
-  <div class="grid3">${h.values.map(([i, a, b]) => `<div class="card"><div class="emo" aria-hidden="true">${i}</div><h3>${esc(a)}</h3><p>${esc(b)}</p></div>`).join('')}</div>
+<section class="wrap"><h2>${esc(st.valuesH)}</h2>
+  <div class="grid3">${st.values.map(([i, a, b]) => `<div class="card"><div class="emo" aria-hidden="true">${i}</div><h3>${esc(a)}</h3><p>${esc(b)}</p></div>`).join('')}</div>
 </section>
-<section class="wrap"><h2>${esc(h.appsH)}</h2>
-  <a class="app-card" href="cryptex-vault/index.html">
-    <img src="cryptex-vault/img/icon-256.png" width="112" height="112" alt="">
-    <div><h3>Cryptex Vault</h3><p>${esc(h.appBlurb)}</p><p class="soon">${esc(t.soon)}</p><span class="btn">${esc(h.more)} <span class="arr" aria-hidden="true">→</span></span></div>
-  </a>
+<section class="wrap" id="apps"><h2>${esc(st.appsH)}</h2>
+  <div class="apps-grid">${APPS.map((a) => `<a class="app-card" href="${a.slug}/index.html">
+    <img src="${a.icon}" width="96" height="96" alt="">
+    <div><p class="cat">${esc(a.category[code])}</p><h3>${esc(a.name)}</h3><p>${esc(a.blurb[code])}</p><p class="soon">${esc(T[code].soon)}</p><span class="btn">${esc(st.more)} <span class="arr" aria-hidden="true">→</span></span></div>
+  </a>`).join('\n  ')}
+  <div class="app-card more-soon" aria-hidden="true"><span class="plus">＋</span><p>${esc(st.appsSub)}</p></div></div>
 </section>
-<section class="wrap"><div class="contact"><h2>${esc(h.contactH)}</h2><p>${esc(h.contact)}</p><p>${mail}</p></div></section>
+<section class="wrap" id="contact"><div class="contact"><h2>${esc(st.contactH)}</h2><p>${esc(st.contact)}</p><p>${mail}</p></div></section>
 </main>`;
 }
 
@@ -97,21 +114,22 @@ function supportBody(t, code) {
 }
 
 const PAGES = [
-  { file: 'index.html', page: 'home', up: '', body: homeBody, meta: (t) => t.home },
-  { file: 'cryptex-vault/index.html', page: 'app', up: '../', body: appBody, meta: (t) => t.app },
-  { file: 'cryptex-vault/privacy.html', page: 'privacy', up: '../', body: privacyBody, meta: (t) => t.privacy },
-  { file: 'cryptex-vault/support.html', page: 'support', up: '../', body: supportBody, meta: (t) => t.support },
+  { file: 'index.html', studio: true, body: (t, st, code) => homeBody(st, code), meta: (t, st) => st },
+  { file: 'cryptex-vault/index.html', page: 'overview', body: (t, st, code) => appBody(t, code), meta: (t) => t.app },
+  { file: 'cryptex-vault/privacy.html', page: 'privacy', body: (t, st, code) => privacyBody(t, code), meta: (t) => t.privacy },
+  { file: 'cryptex-vault/support.html', page: 'support', body: (t, st, code) => supportBody(t, code), meta: (t) => t.support },
 ];
 
 for (const P of PAGES) {
-  const en = P.meta(T.en);
-  const titles = Object.fromEntries(LANGS.map((l) => [l.code, P.meta(T[l.code]).title]));
+  const up = P.studio ? '' : '../';
+  const en = P.meta(T.en, STUDIO_T.en);
+  const titles = Object.fromEntries(LANGS.map((l) => [l.code, P.meta(T[l.code], STUDIO_T[l.code]).title]));
   const blocks = LANGS.map((l) => {
-    const t = T[l.code];
+    const t = T[l.code], st = STUDIO_T[l.code];
     return `<div class="lang-block" data-lang="${l.code}" lang="${l.code}" dir="${l.dir}"${l.code === 'en' ? '' : ' hidden'}>
-${header(t, P.page, P.up, l.code)}
-${P.body(t, l.code)}
-${footer(t, P.up)}
+${P.studio ? studioHeader(st, l.code) : appHeader(t, st, P.page, l.code)}
+${P.body(t, st, l.code)}
+${P.studio ? studioFooter(st) : appFooter(t, st)}
 </div>`;
   }).join('\n');
   const html = `<!doctype html>
@@ -122,11 +140,11 @@ ${footer(t, P.up)}
 <title>${esc(en.title)}</title>
 <meta name="description" content="${esc(en.desc)}">
 <link rel="canonical" href="${SITE}/${P.file.replace(/index\.html$/, '')}">
-<link rel="icon" href="${P.up}assets/favicon-64.png" type="image/png">
+<link rel="icon" href="${up}assets/favicon-64.png" type="image/png">
 <meta name="theme-color" content="#3aa6ee">
-<link rel="stylesheet" href="${P.up}assets/site.css">
+<link rel="stylesheet" href="${up}assets/site.css">
 <script>window.PAGE_TITLES=${JSON.stringify(titles)};</script>
-<script src="${P.up}assets/site.js" defer></script>
+<script src="${up}assets/site.js" defer></script>
 </head>
 <body>
 ${blocks}
