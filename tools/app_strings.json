@@ -1,0 +1,331 @@
+{
+ "en": {
+  "settings": "Settings",
+  "payRestore": "Restore Purchase",
+  "nikudShow": "Show nikkud",
+  "audio": "Audio",
+  "soundAll": "Sound",
+  "voiceAuto": "Voice instructions & clues",
+  "praise": "Praise after a win",
+  "solution": "Read the answer aloud",
+  "sfx": "Sound effects",
+  "unlockAll": "Play in any order (Skip sequential lock)",
+  "helper": "Helper lights",
+  "learn": {
+   "abc": [
+    "Reading & letters",
+    "Letter sounds and the alphabet in order."
+   ],
+   "words": [
+    "Spelling",
+    "Building words one letter at a time."
+   ],
+   "numbers": [
+    "Math & counting",
+    "Counting, number order, + − × ÷."
+   ],
+   "stories": [
+    "Logic & sequencing",
+    "Putting the steps of a story in order."
+   ],
+   "groups": [
+    "Sorting & classifying",
+    "Finding what belongs together."
+   ],
+   "colors": [
+    "Colors",
+    "Matching colors and seeing how they mix."
+   ],
+   "shapes": [
+    "Shapes",
+    "Building pictures, combining shapes, finishing patterns."
+   ],
+   "challenges": [
+    "Brain teasers",
+    "Trickier riddles for curious minds."
+   ]
+  }
+ },
+ "he": {
+  "settings": "הגדרות",
+  "payRestore": "שחזור רכישה",
+  "nikudShow": "הצגת ניקוד",
+  "audio": "צלילים וקול",
+  "soundAll": "צלילים",
+  "voiceAuto": "הקראת הוראות ורמזים",
+  "praise": "מילות עידוד בניצחון",
+  "solution": "הקראת התשובה בניצחון",
+  "sfx": "אפקטים קוליים",
+  "unlockAll": "משחק בכל סדר (בלי נעילה לפי הסדר)",
+  "helper": "אורות עזרה",
+  "learn": {
+   "abc": [
+    "קריאה ואותיות",
+    "צלילי האותיות וסדר האלף־בית."
+   ],
+   "words": [
+    "איות",
+    "בונים מילים, אות אחר אות."
+   ],
+   "numbers": [
+    "חשבון וספירה",
+    "סופרים, מסדרים מספרים, חיבור, חיסור, כפל וחילוק."
+   ],
+   "stories": [
+    "היגיון ורצף",
+    "מסדרים את שלבי הסיפור לפי הסדר."
+   ],
+   "groups": [
+    "מיון וקטגוריות",
+    "ממיינים את מה שמתאים יחד."
+   ],
+   "colors": [
+    "צבעים",
+    "מתאימים צבעים ומגלים איך הם מתערבבים."
+   ],
+   "shapes": [
+    "צורות",
+    "בונים תמונות, מחברים צורות ומשלימים דגמים."
+   ],
+   "challenges": [
+    "חידות חשיבה",
+    "חידות מאתגרות יותר לסקרנים."
+   ]
+  }
+ },
+ "es": {
+  "settings": "Ajustes",
+  "payRestore": "Restaurar compra",
+  "nikudShow": "Mostrar nikud",
+  "audio": "Audio",
+  "soundAll": "Sonido",
+  "voiceAuto": "Instrucciones y pistas por voz",
+  "praise": "Felicitación al ganar",
+  "solution": "Leer la respuesta en voz alta",
+  "sfx": "Efectos de sonido",
+  "unlockAll": "Jugar en cualquier orden (sin bloqueo por orden)",
+  "helper": "Luces de ayuda",
+  "learn": {
+   "abc": [
+    "Lectura y letras",
+    "Los sonidos de las letras y el abecedario en orden."
+   ],
+   "words": [
+    "Ortografía",
+    "Formar palabras letra a letra."
+   ],
+   "numbers": [
+    "Matemáticas y conteo",
+    "Contar, ordenar números, + − × ÷."
+   ],
+   "stories": [
+    "Lógica y secuencias",
+    "Ordenar los pasos de una historia."
+   ],
+   "groups": [
+    "Clasificar",
+    "Descubrir qué cosas van juntas."
+   ],
+   "colors": [
+    "Colores",
+    "Emparejar colores y ver cómo se mezclan."
+   ],
+   "shapes": [
+    "Formas",
+    "Crear dibujos, combinar formas y completar series."
+   ],
+   "challenges": [
+    "Desafíos mentales",
+    "Acertijos más difíciles para mentes curiosas."
+   ]
+  }
+ },
+ "de": {
+  "settings": "Einstellungen",
+  "payRestore": "Kauf wiederherstellen",
+  "nikudShow": "Nikud anzeigen",
+  "audio": "Audio",
+  "soundAll": "Ton",
+  "voiceAuto": "Anleitungen & Hinweise vorlesen",
+  "praise": "Lob nach jedem Sieg",
+  "solution": "Lösung vorlesen",
+  "sfx": "Soundeffekte",
+  "unlockAll": "In beliebiger Reihenfolge spielen (Reihenfolge-Sperre aus)",
+  "helper": "Hilfslichter",
+  "learn": {
+   "abc": [
+    "Lesen & Buchstaben",
+    "Buchstabenlaute und das ABC in der richtigen Reihenfolge."
+   ],
+   "words": [
+    "Rechtschreibung",
+    "Wörter Buchstabe für Buchstabe bilden."
+   ],
+   "numbers": [
+    "Rechnen & Zählen",
+    "Zählen, Zahlen ordnen, + − × ÷."
+   ],
+   "stories": [
+    "Logik & Reihenfolgen",
+    "Die Schritte einer Geschichte ordnen."
+   ],
+   "groups": [
+    "Sortieren & Einordnen",
+    "Herausfinden, was zusammengehört."
+   ],
+   "colors": [
+    "Farben",
+    "Farben zuordnen und sehen, wie sie sich mischen."
+   ],
+   "shapes": [
+    "Formen",
+    "Bilder bauen, Formen kombinieren, Muster ergänzen."
+   ],
+   "challenges": [
+    "Knobelaufgaben",
+    "Kniffligere Rätsel für neugierige Köpfe."
+   ]
+  }
+ },
+ "fr": {
+  "settings": "Réglages",
+  "payRestore": "Restaurer l’achat",
+  "nikudShow": "Afficher le nikoud",
+  "audio": "Audio",
+  "soundAll": "Son",
+  "voiceAuto": "Consignes et indices à voix haute",
+  "praise": "Bravo après chaque victoire",
+  "solution": "Lire la réponse à voix haute",
+  "sfx": "Effets sonores",
+  "unlockAll": "Jouer dans n’importe quel ordre (sans verrou d’ordre)",
+  "helper": "Lumières d’aide",
+  "learn": {
+   "abc": [
+    "Lecture et lettres",
+    "Les sons des lettres et l’alphabet dans l’ordre."
+   ],
+   "words": [
+    "Orthographe",
+    "Former des mots lettre par lettre."
+   ],
+   "numbers": [
+    "Calcul et dénombrement",
+    "Compter, ranger les nombres, + − × ÷."
+   ],
+   "stories": [
+    "Logique et chronologie",
+    "Remettre les étapes d’une histoire dans l’ordre."
+   ],
+   "groups": [
+    "Tri et classement",
+    "Trouver ce qui va ensemble."
+   ],
+   "colors": [
+    "Couleurs",
+    "Associer les couleurs et voir comment elles se mélangent."
+   ],
+   "shapes": [
+    "Formes",
+    "Construire des images, combiner des formes, compléter des suites."
+   ],
+   "challenges": [
+    "Casse-tête",
+    "Des énigmes plus corsées pour les esprits curieux."
+   ]
+  }
+ },
+ "pt": {
+  "settings": "Ajustes",
+  "payRestore": "Restaurar compra",
+  "nikudShow": "Mostrar nikud",
+  "audio": "Áudio",
+  "soundAll": "Som",
+  "voiceAuto": "Instruções e dicas por voz",
+  "praise": "Elogio depois de vencer",
+  "solution": "Ler a resposta em voz alta",
+  "sfx": "Efeitos sonoros",
+  "unlockAll": "Jogar em qualquer ordem (sem trava de sequência)",
+  "helper": "Luzes de ajuda",
+  "learn": {
+   "abc": [
+    "Leitura e letras",
+    "Os sons das letras e o alfabeto em ordem."
+   ],
+   "words": [
+    "Ortografia",
+    "Formar palavras letra por letra."
+   ],
+   "numbers": [
+    "Matemática e contagem",
+    "Contar, ordenar números, + − × ÷."
+   ],
+   "stories": [
+    "Lógica e sequência",
+    "Colocar as etapas de uma história em ordem."
+   ],
+   "groups": [
+    "Classificação",
+    "Descobrir o que combina."
+   ],
+   "colors": [
+    "Cores",
+    "Combinar cores e ver como elas se misturam."
+   ],
+   "shapes": [
+    "Formas",
+    "Montar figuras, juntar formas e completar padrões."
+   ],
+   "challenges": [
+    "Desafios",
+    "Charadas mais difíceis para mentes curiosas."
+   ]
+  }
+ },
+ "it": {
+  "settings": "Impostazioni",
+  "payRestore": "Ripristina acquisto",
+  "nikudShow": "Mostra il nikud",
+  "audio": "Audio",
+  "soundAll": "Suono",
+  "voiceAuto": "Istruzioni e indizi a voce",
+  "praise": "Complimenti dopo una vittoria",
+  "solution": "Leggi la risposta ad alta voce",
+  "sfx": "Effetti sonori",
+  "unlockAll": "Gioca in qualsiasi ordine (senza blocco in sequenza)",
+  "helper": "Luci di aiuto",
+  "learn": {
+   "abc": [
+    "Lettura e lettere",
+    "I suoni delle lettere e l’alfabeto in ordine."
+   ],
+   "words": [
+    "Ortografia",
+    "Formare parole lettera per lettera."
+   ],
+   "numbers": [
+    "Matematica e conteggio",
+    "Contare, ordinare i numeri, + − × ÷."
+   ],
+   "stories": [
+    "Logica e sequenze",
+    "Mettere in ordine le fasi di una storia."
+   ],
+   "groups": [
+    "Classificare",
+    "Scoprire cosa va insieme."
+   ],
+   "colors": [
+    "Colori",
+    "Abbinare i colori e vedere come si mescolano."
+   ],
+   "shapes": [
+    "Forme",
+    "Costruire figure, unire forme e completare sequenze."
+   ],
+   "challenges": [
+    "Rompicapi",
+    "Indovinelli più difficili per menti curiose."
+   ]
+  }
+ }
+}
