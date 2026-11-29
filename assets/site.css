@@ -104,3 +104,14 @@ p { margin: 0 0 .8em; }
 .brand-icon { width: 34px; height: 34px; border-radius: 10px; box-shadow: 0 2px 4px rgba(0,0,0,.18); }
 @media (max-width: 640px) { .apps-grid { grid-template-columns: 1fr; } .back { order: -1; } }
 [dir="rtl"] .back .arr { transform: none; }   /* ‹ is a mirrored character: RTL already shows it as › */
+
+/* parent guide article + Google Play badge (PLAY_LIVE in tools/content.mjs) */
+.guide .eyebrow { color: var(--gold-d); }
+.guide h1 { line-height: 1.15; }
+.guide .lead { color: var(--muted); margin-bottom: .4em; }
+.guide .summary ul { padding-inline-start: 1.2em; }
+.guide .summary li { margin: .45em 0; }
+.guide .contact { text-align: center; margin-top: 2em; }
+.play-badge { margin: 14px 0 0; }
+.play-badge img { display: block; height: 64px; width: auto; }
+.guide .play-badge img, .contact .play-badge img { margin: 0 auto; }

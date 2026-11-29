@@ -1,11 +1,12 @@
-// Builds the static site: index.html, cryptex-vault/{index,privacy,support}.html.
+// Builds the static site: index.html, cryptex-vault/{index,privacy,support,parents-guide}.html, sitemap.xml, robots.txt.
 // Every page holds all 7 languages (one <div class="lang-block"> each); assets/site.js shows the chosen one instantly.
 // Without JavaScript the English block shows. No cookies, no analytics, nothing loaded from other sites.
 // Run: node tools/build.mjs
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { T, LANGS, EMAIL, STUDIO, UPDATED, LEARN_ORDER, LEARN_ICON } from './content.mjs';
+import { T, LANGS, EMAIL, STUDIO, UPDATED, LEARN_ORDER, LEARN_ICON, PLAY_LIVE, PLAY_URL, PLAY_HL } from './content.mjs';
+import { GUIDE, GUIDE_LINK, PLAY_ALT } from './guide.mjs';
 import { STUDIO_T, APPS } from './studio.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -15,6 +16,11 @@ const SITE = 'https://digidaga-apps.github.io';
 const GOOGLE_VERIFY = '_z3Pok1uV_3z_Iuw-fsvqXsyEW5w7mO15_mXhzZbYLs';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, code) => s.replace(/\{(\w+)\}/g, (_, k) => { const v = APPSTR[code][k]; if (v == null) throw new Error(`${code}: no app string ${k}`); return v; });
+const playUrl = (code) => `${PLAY_URL}&hl=${PLAY_HL[code]}`;
+// the official badge while the listing is live, else the "coming soon" line
+const playOrSoon = (t, code) => PLAY_LIVE
+  ? `<p class="play-badge"><a href="${esc(playUrl(code))}" rel="noopener"><img src="img/badges/google-play-${code}.png" width="194" height="75" alt="${esc(PLAY_ALT[code])}"></a></p>`
+  : `<p class="soon">${esc(t.soon)}</p>`;
 const mail = `<a class="mail" href="mailto:${EMAIL}" dir="ltr">${EMAIL}</a>`;
 
 // The studio root (index.html) has the studio's own header: Home · Apps · Contact. Every app page (cryptex-vault/*) has
@@ -43,7 +49,7 @@ const studioFooter = (st) => `<footer class="foot"><div class="wrap">
 </div></footer>`;
 const appFooter = (t, st) => `<footer class="foot"><div class="wrap">
   <p>${esc(t.footer)}</p>
-  <p><a href="privacy.html">${esc(t.app.privacyLink)}</a> · <a href="support.html">${esc(t.app.supportLink)}</a> · ${mail}</p>
+  <p><a href="privacy.html">${esc(t.app.privacyLink)}</a> · <a href="support.html">${esc(t.app.supportLink)}</a> · <a href="parents-guide.html">${esc(GUIDE_LINK[t.code])}</a> · ${mail}</p>
   <p class="small">Cryptex Vault · © 2026 <a href="../index.html">${STUDIO}</a></p>
 </div></footer>`;
 
@@ -60,7 +66,7 @@ function homeBody(st, code) {
 <section class="wrap" id="apps"><h2>${esc(st.appsH)}</h2>
   <div class="apps-grid">${APPS.map((a) => `<a class="app-card" href="${a.slug}/index.html">
     <img src="${a.icon}" width="96" height="96" alt="">
-    <div><p class="cat">${esc(a.category[code])}</p><h3>${esc(a.name)}</h3><p>${esc(a.blurb[code])}</p><p class="soon">${esc(T[code].soon)}</p><span class="btn">${esc(st.more)} <span class="arr" aria-hidden="true">→</span></span></div>
+    <div><p class="cat">${esc(a.category[code])}</p><h3>${esc(a.name)}</h3><p>${esc(a.blurb[code])}</p><p class="soon">${esc(PLAY_LIVE ? PLAY_ALT[code] : T[code].soon)}</p><span class="btn">${esc(st.more)} <span class="arr" aria-hidden="true">→</span></span></div>
   </a>`).join('\n  ')}
   <div class="app-card more-soon" aria-hidden="true"><span class="plus">＋</span><p>${esc(st.appsSub)}</p></div></div>
 </section>
@@ -75,7 +81,7 @@ function appBody(t, code) {
   <img class="app-icon" src="img/icon-256.png" width="160" height="160" alt="Cryptex Vault">
   <div><h1>Cryptex Vault</h1><p class="tag">${esc(a.tagline)}</p><p class="lead">${esc(a.lead)}</p>
   <ul class="chips">${a.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
-  <p class="soon">${esc(t.soon)}</p></div>
+  ${playOrSoon(t, code)}</div>
 </div></section>
 <section class="wrap"><h2>${esc(a.learnH)}</h2>
   <div class="grid4">${LEARN_ORDER.map((k) => `<div class="card small-card"><div class="emo" aria-hidden="true">${LEARN_ICON[k]}</div><h3>${esc(learn[k][0])}</h3><p>${esc(learn[k][1])}</p></div>`).join('')}</div>
@@ -87,7 +93,7 @@ function appBody(t, code) {
   <div class="grid4">${a.feats.map(([i, x, y]) => `<div class="card small-card"><div class="emo" aria-hidden="true">${i}</div><h3>${esc(x)}</h3><p>${esc(y)}</p></div>`).join('')}</div>
 </section>
 <section class="wrap"><div class="contact"><h2>${esc(a.linksH)}</h2>
-  <p class="btns"><a class="btn" href="privacy.html">${esc(a.privacyLink)}</a> <a class="btn alt" href="support.html">${esc(a.supportLink)}</a></p>
+  <p class="btns"><a class="btn" href="parents-guide.html">${esc(GUIDE_LINK[code])}</a> <a class="btn alt" href="privacy.html">${esc(a.privacyLink)}</a> <a class="btn alt" href="support.html">${esc(a.supportLink)}</a></p>
   <p>${mail}</p></div></section>
 </main>`;
 }
@@ -115,12 +121,27 @@ function supportBody(t, code) {
 </div></main>`;
 }
 
+function guideBody(t, code) {
+  const g = GUIDE[code];
+  return `<main class="doc guide"><article class="wrap narrow">
+  <p class="eyebrow">${esc(GUIDE_LINK[code])}</p>
+  <h1>${esc(g.h1)}</h1>
+  <p class="lead">${esc(g.lead)}</p>
+  ${g.s.map(([h, ps]) => `<section><h2>${esc(h)}</h2>${ps.map((x) => `<p>${esc(x)}</p>`).join('')}</section>`).join('\n  ')}
+  <div class="summary"><h2>${esc(g.tipsH)}</h2><ul>${g.tips.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>
+  <section><h2>${esc(g.endH)}</h2><p>${esc(g.end)}</p></section>
+  <div class="contact"><p class="btns"><a class="btn" href="index.html">${esc(g.cta)} <span class="arr" aria-hidden="true">→</span></a></p>${playOrSoon(t, code)}</div>
+</article></main>`;
+}
+
 const PAGES = [
   { file: 'index.html', studio: true, body: (t, st, code) => homeBody(st, code), meta: (t, st) => st },
   { file: 'cryptex-vault/index.html', page: 'overview', body: (t, st, code) => appBody(t, code), meta: (t) => t.app },
   { file: 'cryptex-vault/privacy.html', page: 'privacy', body: (t, st, code) => privacyBody(t, code), meta: (t) => t.privacy },
   { file: 'cryptex-vault/support.html', page: 'support', body: (t, st, code) => supportBody(t, code), meta: (t) => t.support },
+  { file: 'cryptex-vault/parents-guide.html', page: 'guide', body: (t, st, code) => guideBody(t, code), meta: (t) => GUIDE[t.code], article: true },
 ];
+for (const l of LANGS) T[l.code].code = l.code;
 
 for (const P of PAGES) {
   const up = P.studio ? '' : '../';
@@ -141,7 +162,15 @@ ${P.studio ? studioFooter(st) : appFooter(t, st)}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(en.title)}</title>
 <meta name="description" content="${esc(en.desc)}">
-${P.studio ? `<meta name="google-site-verification" content="${GOOGLE_VERIFY}" />\n` : ''}<link rel="canonical" href="${SITE}/${P.file.replace(/index\.html$/, '')}">
+${P.studio ? `<meta name="google-site-verification" content="${GOOGLE_VERIFY}" />\n` : ''}${P.article ? `<meta property="og:type" content="article">
+<meta property="og:title" content="${esc(en.h1)}">
+<meta property="og:description" content="${esc(en.desc)}">
+<meta property="og:url" content="${SITE}/${P.file}">
+<meta property="og:image" content="${SITE}/cryptex-vault/img/icon-256.png">
+<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: en.h1, description: en.desc,
+    inLanguage: LANGS.map((l) => l.code), author: { '@type': 'Organization', name: STUDIO }, publisher: { '@type': 'Organization', name: STUDIO },
+    mainEntityOfPage: `${SITE}/${P.file}`, image: `${SITE}/cryptex-vault/img/icon-256.png`, about: { '@type': 'MobileApplication', name: 'Cryptex Vault: Kids Puzzles', operatingSystem: 'Android, iOS', applicationCategory: 'EducationalApplication' } })}</script>
+` : ''}<link rel="canonical" href="${SITE}/${P.file.replace(/index\.html$/, '')}">
 <link rel="icon" href="${up}assets/favicon-64.png" type="image/png">
 <meta name="theme-color" content="#3aa6ee">
 <link rel="stylesheet" href="${up}assets/site.css">
@@ -157,3 +186,13 @@ ${blocks}
   fs.writeFileSync(path.join(ROOT, P.file), html);
   console.log(`${P.file}: ${LANGS.length} languages, ${(html.length / 1024).toFixed(0)} KB`);
 }
+
+// sitemap.xml + robots.txt (every page holds all 7 languages, so one URL per page)
+const urls = PAGES.map((P) => `${SITE}/${P.file.replace(/index\.html$/, '')}`);
+fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map((u) => `  <url><loc>${u}</loc></url>`).join('\n')}
+</urlset>
+`);
+fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+console.log(`sitemap.xml: ${urls.length} URLs, robots.txt`);
