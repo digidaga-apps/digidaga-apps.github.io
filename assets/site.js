@@ -33,3 +33,17 @@
   });
   show(fromUrl() || saved() || fromBrowser() || 'en', !!fromUrl());
 })();
+// Promo film: the page shows a local poster; only a press on it inserts the YouTube player (youtube-nocookie.com).
+document.addEventListener('click', function (e) {
+  var b = e.target.closest ? e.target.closest('button[data-yt]') : null;
+  if (!b) return;
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(b.getAttribute('data-yt')) +
+    '?autoplay=1&rel=0&playsinline=1&hl=' + encodeURIComponent(b.getAttribute('data-hl') || 'en');
+  f.title = b.getAttribute('aria-label') || 'Video';
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  f.className = 'yt-frame';
+  b.parentNode.replaceChild(f, b);
+});

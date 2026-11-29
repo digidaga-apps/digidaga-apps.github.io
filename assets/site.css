@@ -115,3 +115,14 @@ p { margin: 0 0 .8em; }
 .play-badge { margin: 14px 0 0; }
 .play-badge img { display: block; height: 64px; width: auto; }
 .guide .play-badge img, .contact .play-badge img { margin: 0 auto; }
+/* promo film: a local poster button until play (then a YouTube iframe of the same size) */
+.video { max-width: 860px; margin: 0 auto; }
+.yt, .yt-frame { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 22px; border: 2px solid var(--line); background: var(--card); overflow: hidden; }
+.yt { position: relative; padding: 0; cursor: pointer; }
+.yt img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.yt-play { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; background: var(--sky); box-shadow: 0 5px 0 var(--sky-d), 0 8px 24px rgba(0,0,0,.25); transition: transform .15s; }
+.yt-play::after { content: ''; position: absolute; left: 34px; top: 25px; border-style: solid; border-width: 17px 0 17px 26px; border-color: transparent transparent transparent #fff; }
+.yt:hover .yt-play, .yt:focus-visible .yt-play { transform: scale(1.08); }
+.yt:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.video-note { text-align: center; color: var(--muted); font-size: .95rem; margin-top: 10px; }
+.video-note a { color: var(--sky-d); font-weight: 800; }

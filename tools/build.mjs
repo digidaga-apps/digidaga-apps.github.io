@@ -1,6 +1,7 @@
 // Builds the static site: index.html, cryptex-vault/{index,privacy,support,parents-guide}.html, sitemap.xml, robots.txt.
 // Every page holds all 7 languages (one <div class="lang-block"> each); assets/site.js shows the chosen one instantly.
-// Without JavaScript the English block shows. No cookies, no analytics, nothing loaded from other sites.
+// Without JavaScript the English block shows. No cookies, no analytics, nothing loaded from other sites (the promo film
+// is a local poster until the visitor presses play; only then a youtube-nocookie.com player is inserted).
 // Run: node tools/build.mjs
 import fs from 'fs';
 import path from 'path';
@@ -8,6 +9,7 @@ import { fileURLToPath } from 'url';
 import { T, LANGS, EMAIL, STUDIO, UPDATED, LEARN_ORDER, LEARN_ICON, PLAY_LIVE, PLAY_URL, PLAY_HL } from './content.mjs';
 import { GUIDE, GUIDE_LINK, PLAY_ALT } from './guide.mjs';
 import { STUDIO_T, APPS } from './studio.mjs';
+import { YT_CHANNEL, YT_VIDEO, YT_FALLBACK, VIDEO_T } from './videos.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPSTR = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/app_strings.json'), 'utf8'));
@@ -21,6 +23,16 @@ const playUrl = (code) => `${PLAY_URL}&hl=${PLAY_HL[code]}`;
 const playOrSoon = (t, code) => PLAY_LIVE
   ? `<p class="play-badge"><a href="${esc(playUrl(code))}" rel="noopener"><img src="img/badges/google-play-${code}.png" width="194" height="75" alt="${esc(PLAY_ALT[code])}"></a></p>`
   : `<p class="soon">${esc(t.soon)}</p>`;
+// promo film: a local poster button; site.js swaps in the YouTube player on click (nothing from YouTube before that)
+function videoSection(code) {
+  const v = VIDEO_T[code], own = !!YT_VIDEO[code], id = YT_VIDEO[code] || YT_VIDEO[YT_FALLBACK], pc = own ? code : YT_FALLBACK;
+  const hl = PLAY_HL[code];
+  return `<section class="wrap"><h2>${esc(v.h)}</h2>
+  <div class="video"><button type="button" class="yt" data-yt="${esc(id)}" data-hl="${esc(hl)}" aria-label="${esc(v.play)}${own ? '' : ` (${esc(v.inEn)})`}">
+    <img src="img/video-${pc}.jpg" width="960" height="540" loading="lazy" alt=""><span class="yt-play" aria-hidden="true"></span></button></div>
+  <p class="video-note">${own ? '' : `<strong>${esc(v.inEn)}.</strong> `}${esc(v.note)} <a href="${esc(YT_CHANNEL)}" rel="noopener">${esc(v.channel)} <span class="arr" aria-hidden="true">→</span></a></p>
+</section>`;
+}
 const mail = `<a class="mail" href="mailto:${EMAIL}" dir="ltr">${EMAIL}</a>`;
 
 // The studio root (index.html) has the studio's own header: Home · Apps · Contact. Every app page (cryptex-vault/*) has
@@ -83,6 +95,7 @@ function appBody(t, code) {
   <ul class="chips">${a.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
   ${playOrSoon(t, code)}</div>
 </div></section>
+${videoSection(code)}
 <section class="wrap"><h2>${esc(a.learnH)}</h2>
   <div class="grid4">${LEARN_ORDER.map((k) => `<div class="card small-card"><div class="emo" aria-hidden="true">${LEARN_ICON[k]}</div><h3>${esc(learn[k][0])}</h3><p>${esc(learn[k][1])}</p></div>`).join('')}</div>
 </section>
