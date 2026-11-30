@@ -8,6 +8,8 @@ export const YT_VIDEO = {
   es: 'RzeulwoIEzY',
   de: 'k5_GHWjmfu8',
   fr: 'fGtXbSOahdw',
+  pt: '2ukStu8HpmE',
+  it: 'WQ0a9kNzIFg',
 };
 export const YT_FALLBACK = 'en';
 // upload time of each film (VideoObject.uploadDate in the page's JSON-LD)
@@ -17,6 +19,8 @@ export const YT_UPLOADED = {
   es: '2026-11-29T16:49:21+02:00',
   de: '2026-11-29T16:49:32+02:00',
   fr: '2026-11-29T16:49:43+02:00',
+  pt: '2026-11-30T16:56:08+02:00',
+  it: '2026-11-30T16:56:21+02:00',
 };
 export const VIDEO_T = {
   en: { h: 'Watch it in action', play: 'Play the video', note: 'The video loads from YouTube only once you press play.', channel: 'Watch on YouTube', inEn: '' },
