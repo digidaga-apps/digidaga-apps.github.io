@@ -1,8 +1,353 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://digidaga-apps.github.io/</loc></url>
-  <url><loc>https://digidaga-apps.github.io/cryptex-vault/</loc></url>
-  <url><loc>https://digidaga-apps.github.io/cryptex-vault/privacy.html</loc></url>
-  <url><loc>https://digidaga-apps.github.io/cryptex-vault/support.html</loc></url>
-  <url><loc>https://digidaga-apps.github.io/cryptex-vault/parents-guide.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://digidaga-apps.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/he/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/cryptex-vault/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/he/cryptex-vault/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/es/cryptex-vault/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/de/cryptex-vault/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/fr/cryptex-vault/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/pt/cryptex-vault/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/it/cryptex-vault/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/cryptex-vault/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/he/cryptex-vault/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/es/cryptex-vault/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/de/cryptex-vault/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/fr/cryptex-vault/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/pt/cryptex-vault/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/it/cryptex-vault/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/privacy.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/cryptex-vault/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/he/cryptex-vault/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/es/cryptex-vault/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/de/cryptex-vault/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/fr/cryptex-vault/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/pt/cryptex-vault/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/it/cryptex-vault/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/support.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/cryptex-vault/parents-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/he/cryptex-vault/parents-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/es/cryptex-vault/parents-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/de/cryptex-vault/parents-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/fr/cryptex-vault/parents-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/pt/cryptex-vault/parents-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+  </url>
+  <url><loc>https://digidaga-apps.github.io/it/cryptex-vault/parents-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://digidaga-apps.github.io/he/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://digidaga-apps.github.io/es/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://digidaga-apps.github.io/de/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://digidaga-apps.github.io/fr/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://digidaga-apps.github.io/pt/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://digidaga-apps.github.io/it/cryptex-vault/parents-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://digidaga-apps.github.io/cryptex-vault/parents-guide.html"/>
+  </url>
 </urlset>
