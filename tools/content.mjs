@@ -6,7 +6,7 @@ export const APP = 'Cryptex Vault: Kids Puzzles';
 // Google Play: flip PLAY_LIVE to true once the listing is approved and public, then node tools/build.mjs and publish.
 // true: the app page shows the official "Get it on Google Play" badge (img/badges/google-play-<lang>.png, from Google's
 // badge page) linking to the listing in the page's language, and the studio card says it is available; false: "Coming soon".
-export const PLAY_LIVE = false;
+export const PLAY_LIVE = true;   // live since 3 Dec 2026
 export const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.cryptex.vaultpuzzle';
 export const PLAY_HL = { en: 'en', he: 'iw', es: 'es', de: 'de', fr: 'fr', pt: 'pt-BR', it: 'it' };
 export const UPDATED = { en: 'November 29, 2026', he: '29 בנובמבר 2026', es: '29 de noviembre de 2026', de: '29. November 2026', fr: '29 novembre 2026', pt: '29 de novembro de 2026', it: '29 novembre 2026' };

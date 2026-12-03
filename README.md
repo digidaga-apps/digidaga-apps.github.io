@@ -2,6 +2,10 @@
 
 Static site on GitHub Pages: https://digidaga-apps.github.io/
 
+**Status (3 Dec 2026):** Cryptex Vault: Kids Puzzles is live on Google Play
+(https://play.google.com/store/apps/details?id=com.cryptex.vaultpuzzle), v1.0.0, tagged `v1.0.0` on the game repo's `main`.
+`PLAY_LIVE = true` in `tools/content.mjs`: every page shows the Google Play badge and links. The App Store is still to come.
+
 | Page | URL | Store use |
 |---|---|---|
 | Studio home (Home · Apps · Contact) | `/` | developer website |

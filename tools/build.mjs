@@ -174,6 +174,7 @@ const app = (code) => ({ '@type': 'MobileApplication', '@id': APP_ID, name: 'Cry
   image: `${SITE}/cryptex-vault/img/icon-256.png`, screenshot: [1, 2, 3].map((n) => `${SITE}/cryptex-vault/img/${code}-${n}.jpg`),
   audience: { '@type': 'PeopleAudience', suggestedMinAge: 3, suggestedMaxAge: 9 },
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  ...(PLAY_LIVE ? { installUrl: playUrl(code), downloadUrl: playUrl(code) } : {}),
   publisher: { '@id': ORG_ID }, author: { '@id': ORG_ID }, sameAs: [PLAY_URL] });
 function video(code) {
   const id = YT_VIDEO[code] || YT_VIDEO[YT_FALLBACK], pc = YT_VIDEO[code] ? code : YT_FALLBACK;
