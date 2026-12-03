@@ -13,7 +13,7 @@ export const GUIDE = {
     lead: 'Young children learn best when they can touch, try and hear. Here is how Cryptex Vault turns that into play, and how to get the most out of it at home.',
     s: [
       ['Learning with their hands', [
-        'Children aged 3 to 9 understand ideas most easily when they can act on them. In Cryptex Vault every answer is something a child does: they drag a ring or double-tap it until the right picture, letter or number sits on the golden line. The idea stays concrete. Nothing has to be written or typed; the child looks, turns and checks.',
+        'Children aged 3 to 9 understand ideas most easily when they can act on them. In Cryptex Vault every answer is something a child does: they drag a ring or double-tap it until the right picture, letter or number sits on the line with the arrows. The idea stays concrete. Nothing has to be written or typed; the child looks, turns and checks.',
         'The rings also make mistakes cheap. A wrong turn is simply turned back, so children try, see and adjust without feeling they have failed. With the helper light on, each ring glows as soon as it is right, so feedback comes at once and every puzzle breaks into small, clear steps.']],
       ['A voice that reads for them', [
         'Many learning games quietly assume that the child can read the instructions. Cryptex Vault does not. A friendly recorded narrator reads every title and instruction aloud, praises the child after a win and reads the answer back as the vault opens. A four-year-old who cannot read yet can still play alone from the very first level.',
@@ -43,7 +43,7 @@ export const GUIDE = {
     lead: 'ילדים צעירים לומדים הכי טוב כשהם יכולים לגעת, לנסות ולשמוע. כך Cryptex Vault הופך את זה למשחק, וכך מפיקים ממנו את המרב בבית.',
     s: [
       ['לומדים עם הידיים', [
-        `ילדים בני ${L}3${P} עד ${L}9${P} מבינים רעיונות הכי בקלות כשהם יכולים לפעול עליהם. ב־Cryptex Vault כל תשובה היא פעולה: גוררים טבעת או נוגעים בה פעמיים, עד שהתמונה, האות או המספר הנכונים עומדים על הקו הזהוב. הרעיון נשאר מוחשי. לא צריך לכתוב או להקליד: מסתכלים, מסובבים ובודקים.`,
+        `ילדים בני ${L}3${P} עד ${L}9${P} מבינים רעיונות הכי בקלות כשהם יכולים לפעול עליהם. ב־Cryptex Vault כל תשובה היא פעולה: גוררים טבעת או נוגעים בה פעמיים, עד שהתמונה, האות או המספר הנכונים עומדים על הקו המסומן בחצים. הרעיון נשאר מוחשי. לא צריך לכתוב או להקליד: מסתכלים, מסובבים ובודקים.`,
         'הטבעות גם הופכות טעויות לזולות. סיבוב לא נכון פשוט מסובבים בחזרה, כך שהילדים מנסים, רואים ומתקנים בלי להרגיש שנכשלו. כשאור העזר דולק, כל טבעת זוהרת ברגע שהיא נכונה, כך שהמשוב מגיע מיד וכל חידה מתפרקת לצעדים קטנים וברורים.']],
       ['קול שמקריא בשבילם', [
         `הרבה משחקים לימודיים מניחים בשקט שהילדים יודעים לקרוא את ההוראות. Cryptex Vault לא. קריין ידידותי מוקלט מקריא בקול כל כותרת והוראה, מעודד אחרי כל ניצחון ומקריא את התשובה כשהכספת נפתחת. גם ילדים בני ${L}4${P} שעוד לא קוראים משחקים לבד כבר מהשלב הראשון.`,
@@ -73,7 +73,7 @@ export const GUIDE = {
     lead: 'Los niños pequeños aprenden mejor cuando pueden tocar, probar y escuchar. Así lo convierte Cryptex Vault en juego, y así se le saca el máximo partido en casa.',
     s: [
       ['Aprender con las manos', [
-        'Entre los 3 y los 9 años, los niños entienden mejor las ideas cuando pueden actuar sobre ellas. En Cryptex Vault cada respuesta es algo que el niño hace: arrastra un anillo o lo toca dos veces hasta que el dibujo, la letra o el número correcto queda sobre la línea dorada. La idea sigue siendo concreta. No hay que escribir nada: se mira, se gira y se comprueba.',
+        'Entre los 3 y los 9 años, los niños entienden mejor las ideas cuando pueden actuar sobre ellas. En Cryptex Vault cada respuesta es algo que el niño hace: arrastra un anillo o lo toca dos veces hasta que el dibujo, la letra o el número correcto queda sobre la línea marcada con flechas. La idea sigue siendo concreta. No hay que escribir nada: se mira, se gira y se comprueba.',
         'Además, con los anillos equivocarse sale barato. Un giro incorrecto se deshace girando de nuevo, así que prueban, ven y corrigen sin sentir que han fallado. Con la luz de ayuda activada, cada anillo brilla en cuanto está bien, así que la respuesta llega al instante y cada puzle se divide en pasos pequeños y claros.']],
       ['Una voz que lee por ellos', [
         'Muchos juegos educativos dan por hecho que el niño sabe leer las instrucciones. Cryptex Vault no. Un narrador amable y grabado lee en voz alta cada título e instrucción, felicita tras cada victoria y lee la respuesta cuando se abre la caja fuerte. Un niño de cuatro años que aún no lee puede jugar solo desde el primer nivel.',
@@ -103,7 +103,7 @@ export const GUIDE = {
     lead: 'Kleine Kinder lernen am besten, wenn sie anfassen, ausprobieren und zuhören können. So macht Cryptex Vault daraus ein Spiel, und so holst du zu Hause das Beste heraus.',
     s: [
       ['Lernen mit den Händen', [
-        'Kinder zwischen 3 und 9 verstehen Ideen am leichtesten, wenn sie selbst etwas tun können. In Cryptex Vault ist jede Antwort eine Handlung: Das Kind zieht einen Ring oder tippt ihn doppelt an, bis das richtige Bild, der richtige Buchstabe oder die richtige Zahl auf der goldenen Linie steht. Die Idee bleibt greifbar. Nichts muss geschrieben oder getippt werden: anschauen, drehen, prüfen.',
+        'Kinder zwischen 3 und 9 verstehen Ideen am leichtesten, wenn sie selbst etwas tun können. In Cryptex Vault ist jede Antwort eine Handlung: Das Kind zieht einen Ring oder tippt ihn doppelt an, bis das richtige Bild, der richtige Buchstabe oder die richtige Zahl auf der Linie mit den Pfeilen steht. Die Idee bleibt greifbar. Nichts muss geschrieben oder getippt werden: anschauen, drehen, prüfen.',
         'Mit den Ringen sind Fehler außerdem harmlos. Eine falsche Drehung wird einfach zurückgedreht, also probieren Kinder, sehen und korrigieren, ohne sich als Verlierer zu fühlen. Mit eingeschaltetem Hilfslicht leuchtet jeder Ring auf, sobald er stimmt: Die Rückmeldung kommt sofort, und jedes Rätsel zerfällt in kleine, klare Schritte.']],
       ['Eine Stimme, die für sie liest', [
         'Viele Lernspiele setzen stillschweigend voraus, dass das Kind die Anleitung lesen kann. Cryptex Vault nicht. Eine freundliche, aufgenommene Stimme liest jeden Titel und jede Anleitung vor, lobt nach jedem Sieg und liest die Lösung vor, wenn der Tresor aufgeht. Auch ein vierjähriges Kind, das noch nicht liest, spielt so vom ersten Level an allein.',
@@ -133,7 +133,7 @@ export const GUIDE = {
     lead: 'Les jeunes enfants apprennent mieux quand ils peuvent toucher, essayer et écouter. Voici comment Cryptex Vault en fait un jeu, et comment en tirer le meilleur à la maison.',
     s: [
       ['Apprendre avec les mains', [
-        `Entre 3 et 9 ans, les enfants comprennent mieux une idée quand ils peuvent agir dessus. Dans Cryptex Vault, chaque réponse est un geste{NB}: l’enfant fait glisser un anneau ou le touche deux fois jusqu’à ce que la bonne image, la bonne lettre ou le bon nombre soit sur la ligne dorée. L’idée reste concrète. Rien à écrire ni à taper{NB}: on regarde, on tourne, on vérifie.`,
+        `Entre 3 et 9 ans, les enfants comprennent mieux une idée quand ils peuvent agir dessus. Dans Cryptex Vault, chaque réponse est un geste{NB}: l’enfant fait glisser un anneau ou le touche deux fois jusqu’à ce que la bonne image, la bonne lettre ou le bon nombre soit sur la ligne marquée par les flèches. L’idée reste concrète. Rien à écrire ni à taper{NB}: on regarde, on tourne, on vérifie.`,
         `Avec les anneaux, se tromper ne coûte rien. Un mauvais tour se défait en tournant de nouveau{NB}: les enfants essaient, voient et corrigent sans avoir l’impression d’échouer. Avec la lumière d’aide, chaque anneau s’illumine dès qu’il est juste{NB}: le retour est immédiat et chaque puzzle se découpe en petites étapes claires.`]],
       ['Une voix qui lit pour eux', [
         `Beaucoup de jeux éducatifs supposent sans le dire que l’enfant sait lire les consignes. Pas Cryptex Vault. Un narrateur bienveillant, enregistré, lit à voix haute chaque titre et chaque consigne, félicite l’enfant après chaque victoire et lit la réponse quand le coffre s’ouvre. Un enfant de quatre ans qui ne lit pas encore peut jouer seul dès le premier niveau.`,
@@ -163,7 +163,7 @@ export const GUIDE = {
     lead: 'Crianças pequenas aprendem melhor quando podem tocar, tentar e ouvir. Veja como o Cryptex Vault transforma isso em brincadeira e como aproveitar ao máximo em casa.',
     s: [
       ['Aprender com as mãos', [
-        'Dos 3 aos 9 anos, as crianças entendem melhor uma ideia quando podem agir sobre ela. No Cryptex Vault, cada resposta é uma ação: a criança arrasta um anel ou toca duas vezes até que a figura, a letra ou o número certo fique na linha dourada. A ideia continua concreta. Não é preciso escrever nem digitar: olhar, girar e conferir.',
+        'Dos 3 aos 9 anos, as crianças entendem melhor uma ideia quando podem agir sobre ela. No Cryptex Vault, cada resposta é uma ação: a criança arrasta um anel ou toca duas vezes até que a figura, a letra ou o número certo fique na linha marcada com setas. A ideia continua concreta. Não é preciso escrever nem digitar: olhar, girar e conferir.',
         'Com os anéis, errar sai barato. Um giro errado é desfeito girando de volta, então as crianças tentam, veem e ajustam sem sentir que falharam. Com a luz de ajuda ligada, cada anel brilha assim que está certo: a resposta vem na hora e cada desafio vira pequenos passos claros.']],
       ['Uma voz que lê por elas', [
         'Muitos jogos educativos supõem, sem dizer, que a criança sabe ler as instruções. O Cryptex Vault não. Um narrador gravado e amigável lê em voz alta cada título e instrução, elogia depois de cada vitória e lê a resposta quando o cofre se abre. Uma criança de quatro anos que ainda não lê consegue jogar sozinha desde a primeira fase.',
@@ -193,7 +193,7 @@ export const GUIDE = {
     lead: 'I bambini piccoli imparano meglio quando possono toccare, provare e ascoltare. Ecco come Cryptex Vault lo trasforma in gioco, e come sfruttarlo al meglio a casa.',
     s: [
       ['Imparare con le mani', [
-        'Tra i 3 e i 9 anni i bambini capiscono meglio un’idea quando possono agire su di essa. In Cryptex Vault ogni risposta è un gesto: il bambino trascina un anello o lo tocca due volte finché l’immagine, la lettera o il numero giusto non è sulla linea dorata. L’idea resta concreta. Non serve scrivere né digitare: si guarda, si gira, si controlla.',
+        'Tra i 3 e i 9 anni i bambini capiscono meglio un’idea quando possono agire su di essa. In Cryptex Vault ogni risposta è un gesto: il bambino trascina un anello o lo tocca due volte finché l’immagine, la lettera o il numero giusto non è sulla linea con le frecce. L’idea resta concreta. Non serve scrivere né digitare: si guarda, si gira, si controlla.',
         'Con gli anelli sbagliare costa poco. Un giro sbagliato si annulla girando di nuovo, così i bambini provano, vedono e correggono senza sentirsi in difetto. Con la luce di aiuto accesa, ogni anello si illumina appena è giusto: il riscontro è immediato e ogni puzzle si scompone in piccoli passi chiari.']],
       ['Una voce che legge per loro', [
         'Molti giochi educativi danno per scontato che il bambino sappia leggere le istruzioni. Cryptex Vault no. Una voce registrata e amichevole legge ad alta voce ogni titolo e istruzione, fa i complimenti dopo ogni vittoria e legge la risposta quando la cassaforte si apre. Anche un bambino di quattro anni che non legge ancora può giocare da solo dal primo livello.',
