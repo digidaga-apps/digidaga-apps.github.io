@@ -3,24 +3,24 @@
 // The page loads nothing from YouTube until the visitor presses play (a local poster, then a youtube-nocookie.com iframe).
 export const YT_CHANNEL = 'https://www.youtube.com/@DigiDagaApps';
 export const YT_VIDEO = {
-  en: 'utYo1p4bTQo',
-  he: 'LHjqq0wQmNA',
-  es: 'RzeulwoIEzY',
-  de: 'k5_GHWjmfu8',
-  fr: 'fGtXbSOahdw',
-  pt: '2ukStu8HpmE',
-  it: 'WQ0a9kNzIFg',
+  en: 'qP7PRGtdrHI',
+  he: '5yzj3gm8MG0',
+  es: 'BkUF00kA4ZY',
+  de: 'WDzm0BneWkU',
+  fr: 'Nti5wz5qX1U',
+  pt: 'E9EG2FJP9SA',
+  it: 'Tvd44XxI8Fg',
 };
 export const YT_FALLBACK = 'en';
 // upload time of each film (VideoObject.uploadDate in the page's JSON-LD)
 export const YT_UPLOADED = {
-  en: '2026-11-29T16:48:59+02:00',
-  he: '2026-11-29T16:49:09+02:00',
-  es: '2026-11-29T16:49:21+02:00',
-  de: '2026-11-29T16:49:32+02:00',
-  fr: '2026-11-29T16:49:43+02:00',
-  pt: '2026-11-30T16:56:08+02:00',
-  it: '2026-11-30T16:56:21+02:00',
+  en: '2026-12-06T00:30:47+02:00',
+  he: '2026-12-06T00:30:51+02:00',
+  es: '2026-12-06T00:30:55+02:00',
+  de: '2026-12-07T01:21:35+02:00',
+  fr: '2026-12-07T01:21:41+02:00',
+  pt: '2026-12-07T01:21:46+02:00',
+  it: '2026-12-07T01:21:51+02:00',
 };
 export const VIDEO_T = {
   en: { h: 'Watch it in action', play: 'Play the video', note: 'The video loads from YouTube only once you press play.', channel: 'Watch on YouTube', inEn: '' },
