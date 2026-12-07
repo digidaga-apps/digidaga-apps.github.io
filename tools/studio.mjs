@@ -15,6 +15,21 @@ export const APPS = [
       it: 'Gira gli anelli e apri la cassaforte! Oltre 1.100 enigmi in 8 categorie e 7 lingue. Niente pubblicità, niente tracciamento, offline.',
     },
   },
+  {
+    slug: 'color-and-spell', icon: 'color-and-spell/img/icon-256.png', iconL: { he: 'color-and-spell/img/icon-256-he.png' }, name: 'Color & Spell',
+    nameL: { en: "Color & Spell", he: "צובעים ומאייתים", es: "Colorea y Deletrea", de: "Mal und Buchstabier", fr: "Colorie et Épelle", pt: "Pinte e Soletre", it: "Colora e Scrivi" },
+    live: false,   // flip with CS_PLAY_LIVE in colorspell.mjs once the Play listing is public
+    category: { en: "Education · Kids 3–7", he: "חינוך · ילדים 3–7", es: "Educación · Niños de 3 a 7", de: "Lernen · Kinder 3–7", fr: "Éducation · Enfants de 3 à 7 ans", pt: "Educação · Crianças de 3 a 7", it: "Istruzione · Bambini 3–7" },
+    blurb: {
+      en: "Kids 3 to 7 learn to read and spell words by coloring: 100 pictures, 15 colors and 7 narrated languages. No ads, no tracking, works offline.",
+      he: "ילדים בגילאי ⁦3⁩ עד ⁦7⁩ לומדים לקרוא ולאיית דרך צביעה: ⁦100⁩ ציורים, ⁦15⁩ צבעים ו־⁦7⁩ שפות עם קריינות. בלי פרסומות, בלי מעקב, עובד בלי אינטרנט.",
+      es: "Los niños de 3 a 7 años aprenden a leer y deletrear coloreando: 100 dibujos, 15 colores y 7 idiomas narrados. Sin anuncios, sin rastreo, sin conexión.",
+      de: "Kinder von 3 bis 7 lernen beim Ausmalen lesen und buchstabieren: 100 Bilder, 15 Farben und 7 vorgelesene Sprachen. Keine Werbung, kein Tracking, offline.",
+      fr: "Les 3 à 7 ans apprennent à lire et à épeler en coloriant : 100 dessins, 15 couleurs et 7 langues narrées. Aucune pub, aucun pistage, hors ligne.",
+      pt: "Crianças de 3 a 7 anos aprendem a ler e soletrar colorindo: 100 desenhos, 15 cores e 7 idiomas narrados. Sem anúncios, sem rastreamento, offline.",
+      it: "I bambini dai 3 ai 7 anni imparano a leggere e scrivere colorando: 100 disegni, 15 colori e 7 lingue narrate. Niente pubblicità, nessun tracciamento, offline.",
+    },
+  },
 ];
 
 export const STUDIO_T = {

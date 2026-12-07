@@ -1,4 +1,6 @@
-// Builds the static site: index.html, cryptex-vault/{index,privacy,support,parents-guide}.html, sitemap.xml, robots.txt.
+// Builds the static site: index.html, cryptex-vault/{index,privacy,support,parents-guide}.html,
+// color-and-spell/{index,privacy,support}.html (texts in tools/colorspell.json, exported from the game repo by its
+// tools/export_website.mjs), sitemap.xml, robots.txt.
 // Every page exists once per language: English at the root (x-default), the others under /<code>/ (he/, es/, de/, fr/,
 // pt/, it/), each with its own lang/dir, title, description, keywords, Open Graph tags, canonical and the full hreflang
 // set. Assets use root paths (/assets/, /cryptex-vault/img/), page links stay relative, so every link stays inside its
@@ -14,6 +16,7 @@ import { GUIDE, GUIDE_LINK, PLAY_ALT } from './guide.mjs';
 import { STUDIO_T, APPS } from './studio.mjs';
 import { YT_CHANNEL, YT_VIDEO, YT_FALLBACK, YT_UPLOADED, VIDEO_T } from './videos.mjs';
 import { PREFIX, OG_LOCALE, HREFLANG, keywords } from './seo.mjs';
+import { CS, CS_PLAY_LIVE, CS_PLAY_URL } from './colorspell.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPSTR = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/app_strings.json'), 'utf8'));
@@ -39,6 +42,11 @@ function videoSection(code) {
 }
 const mail = `<a class="mail" href="mailto:${EMAIL}" dir="ltr">${EMAIL}</a>`;
 
+// The apps with their own pages: folder, header icon + name per language, footer links.
+const CRYPTEX = { slug: 'cryptex-vault', icon: () => '/cryptex-vault/img/icon-256.png', name: () => 'Cryptex Vault', guide: true };
+const COLORSPELL = { slug: 'color-and-spell', icon: (code) => `/color-and-spell/img/icon-256${code === 'he' ? '-he' : ''}.png`,
+  name: (code) => CS[code].name, guide: false };
+
 // The studio root (index.html) has the studio's own header: Home · Apps · Contact. Every app page (cryptex-vault/*) has
 // the app's header: a small ‹ DigiDaga Apps back link, the app's icon and name, and its own sub-navigation.
 const pageUrl = (file, code) => `/${PREFIX[code]}${file.replace(/index\.html$/, '')}`;   // root path of a page in a language
@@ -50,11 +58,11 @@ function studioHeader(st, code, file) {
   ${langButtons(T[code].nav.lang, code, file)}
 </div></header>`;
 }
-function appHeader(t, st, page, code, file) {
+function appHeader(t, st, page, code, file, A = CRYPTEX) {
   const link = (key, href) => `<a href="${href}"${page === key ? ' aria-current="page"' : ''}>${esc(t.nav[key])}</a>`;
   return `<header class="top app-top"><div class="wrap top-in">
   <a class="back" href="../index.html" aria-label="${esc(st.nav.back)}"><span class="arr" aria-hidden="true">‹</span> ${STUDIO}</a>
-  <a class="brand" href="index.html"><img src="/cryptex-vault/img/icon-256.png" width="34" height="34" alt="" class="brand-icon"><span>Cryptex Vault</span></a>
+  <a class="brand" href="index.html"><img src="${A.icon(code)}" width="34" height="34" alt="" class="brand-icon"><span>${esc(A.name(code))}</span></a>
   <nav class="nav">${link('overview', 'index.html')}${link('privacy', 'privacy.html')}${link('support', 'support.html')}</nav>
   ${langButtons(t.nav.lang, code, file)}
 </div></header>`;
@@ -65,10 +73,10 @@ const studioFooter = (st) => `<footer class="foot"><div class="wrap">
   <p>${mail} · ${ytLink}</p>
   <p class="small">© 2026 ${STUDIO}</p>
 </div></footer>`;
-const appFooter = (t, st) => `<footer class="foot"><div class="wrap">
+const appFooter = (t, st, A = CRYPTEX) => `<footer class="foot"><div class="wrap">
   <p>${esc(t.footer)}</p>
-  <p><a href="privacy.html">${esc(t.app.privacyLink)}</a> · <a href="support.html">${esc(t.app.supportLink)}</a> · <a href="parents-guide.html">${esc(GUIDE_LINK[t.code])}</a> · ${ytLink} · ${mail}</p>
-  <p class="small">Cryptex Vault · © 2026 <a href="../index.html">${STUDIO}</a></p>
+  <p><a href="privacy.html">${esc(t.app.privacyLink)}</a> · <a href="support.html">${esc(t.app.supportLink)}</a>${A.guide ? ` · <a href="parents-guide.html">${esc(GUIDE_LINK[t.code])}</a>` : ''} · ${ytLink} · ${mail}</p>
+  <p class="small">${esc(A.name(t.code))} · © 2026 <a href="../index.html">${STUDIO}</a></p>
 </div></footer>`;
 
 function homeBody(st, code) {
@@ -83,8 +91,8 @@ function homeBody(st, code) {
 </section>
 <section class="wrap" id="apps"><h2>${esc(st.appsH)}</h2>
   <div class="apps-grid">${APPS.map((a) => `<a class="app-card" href="${a.slug}/index.html">
-    <img src="/${a.icon}" width="96" height="96" alt="">
-    <div><p class="cat">${esc(a.category[code])}</p><h3>${esc(a.name)}</h3><p>${esc(a.blurb[code])}</p><p class="soon">${esc(PLAY_LIVE ? PLAY_ALT[code] : T[code].soon)}</p><span class="btn">${esc(st.more)} <span class="arr" aria-hidden="true">→</span></span></div>
+    <img src="/${(a.iconL && a.iconL[code]) || a.icon}" width="96" height="96" alt="">
+    <div><p class="cat">${esc(a.category[code])}</p><h3>${esc((a.nameL && a.nameL[code]) || a.name)}</h3><p>${esc(a.blurb[code])}</p><p class="soon">${esc((a.live ?? PLAY_LIVE) ? PLAY_ALT[code] : T[code].soon)}</p><span class="btn">${esc(st.more)} <span class="arr" aria-hidden="true">→</span></span></div>
   </a>`).join('\n  ')}
   <div class="app-card more-soon" aria-hidden="true"><span class="plus">＋</span><p>${esc(st.appsSub)}</p></div></div>
 </section>
@@ -153,12 +161,72 @@ function guideBody(t, code) {
 </article></main>`;
 }
 
+// Color & Spell pages (texts: tools/colorspell.json via colorspell.mjs)
+const csPlayUrl = (code) => `${CS_PLAY_URL}&hl=${PLAY_HL[code]}`;
+const csPlayOrSoon = (t, code) => CS_PLAY_LIVE
+  ? `<p class="play-badge"><a href="${esc(csPlayUrl(code))}" rel="noopener"><img src="/cryptex-vault/img/badges/google-play-${code}.png" width="194" height="75" alt="${esc(PLAY_ALT[code])}"></a></p>`
+  : `<p class="soon">${esc(t.soon)}</p>`;
+const cards = (list) => list.map(([i, x, y]) => `<div class="card small-card"><div class="emo" aria-hidden="true">${i}</div><h3>${esc(x)}</h3><p>${esc(y)}</p></div>`).join('');
+// "Lead: rest" paragraphs show the lead in bold, as the game's own docs/privacy.html does
+const leadPara = (p) => { const i = p.indexOf(':'); return i > 0 && i < 40 ? `<p><b>${esc(p.slice(0, i + 1))}</b>${esc(p.slice(i + 1))}</p>` : `<p>${esc(p)}</p>`; };
+function csAppBody(t, code) {
+  const c = CS[code], w = c.website, g = c.guide;
+  return `<main>
+<section class="hero app-hero"><div class="wrap hero-row">
+  <img class="app-icon" src="${COLORSPELL.icon(code)}" width="160" height="160" alt="${esc(c.name)}">
+  <div><h1>${esc(c.name)}</h1><p class="tag">${esc(w.tagline)}</p><p class="lead">${esc(w.lead)}</p>
+  <ul class="chips">${w.chips.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+  ${csPlayOrSoon(t, code)}</div>
+</div></section>
+<section class="wrap"><h2>${esc(g.learnH)}</h2>
+  <div class="grid4">${cards(g.learn)}</div>
+</section>
+<section class="wrap"><h2>${esc(w.shotsH)}</h2>
+  <div class="shots">${[1, 2, 3].map((n, i) => `<img src="/color-and-spell/img/${code}-${n}.jpg" width="450" height="800" loading="lazy" alt="${esc(w.shotAlt[i])}">`).join('')}</div>
+</section>
+<section class="wrap"><h2>${esc(w.featH)}</h2>
+  <div class="grid4">${cards(w.feats)}</div>
+</section>
+<section class="wrap"><div class="contact"><h2>${esc(w.linksH)}</h2>
+  <p class="btns"><a class="btn" href="support.html">${esc(g.title)}</a> <a class="btn alt" href="privacy.html">${esc(w.privacyLink)}</a></p>
+  <p>${mail}</p></div></section>
+</main>`;
+}
+function csPrivacyBody(t, code) {
+  const c = CS[code], p = c.privacy;
+  return `<main class="doc"><div class="wrap narrow">
+  <h1>${esc(p.title)}</h1>
+  <p class="sub">${esc(c.name)} · ${STUDIO}</p>
+  <p class="small">${esc(p.updated)}: ${esc(c.updatedDate)}</p>
+  <section>${p.paragraphs.map(leadPara).join('\n  ')}</section>
+  <div class="summary"><p>${esc(p.contactAsk)}</p><p>${mail}</p></div>
+</div></main>`;
+}
+function csSupportBody(t, code) {
+  const c = CS[code], g = c.guide, s = t.support;
+  return `<main class="doc"><div class="wrap narrow">
+  <h1>${esc(g.title)}</h1>
+  <p class="sub">${esc(g.family)}</p>
+  <div class="summary"><p>${mail}</p></div>
+  <section><h2>${esc(g.howH)}</h2>${g.how.map(([i, x, y]) => `<p><b>${i} ${esc(x)}:</b> ${esc(y)}</p>`).join('')}</section>
+  <section><h2>${esc(g.modesH)}</h2>${[g.helper, g.reader].map(([x, y]) => `<p><b>${esc(x)}:</b> ${esc(y)}</p>`).join('')}<p>${esc(g.modesNote)}</p></section>
+  <section><h2>${esc(g.featH)}</h2>${g.feat.map(([i, x, y]) => `<p><b>${i} ${esc(x)}:</b> ${esc(y)}</p>`).join('')}</section>
+  <section><h2>${esc(g.safeH)}</h2><ul>${g.safe.map(([i, x]) => `<li>${i} ${esc(x)}</li>`).join('')}</ul></section>
+  <div class="contact"><h2>${esc(s.contactH)}</h2><p>${esc(s.contact)}</p><p>${mail}</p></div>
+</div></main>`;
+}
+
 const PAGES = [
   { file: 'index.html', key: 'home', studio: true, body: (t, st, code) => homeBody(st, code), meta: (t, st) => st },
   { file: 'cryptex-vault/index.html', key: 'app', page: 'overview', body: (t, st, code) => appBody(t, code), meta: (t) => t.app },
   { file: 'cryptex-vault/privacy.html', key: 'privacy', page: 'privacy', body: (t, st, code) => privacyBody(t, code), meta: (t) => t.privacy },
   { file: 'cryptex-vault/support.html', key: 'support', page: 'support', body: (t, st, code) => supportBody(t, code), meta: (t) => t.support },
   { file: 'cryptex-vault/parents-guide.html', key: 'guide', page: 'guide', body: (t, st, code) => guideBody(t, code), meta: (t) => GUIDE[t.code], article: true },
+  { file: 'color-and-spell/index.html', key: 'app', page: 'overview', app: COLORSPELL, body: (t, st, code) => csAppBody(t, code), meta: (t) => CS[t.code].website },
+  { file: 'color-and-spell/privacy.html', key: 'privacy', page: 'privacy', app: COLORSPELL, body: (t, st, code) => csPrivacyBody(t, code),
+    meta: (t) => ({ title: `${CS[t.code].privacy.title} · ${CS[t.code].name} · ${STUDIO}`, desc: CS[t.code].privacy.paragraphs[0] }) },
+  { file: 'color-and-spell/support.html', key: 'support', page: 'support', app: COLORSPELL, body: (t, st, code) => csSupportBody(t, code),
+    meta: (t) => ({ title: `${T[t.code].support.h1} · ${CS[t.code].name} · ${STUDIO}`, desc: CS[t.code].guide.family }) },
 ];
 for (const l of LANGS) T[l.code].code = l.code;
 
@@ -183,9 +251,20 @@ function video(code) {
     embedUrl: `https://www.youtube.com/embed/${id}`, url: `https://www.youtube.com/watch?v=${id}`, inLanguage: HREFLANG[pc],
     publisher: { '@id': ORG_ID }, about: { '@id': APP_ID } };
 }
+const CS_ID = `${SITE}/color-and-spell/#app`;
+const csApp = (code) => ({ '@type': 'MobileApplication', '@id': CS_ID, name: 'Color & Spell', alternateName: CS[code].name,
+  url: `${SITE}${pageUrl('color-and-spell/index.html', code)}`, description: CS[code].website.desc, operatingSystem: 'Android',
+  applicationCategory: 'EducationalApplication', applicationSubCategory: 'Kids coloring and reading game', inLanguage: LANGS.map((l) => HREFLANG[l.code]),
+  image: `${SITE}${COLORSPELL.icon(code)}`, screenshot: [1, 2, 3].map((n) => `${SITE}/color-and-spell/img/${code}-${n}.jpg`),
+  audience: { '@type': 'PeopleAudience', suggestedMinAge: 3, suggestedMaxAge: 7 },
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  ...(CS_PLAY_LIVE ? { installUrl: csPlayUrl(code), downloadUrl: csPlayUrl(code), sameAs: [CS_PLAY_URL] } : {}),
+  publisher: { '@id': ORG_ID }, author: { '@id': ORG_ID } });
 function graph(P, code, m) {
   const url = `${SITE}${pageUrl(P.file, code)}`, lang = HREFLANG[code];
   const page = { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: m.title, description: m.desc, inLanguage: lang, isPartOf: { '@id': SITE_ID } };
+  if (P.app === COLORSPELL) return [org, website(code), csApp(code), P.key === 'app'
+    ? { ...page, about: { '@id': CS_ID }, mainEntity: { '@id': CS_ID } } : { ...page, about: { '@id': CS_ID } }];
   if (P.key === 'home') return [org, website(code), { ...page, about: { '@id': ORG_ID } }];
   if (P.key === 'app') return [org, website(code), app(code), video(code), { ...page, about: { '@id': APP_ID }, mainEntity: { '@id': APP_ID } }];
   if (P.article) return [org, website(code), app(code), { '@type': 'Article', '@id': `${url}#article`, headline: m.h1, description: m.desc, url,
@@ -194,6 +273,9 @@ function graph(P, code, m) {
   return [org, website(code), app(code), { ...page, about: { '@id': APP_ID } }];
 }
 
+const csKeywords = (key, code) => ['Color & Spell', CS[code].name, STUDIO,
+  ...(key === 'app' ? CS[code].keywords : key === 'privacy' ? [CS[code].privacy.title] : [T[code].support.h1])]
+  .filter((x, i, a) => a.indexOf(x) === i).join(', ');
 const files = [];
 for (const P of PAGES) {
   for (const l of LANGS) {
@@ -209,7 +291,7 @@ for (const P of PAGES) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(m.title)}</title>
 <meta name="description" content="${esc(m.desc)}">
-<meta name="keywords" content="${esc(keywords(P.key, code))}">
+<meta name="keywords" content="${esc(P.app === COLORSPELL ? csKeywords(P.key, code) : keywords(P.key, code))}">
 ${P.studio && code === 'en' ? `<meta name="google-site-verification" content="${GOOGLE_VERIFY}" />\n` : ''}<link rel="canonical" href="${url}">
 ${alts}
 <meta property="og:type" content="${P.article ? 'article' : 'website'}">
@@ -219,10 +301,10 @@ ${alts}
 <meta property="og:url" content="${url}">
 <meta property="og:locale" content="${OG_LOCALE[code]}">
 ${LANGS.filter((x) => x.code !== code).map((x) => `<meta property="og:locale:alternate" content="${OG_LOCALE[x.code]}">`).join('\n')}
-<meta property="og:image" content="${SITE}/cryptex-vault/img/og-${code}.jpg">
+<meta property="og:image" content="${SITE}/${(P.app || CRYPTEX).slug}/img/og-${code}.jpg">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
-<meta property="og:image:alt" content="Cryptex Vault">
+<meta property="og:image:alt" content="${esc((P.app || CRYPTEX).name(code))}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph(P, code, m) }).replace(/</g, '\\u003c')}</script>
 <link rel="icon" href="/assets/favicon-64.png" type="image/png">
@@ -232,9 +314,9 @@ ${LANGS.filter((x) => x.code !== code).map((x) => `<meta property="og:locale:alt
 </head>
 <body>
 <div class="lang-block" data-lang="${code}">
-${P.studio ? studioHeader(st, code, P.file) : appHeader(t, st, P.page, code, P.file)}
+${P.studio ? studioHeader(st, code, P.file) : appHeader(t, st, P.page, code, P.file, P.app)}
 ${P.body(t, st, code)}
-${P.studio ? studioFooter(st) : appFooter(t, st)}
+${P.studio ? studioFooter(st) : appFooter(t, st, P.app)}
 </div>
 </body>
 </html>
