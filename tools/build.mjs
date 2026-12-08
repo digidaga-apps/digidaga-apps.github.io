@@ -20,6 +20,17 @@ import { CS, CS_PLAY_LIVE, CS_PLAY_URL } from './colorspell.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPSTR = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/app_strings.json'), 'utf8'));
+// "A peek inside": the Google Play screenshots of each app (DigiDaga/tools/export_site_shots.py writes them + alt texts)
+const SHOTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/shots.json'), 'utf8'));
+const nn = (i) => String(i).padStart(2, '0');
+// a swipeable strip: the phone shots on small screens, the 10" tablet shots (landscape) on wide ones
+function shotsSection(slug, code, h) {
+  const s = SHOTS[slug], dir = `/${slug}/img/shots/${code}`;
+  return `<section class="wrap"><h2>${esc(h)}</h2>
+  <ul class="strip">${s.alt[code].map((alt, i) => `<li><picture><source media="(min-width: 900px)" srcset="${dir}-t${nn(i + 1)}.webp" width="960" height="600"><img src="${dir}-${nn(i + 1)}.webp" width="450" height="800"${i > 1 ? ' loading="lazy"' : ''} alt="${esc(alt)}"></picture></li>`).join('')}</ul>
+</section>`;
+}
+const shotUrls = (slug, code) => [1, 2, 3].map((n) => `https://digidaga-apps.github.io/${slug}/img/shots/${code}-${nn(n)}.webp`);
 const SITE = 'https://digidaga-apps.github.io';
 // Google Search Console ownership check: only the studio root (index.html) needs it.
 const GOOGLE_VERIFY = '_z3Pok1uV_3z_Iuw-fsvqXsyEW5w7mO15_mXhzZbYLs';
@@ -31,12 +42,12 @@ const playOrSoon = (t, code) => PLAY_LIVE
   ? `<p class="play-badge"><a href="${esc(playUrl(code))}" rel="noopener"><img src="/cryptex-vault/img/badges/google-play-${code}.png" width="194" height="75" alt="${esc(PLAY_ALT[code])}"></a></p>`
   : `<p class="soon">${esc(t.soon)}</p>`;
 // promo film: a local poster button; site.js swaps in the YouTube player on click (nothing from YouTube before that)
-function videoSection(code) {
-  const v = VIDEO_T[code], own = !!YT_VIDEO[code], id = YT_VIDEO[code] || YT_VIDEO[YT_FALLBACK], pc = own ? code : YT_FALLBACK;
+function videoSection(code, ids = YT_VIDEO, img = '/cryptex-vault/img') {
+  const v = VIDEO_T[code], own = !!ids[code], id = ids[code] || ids[YT_FALLBACK], pc = own ? code : YT_FALLBACK;
   const hl = PLAY_HL[code];
   return `<section class="wrap"><h2>${esc(v.h)}</h2>
   <div class="video"><button type="button" class="yt" data-yt="${esc(id)}" data-hl="${esc(hl)}" aria-label="${esc(v.play)}${own ? '' : ` (${esc(v.inEn)})`}">
-    <img src="/cryptex-vault/img/video-${pc}.jpg" width="960" height="540" loading="lazy" alt=""><span class="yt-play" aria-hidden="true"></span></button></div>
+    <img src="${img}/video-${pc}.jpg" width="960" height="540" loading="lazy" alt=""><span class="yt-play" aria-hidden="true"></span></button></div>
   <p class="video-note">${own ? '' : `<strong>${esc(v.inEn)}.</strong> `}${esc(v.note)} <a href="${esc(YT_CHANNEL)}" rel="noopener">${esc(v.channel)} <span class="arr" aria-hidden="true">→</span></a></p>
 </section>`;
 }
@@ -113,9 +124,7 @@ ${videoSection(code)}
 <section class="wrap"><h2>${esc(a.learnH)}</h2>
   <div class="grid4">${LEARN_ORDER.map((k) => `<div class="card small-card"><div class="emo" aria-hidden="true">${LEARN_ICON[k]}</div><h3>${esc(learn[k][0])}</h3><p>${esc(learn[k][1])}</p></div>`).join('')}</div>
 </section>
-<section class="wrap"><h2>${esc(a.shotsH)}</h2>
-  <div class="shots">${[1, 2, 3].map((n, i) => `<img src="/cryptex-vault/img/${code}-${n}.jpg" width="450" height="975" loading="lazy" alt="${esc(a.shotAlt[i])}">`).join('')}</div>
-</section>
+${shotsSection('cryptex-vault', code, a.shotsH)}
 <section class="wrap"><h2>${esc(a.featH)}</h2>
   <div class="grid4">${a.feats.map(([i, x, y]) => `<div class="card small-card"><div class="emo" aria-hidden="true">${i}</div><h3>${esc(x)}</h3><p>${esc(y)}</p></div>`).join('')}</div>
 </section>
@@ -163,6 +172,9 @@ function guideBody(t, code) {
 
 // Color & Spell pages (texts: tools/colorspell.json via colorspell.mjs)
 const csPlayUrl = (code) => `${CS_PLAY_URL}&hl=${PLAY_HL[code]}`;
+// the promo film shows only once the app is live: the films stay unlisted until launch (their descriptions link to Play)
+const CS_VIDEO = Object.fromEntries(Object.entries(CS).filter(([, c]) => c.video).map(([k, c]) => [k, c.video.id]));
+const csVideoOn = CS_PLAY_LIVE && !!CS_VIDEO[YT_FALLBACK];
 const csPlayOrSoon = (t, code) => CS_PLAY_LIVE
   ? `<p class="play-badge"><a href="${esc(csPlayUrl(code))}" rel="noopener"><img src="/cryptex-vault/img/badges/google-play-${code}.png" width="194" height="75" alt="${esc(PLAY_ALT[code])}"></a></p>`
   : `<p class="soon">${esc(t.soon)}</p>`;
@@ -178,12 +190,11 @@ function csAppBody(t, code) {
   <ul class="chips">${w.chips.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
   ${csPlayOrSoon(t, code)}</div>
 </div></section>
+${csVideoOn ? videoSection(code, CS_VIDEO, '/color-and-spell/img') : ''}
 <section class="wrap"><h2>${esc(g.learnH)}</h2>
   <div class="grid4">${cards(g.learn)}</div>
 </section>
-<section class="wrap"><h2>${esc(w.shotsH)}</h2>
-  <div class="shots">${[1, 2, 3].map((n, i) => `<img src="/color-and-spell/img/${code}-${n}.jpg" width="450" height="800" loading="lazy" alt="${esc(w.shotAlt[i])}">`).join('')}</div>
-</section>
+${shotsSection('color-and-spell', code, w.shotsH)}
 <section class="wrap"><h2>${esc(w.featH)}</h2>
   <div class="grid4">${cards(w.feats)}</div>
 </section>
@@ -192,13 +203,16 @@ function csAppBody(t, code) {
   <p>${mail}</p></div></section>
 </main>`;
 }
+// "This website: ..." from the studio policy (cryptex-vault/privacy.html), the section that covers this site
+const siteNote = (code) => { const [h, ps] = T[code].privacy.s.find(([, x]) => x.join(' ').includes('youtube-nocookie'));
+  return `${h}: ${ps.join(' ')}`; };
 function csPrivacyBody(t, code) {
   const c = CS[code], p = c.privacy;
   return `<main class="doc"><div class="wrap narrow">
   <h1>${esc(p.title)}</h1>
   <p class="sub">${esc(c.name)} · ${STUDIO}</p>
   <p class="small">${esc(p.updated)}: ${esc(c.updatedDate)}</p>
-  <section>${p.paragraphs.map(leadPara).join('\n  ')}</section>
+  <section>${[...p.paragraphs.slice(0, -1), siteNote(code), p.paragraphs.at(-1)].map(leadPara).join('\n  ')}</section>
   <div class="summary"><p>${esc(p.contactAsk)}</p><p>${mail}</p></div>
 </div></main>`;
 }
@@ -239,7 +253,7 @@ const website = (code) => ({ '@type': 'WebSite', '@id': SITE_ID, name: STUDIO, u
 const app = (code) => ({ '@type': 'MobileApplication', '@id': APP_ID, name: 'Cryptex Vault', alternateName: 'Cryptex Vault: Learning Games',
   url: `${SITE}${pageUrl('cryptex-vault/index.html', code)}`, description: T[code].app.desc, operatingSystem: 'Android',
   applicationCategory: 'EducationalApplication', applicationSubCategory: 'Kids puzzle game', inLanguage: LANGS.map((l) => HREFLANG[l.code]),
-  image: `${SITE}/cryptex-vault/img/icon-256.png`, screenshot: [1, 2, 3].map((n) => `${SITE}/cryptex-vault/img/${code}-${n}.jpg`),
+  image: `${SITE}/cryptex-vault/img/icon-256.png`, screenshot: shotUrls('cryptex-vault', code),
   audience: { '@type': 'PeopleAudience', suggestedMinAge: 3, suggestedMaxAge: 9 },
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   ...(PLAY_LIVE ? { installUrl: playUrl(code), downloadUrl: playUrl(code) } : {}),
@@ -255,15 +269,22 @@ const CS_ID = `${SITE}/color-and-spell/#app`;
 const csApp = (code) => ({ '@type': 'MobileApplication', '@id': CS_ID, name: 'Color & Spell', alternateName: CS[code].name,
   url: `${SITE}${pageUrl('color-and-spell/index.html', code)}`, description: CS[code].website.desc, operatingSystem: 'Android',
   applicationCategory: 'EducationalApplication', applicationSubCategory: 'Kids coloring and reading game', inLanguage: LANGS.map((l) => HREFLANG[l.code]),
-  image: `${SITE}${COLORSPELL.icon(code)}`, screenshot: [1, 2, 3].map((n) => `${SITE}/color-and-spell/img/${code}-${n}.jpg`),
+  image: `${SITE}${COLORSPELL.icon(code)}`, screenshot: shotUrls('color-and-spell', code),
   audience: { '@type': 'PeopleAudience', suggestedMinAge: 3, suggestedMaxAge: 7 },
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   ...(CS_PLAY_LIVE ? { installUrl: csPlayUrl(code), downloadUrl: csPlayUrl(code), sameAs: [CS_PLAY_URL] } : {}),
   publisher: { '@id': ORG_ID }, author: { '@id': ORG_ID } });
+function csVideo(code) {
+  const pc = CS_VIDEO[code] ? code : YT_FALLBACK, id = CS_VIDEO[pc];
+  return { '@type': 'VideoObject', name: `${CS[code].name} – ${VIDEO_T[code].h}`, description: CS[code].website.desc,
+    thumbnailUrl: `${SITE}/color-and-spell/img/video-${pc}.jpg`, uploadDate: CS[pc].video.uploaded,
+    embedUrl: `https://www.youtube.com/embed/${id}`, url: `https://www.youtube.com/watch?v=${id}`, inLanguage: HREFLANG[pc],
+    publisher: { '@id': ORG_ID }, about: { '@id': CS_ID } };
+}
 function graph(P, code, m) {
   const url = `${SITE}${pageUrl(P.file, code)}`, lang = HREFLANG[code];
   const page = { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: m.title, description: m.desc, inLanguage: lang, isPartOf: { '@id': SITE_ID } };
-  if (P.app === COLORSPELL) return [org, website(code), csApp(code), P.key === 'app'
+  if (P.app === COLORSPELL) return [org, website(code), csApp(code), ...(P.key === 'app' && csVideoOn ? [csVideo(code)] : []), P.key === 'app'
     ? { ...page, about: { '@id': CS_ID }, mainEntity: { '@id': CS_ID } } : { ...page, about: { '@id': CS_ID } }];
   if (P.key === 'home') return [org, website(code), { ...page, about: { '@id': ORG_ID } }];
   if (P.key === 'app') return [org, website(code), app(code), video(code), { ...page, about: { '@id': APP_ID }, mainEntity: { '@id': APP_ID } }];

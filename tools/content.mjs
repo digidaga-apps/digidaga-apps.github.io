@@ -2,7 +2,7 @@
 // In-app names (Settings, Restore Purchase, Show nikkud …) are copied from the app's own strings, so they match the screen.
 export const EMAIL = 'digidaga.apps@gmail.com';
 export const STUDIO = 'DigiDaga Apps';
-export const APP = 'Cryptex Vault: Kids Puzzles';
+export const APP = 'Cryptex Vault: Learning Games';
 // Google Play: flip PLAY_LIVE to true once the listing is approved and public, then node tools/build.mjs and publish.
 // true: the app page shows the official "Get it on Google Play" badge (img/badges/google-play-<lang>.png, from Google's
 // badge page) linking to the listing in the page's language, and the studio card says it is available; false: "Coming soon".
@@ -25,9 +25,9 @@ export const T = {
   en: {
     nav: { home: 'Home', overview: 'Overview', privacy: 'Privacy', support: 'Support', lang: 'Language' },
     footer: 'Made with care for curious kids and their grown-ups.',
-    soon: 'Coming soon to Google Play and the App Store',
+    soon: 'Coming soon to Google Play',
     app: {
-      title: 'Cryptex Vault: Kids Puzzles · DigiDaga Apps',
+      title: 'Cryptex Vault: Learning Games · DigiDaga Apps',
       desc: 'A puzzle game for ages 3 to 9: over 1,100 puzzles in 8 categories and 7 languages. No ads, no tracking, works offline.',
       tagline: 'Turn the rings. Crack the vault!',
       lead: 'A colourful vault with turning rings: line up the right pictures, letters or numbers on the line with the arrows and the vault opens. Every puzzle builds a real skill.',
@@ -51,7 +51,7 @@ export const T = {
       title: 'Privacy Policy · Cryptex Vault · DigiDaga Apps',
       desc: 'Cryptex Vault collects no personal data: no ads, no analytics, no tracking. Progress stays on the device.',
       h1: 'Privacy Policy',
-      sub: 'Cryptex Vault: Kids Puzzles, by DigiDaga Apps',
+      sub: 'Cryptex Vault: Learning Games, by DigiDaga Apps',
       updated: 'Last updated:',
       summaryH: 'In short',
       summary: ['We collect no personal data. Nothing is collected, stored on our side or sent anywhere.',
@@ -60,7 +60,7 @@ export const T = {
         'The only purchase is an optional one-time unlock, handled entirely by Google Play or the Apple App Store, behind a grown-ups’ gate.',
         'Questions? Write to us at the address below.'],
       s: [
-        ['Who we are', ['Cryptex Vault: Kids Puzzles (“the app”) is made by DigiDaga Apps (“we”). This policy explains how the app handles information. It applies to the Android and iOS versions and to this website.']],
+        ['Who we are', ['Cryptex Vault: Learning Games (“the app”) is made by DigiDaga Apps (“we”). This policy explains how the app handles information. It applies to the Android and iOS versions and to this website.']],
         ['Information we collect', ['None. The app has no accounts and no sign-in. It does not collect names, email addresses, phone numbers, photos, voice, location, contacts, device identifiers or advertising identifiers, and it never asks a child for personal information.',
           'The app does not ask for access to the camera, microphone, location, contacts or photos.']],
         ['What stays on the device', ['To remember where your child is, the app saves game progress, stars, stickers and settings (such as language, sound and nikkud) in the app’s local storage on the device itself. This information never leaves the device and is not sent to us or to anyone else.',
@@ -102,9 +102,9 @@ export const T = {
   he: {
     nav: { home: 'בית', overview: 'סקירה', privacy: 'פרטיות', support: 'תמיכה', lang: 'שפה' },
     footer: 'נוצר באהבה לילדים סקרנים ולמבוגרים שלהם.',
-    soon: 'בקרוב ב־Google Play וב־App Store',
+    soon: 'בקרוב ב־Google Play',
     app: {
-      title: 'Cryptex Vault: חידות לילדים · DigiDaga Apps',
+      title: 'Cryptex Vault: משחקי חשיבה · DigiDaga Apps',
       desc: 'משחק חידות לגילאי 3 עד 9: יותר מ־1,100 חידות ב־8 קטגוריות וב־7 שפות. בלי פרסומות, בלי מעקב, עובד בלי אינטרנט.',
       tagline: 'מסובבים את הגלגלות. פותחים את הכספת!',
       lead: 'כספת צבעונית עם גלגלות מסתובבות: מסדרים את התמונות, האותיות או המספרים הנכונים על הקו המסומן בחצים, והכספת נפתחת. כל חידה מפתחת מיומנות אמיתית.',
@@ -128,7 +128,7 @@ export const T = {
       title: 'מדיניות פרטיות · Cryptex Vault · DigiDaga Apps',
       desc: 'Cryptex Vault לא אוסף שום מידע אישי: בלי פרסומות, בלי ניתוח נתונים, בלי מעקב. ההתקדמות נשמרת במכשיר.',
       h1: 'מדיניות פרטיות',
-      sub: 'Cryptex Vault: חידות לילדים, מאת DigiDaga Apps',
+      sub: 'Cryptex Vault: משחקי חשיבה, מאת DigiDaga Apps',
       updated: 'עודכן לאחרונה:',
       summaryH: 'בקצרה',
       summary: ['איננו אוספים שום מידע אישי. שום דבר לא נאסף, לא נשמר אצלנו ולא נשלח לשום מקום.',
@@ -137,7 +137,7 @@ export const T = {
         'הרכישה היחידה היא פתיחה חד־פעמית אופציונלית, שמטופלת כולה על ידי Google Play או App Store של Apple, מאחורי שער למבוגרים.',
         'שאלות? כתבו לנו לכתובת שבהמשך.'],
       s: [
-        ['מי אנחנו', ['Cryptex Vault: חידות לילדים („האפליקציה”) נוצרה על ידי DigiDaga Apps („אנחנו”). מדיניות זו מסבירה איך האפליקציה מטפלת במידע. היא חלה על גרסאות Android ו־iOS ועל אתר זה.']],
+        ['מי אנחנו', ['Cryptex Vault: משחקי חשיבה („האפליקציה”) נוצרה על ידי DigiDaga Apps („אנחנו”). מדיניות זו מסבירה איך האפליקציה מטפלת במידע. היא חלה על גרסאות Android ו־iOS ועל אתר זה.']],
         ['איזה מידע אנחנו אוספים', ['שום מידע. באפליקציה אין חשבונות ואין התחברות. היא לא אוספת שמות, כתובות דוא״ל, מספרי טלפון, תמונות, קול, מיקום, אנשי קשר, מזהי מכשיר או מזהי פרסום, ואף פעם לא מבקשת מילד מידע אישי.',
           'האפליקציה לא מבקשת גישה למצלמה, למיקרופון, למיקום, לאנשי הקשר או לתמונות.']],
         ['מה נשמר במכשיר', ['כדי לזכור איפה הילדים עומדים, האפליקציה שומרת את ההתקדמות, הכוכבים, המדבקות וההגדרות (כמו שפה, צליל וניקוד) באחסון המקומי של האפליקציה במכשיר עצמו. המידע הזה אף פעם לא יוצא מהמכשיר ולא נשלח אלינו או לאף אחד אחר.',
@@ -179,9 +179,9 @@ export const T = {
   es: {
     nav: { home: 'Inicio', overview: 'Presentación', privacy: 'Privacidad', support: 'Ayuda', lang: 'Idioma' },
     footer: 'Hecho con cariño para niños curiosos y sus mayores.',
-    soon: 'Muy pronto en Google Play y en la App Store',
+    soon: 'Muy pronto en Google Play',
     app: {
-      title: 'Cryptex Vault: acertijos para niños · DigiDaga Apps',
+      title: 'Cryptex Vault: Juego educativo · DigiDaga Apps',
       desc: 'Un juego de acertijos para niños de 3 a 9 años: más de 1.100 acertijos en 8 categorías y 7 idiomas. Sin anuncios, sin rastreo, sin conexión.',
       tagline: 'Gira los anillos. ¡Abre la caja fuerte!',
       lead: 'Una caja fuerte de colores con anillos que giran: alinea las imágenes, letras o números correctos en la línea marcada con flechas y la caja se abre. Cada acertijo desarrolla una habilidad real.',
@@ -205,7 +205,7 @@ export const T = {
       title: 'Política de privacidad · Cryptex Vault · DigiDaga Apps',
       desc: 'Cryptex Vault no recopila datos personales: sin anuncios, sin analíticas, sin rastreo. El progreso se queda en el dispositivo.',
       h1: 'Política de privacidad',
-      sub: 'Cryptex Vault: acertijos para niños, de DigiDaga Apps',
+      sub: 'Cryptex Vault: Juego educativo, de DigiDaga Apps',
       updated: 'Última actualización:',
       summaryH: 'En resumen',
       summary: ['No recopilamos datos personales. Nada se recopila, se guarda en nuestros sistemas ni se envía a ninguna parte.',
@@ -214,7 +214,7 @@ export const T = {
         'La única compra es un desbloqueo opcional de pago único, gestionado por completo por Google Play o la App Store de Apple, tras un control para adultos.',
         '¿Preguntas? Escríbenos a la dirección de abajo.'],
       s: [
-        ['Quiénes somos', ['Cryptex Vault: acertijos para niños («la app») está hecha por DigiDaga Apps («nosotros»). Esta política explica cómo trata la app la información. Se aplica a las versiones de Android e iOS y a este sitio web.']],
+        ['Quiénes somos', ['Cryptex Vault: Juego educativo («la app») está hecha por DigiDaga Apps («nosotros»). Esta política explica cómo trata la app la información. Se aplica a las versiones de Android e iOS y a este sitio web.']],
         ['Información que recopilamos', ['Ninguna. La app no tiene cuentas ni inicio de sesión. No recopila nombres, correos electrónicos, teléfonos, fotos, voz, ubicación, contactos, identificadores del dispositivo ni identificadores publicitarios, y nunca pide datos personales a un niño.',
           'La app no pide acceso a la cámara, el micrófono, la ubicación, los contactos ni las fotos.']],
         ['Lo que se queda en el dispositivo', ['Para recordar por dónde va tu hijo, la app guarda el progreso, las estrellas, las pegatinas y los ajustes (como idioma, sonido y nikud) en el almacenamiento local de la app en el propio dispositivo. Esta información nunca sale del dispositivo ni se nos envía a nosotros ni a nadie.',
@@ -256,9 +256,9 @@ export const T = {
   de: {
     nav: { home: 'Start', overview: 'Überblick', privacy: 'Datenschutz', support: 'Hilfe', lang: 'Sprache' },
     footer: 'Mit Liebe gemacht für neugierige Kinder und ihre Erwachsenen.',
-    soon: 'Bald bei Google Play und im App Store',
+    soon: 'Bald bei Google Play',
     app: {
-      title: 'Cryptex Vault: Rätsel für Kinder · DigiDaga Apps',
+      title: 'Cryptex Vault: Lernspiele · DigiDaga Apps',
       desc: 'Ein Rätselspiel für Kinder von 3 bis 9: über 1.100 Rätsel in 8 Kategorien und 7 Sprachen. Keine Werbung, kein Tracking, offline spielbar.',
       tagline: 'Dreh die Ringe. Knack den Tresor!',
       lead: 'Ein bunter Tresor mit drehbaren Ringen: Bring die richtigen Bilder, Buchstaben oder Zahlen auf die Linie mit den Pfeilen, und der Tresor geht auf. Jedes Rätsel fördert eine echte Fähigkeit.',
@@ -282,7 +282,7 @@ export const T = {
       title: 'Datenschutzerklärung · Cryptex Vault · DigiDaga Apps',
       desc: 'Cryptex Vault erhebt keine personenbezogenen Daten: keine Werbung, keine Analyse, kein Tracking. Der Fortschritt bleibt auf dem Gerät.',
       h1: 'Datenschutzerklärung',
-      sub: 'Cryptex Vault: Rätsel für Kinder, von DigiDaga Apps',
+      sub: 'Cryptex Vault: Lernspiele, von DigiDaga Apps',
       updated: 'Zuletzt aktualisiert:',
       summaryH: 'Kurz gesagt',
       summary: ['Wir erheben keine personenbezogenen Daten. Nichts wird gesammelt, bei uns gespeichert oder irgendwohin gesendet.',
@@ -291,7 +291,7 @@ export const T = {
         'Der einzige Kauf ist eine optionale, einmalige Freischaltung, die vollständig über Google Play oder den Apple App Store läuft, hinter einer Erwachsenen-Sperre.',
         'Fragen? Schreib uns an die Adresse unten.'],
       s: [
-        ['Wer wir sind', ['Cryptex Vault: Rätsel für Kinder („die App“) wird von DigiDaga Apps („wir“) entwickelt. Diese Erklärung beschreibt, wie die App mit Informationen umgeht. Sie gilt für die Android- und iOS-Version und für diese Website.']],
+        ['Wer wir sind', ['Cryptex Vault: Lernspiele („die App“) wird von DigiDaga Apps („wir“) entwickelt. Diese Erklärung beschreibt, wie die App mit Informationen umgeht. Sie gilt für die Android- und iOS-Version und für diese Website.']],
         ['Welche Daten wir erheben', ['Keine. Die App hat keine Konten und keine Anmeldung. Sie erhebt keine Namen, E-Mail-Adressen, Telefonnummern, Fotos, Sprachaufnahmen, Standortdaten, Kontakte, Geräte-IDs oder Werbe-IDs und fragt Kinder nie nach persönlichen Angaben.',
           'Die App fragt nicht nach Zugriff auf Kamera, Mikrofon, Standort, Kontakte oder Fotos.']],
         ['Was auf dem Gerät bleibt', ['Damit die App weiß, wo dein Kind steht, speichert sie Fortschritt, Sterne, Sticker und Einstellungen (etwa Sprache, Ton und Nikud) im lokalen Speicher der App auf dem Gerät selbst. Diese Daten verlassen das Gerät nie und werden weder an uns noch an andere gesendet.',
@@ -333,9 +333,9 @@ export const T = {
   fr: {
     nav: { home: 'Accueil', overview: 'Présentation', privacy: 'Confidentialité', support: 'Aide', lang: 'Langue' },
     footer: 'Fait avec soin pour les enfants curieux et leurs grands.',
-    soon: 'Bientôt sur Google Play et l’App Store',
+    soon: 'Bientôt sur Google Play',
     app: {
-      title: 'Cryptex Vault : énigmes pour enfants · DigiDaga Apps',
+      title: 'Cryptex Vault : Jeux éducatifs · DigiDaga Apps',
       desc: 'Un jeu d’énigmes pour les 3 à 9 ans : plus de 1 100 énigmes dans 8 catégories et 7 langues. Sans publicité, sans pistage, hors ligne.',
       tagline: 'Tourne les anneaux. Ouvre le coffre !',
       lead: 'Un coffre coloré aux anneaux qui tournent : aligne les bonnes images, lettres ou nombres sur la ligne marquée par les flèches et le coffre s’ouvre. Chaque énigme développe une vraie compétence.',
@@ -359,7 +359,7 @@ export const T = {
       title: 'Politique de confidentialité · Cryptex Vault · DigiDaga Apps',
       desc: 'Cryptex Vault ne collecte aucune donnée personnelle : pas de publicité, pas de statistiques, pas de pistage. La progression reste sur l’appareil.',
       h1: 'Politique de confidentialité',
-      sub: 'Cryptex Vault : énigmes pour enfants, par DigiDaga Apps',
+      sub: 'Cryptex Vault : Jeux éducatifs, par DigiDaga Apps',
       updated: 'Dernière mise à jour :',
       summaryH: 'En bref',
       summary: ['Nous ne collectons aucune donnée personnelle. Rien n’est collecté, conservé chez nous ni envoyé nulle part.',
@@ -368,7 +368,7 @@ export const T = {
         'Le seul achat est un déblocage unique et facultatif, entièrement géré par Google Play ou l’App Store d’Apple, derrière un contrôle parental.',
         'Des questions ? Écrivez-nous à l’adresse ci-dessous.'],
       s: [
-        ['Qui sommes-nous', ['Cryptex Vault : énigmes pour enfants (« l’appli ») est créée par DigiDaga Apps (« nous »). Cette politique explique comment l’appli traite les informations. Elle s’applique aux versions Android et iOS et à ce site web.']],
+        ['Qui sommes-nous', ['Cryptex Vault : Jeux éducatifs (« l’appli ») est créée par DigiDaga Apps (« nous »). Cette politique explique comment l’appli traite les informations. Elle s’applique aux versions Android et iOS et à ce site web.']],
         ['Les informations que nous collectons', ['Aucune. L’appli n’a ni compte ni connexion. Elle ne collecte ni nom, ni adresse e-mail, ni numéro de téléphone, ni photo, ni voix, ni position, ni contacts, ni identifiant d’appareil ou publicitaire, et ne demande jamais d’informations personnelles à un enfant.',
           'L’appli ne demande pas l’accès à l’appareil photo, au micro, à la position, aux contacts ni aux photos.']],
         ['Ce qui reste sur l’appareil', ['Pour se souvenir où en est votre enfant, l’appli enregistre la progression, les étoiles, les autocollants et les réglages (langue, son, nikoud…) dans le stockage local de l’appli, sur l’appareil lui-même. Ces informations ne quittent jamais l’appareil et ne sont envoyées ni à nous ni à personne.',
@@ -410,9 +410,9 @@ export const T = {
   pt: {
     nav: { home: 'Início', overview: 'Visão geral', privacy: 'Privacidade', support: 'Ajuda', lang: 'Idioma' },
     footer: 'Feito com carinho para crianças curiosas e seus adultos.',
-    soon: 'Em breve no Google Play e na App Store',
+    soon: 'Em breve no Google Play',
     app: {
-      title: 'Cryptex Vault: desafios para crianças · DigiDaga Apps',
+      title: 'Cryptex Vault: Jogo educativo · DigiDaga Apps',
       desc: 'Um jogo de desafios para crianças de 3 a 9 anos: mais de 1.100 desafios em 8 categorias e 7 idiomas. Sem anúncios, sem rastreamento, offline.',
       tagline: 'Gire os anéis. Abra o cofre!',
       lead: 'Um cofre colorido com anéis que giram: alinhe as figuras, letras ou números certos na linha marcada com setas e o cofre se abre. Cada desafio desenvolve uma habilidade de verdade.',
@@ -436,7 +436,7 @@ export const T = {
       title: 'Política de privacidade · Cryptex Vault · DigiDaga Apps',
       desc: 'O Cryptex Vault não coleta dados pessoais: sem anúncios, sem análises, sem rastreamento. O progresso fica no aparelho.',
       h1: 'Política de privacidade',
-      sub: 'Cryptex Vault: desafios para crianças, da DigiDaga Apps',
+      sub: 'Cryptex Vault: Jogo educativo, da DigiDaga Apps',
       updated: 'Última atualização:',
       summaryH: 'Em resumo',
       summary: ['Não coletamos dados pessoais. Nada é coletado, guardado conosco ou enviado a lugar nenhum.',
@@ -445,7 +445,7 @@ export const T = {
         'A única compra é um desbloqueio opcional e único, processado inteiramente pelo Google Play ou pela App Store da Apple, atrás de uma verificação para adultos.',
         'Dúvidas? Escreva para o endereço abaixo.'],
       s: [
-        ['Quem somos', ['Cryptex Vault: desafios para crianças (“o app”) é feito pela DigiDaga Apps (“nós”). Esta política explica como o app trata informações. Ela vale para as versões Android e iOS e para este site.']],
+        ['Quem somos', ['Cryptex Vault: Jogo educativo (“o app”) é feito pela DigiDaga Apps (“nós”). Esta política explica como o app trata informações. Ela vale para as versões Android e iOS e para este site.']],
         ['Informações que coletamos', ['Nenhuma. O app não tem contas nem login. Não coleta nomes, e-mails, telefones, fotos, voz, localização, contatos, identificadores do aparelho nem identificadores de publicidade, e nunca pede informações pessoais a uma criança.',
           'O app não pede acesso à câmera, ao microfone, à localização, aos contatos nem às fotos.']],
         ['O que fica no aparelho', ['Para lembrar onde seu filho parou, o app salva o progresso, as estrelas, as figurinhas e os ajustes (como idioma, som e nikud) no armazenamento local do app, no próprio aparelho. Essas informações nunca saem do aparelho e não são enviadas a nós nem a ninguém.',
@@ -487,9 +487,9 @@ export const T = {
   it: {
     nav: { home: 'Home', overview: 'Panoramica', privacy: 'Privacy', support: 'Assistenza', lang: 'Lingua' },
     footer: 'Fatto con cura per bambini curiosi e i loro grandi.',
-    soon: 'Presto su Google Play e sull’App Store',
+    soon: 'Presto su Google Play',
     app: {
-      title: 'Cryptex Vault: enigmi per bambini · DigiDaga Apps',
+      title: 'Cryptex Vault: Gioco educativo · DigiDaga Apps',
       desc: 'Un gioco di enigmi per bambini dai 3 ai 9 anni: oltre 1.100 enigmi in 8 categorie e 7 lingue. Niente pubblicità, niente tracciamento, offline.',
       tagline: 'Gira gli anelli. Apri la cassaforte!',
       lead: 'Una cassaforte colorata con anelli che girano: allinea le immagini, le lettere o i numeri giusti sulla linea con le frecce e la cassaforte si apre. Ogni enigma sviluppa un’abilità vera.',
@@ -513,7 +513,7 @@ export const T = {
       title: 'Informativa sulla privacy · Cryptex Vault · DigiDaga Apps',
       desc: 'Cryptex Vault non raccoglie dati personali: niente pubblicità, niente analisi, niente tracciamento. I progressi restano sul dispositivo.',
       h1: 'Informativa sulla privacy',
-      sub: 'Cryptex Vault: enigmi per bambini, di DigiDaga Apps',
+      sub: 'Cryptex Vault: Gioco educativo, di DigiDaga Apps',
       updated: 'Ultimo aggiornamento:',
       summaryH: 'In breve',
       summary: ['Non raccogliamo dati personali. Nulla viene raccolto, conservato da noi o inviato altrove.',
@@ -522,7 +522,7 @@ export const T = {
         'L’unico acquisto è uno sblocco facoltativo una tantum, gestito interamente da Google Play o dall’App Store di Apple, dietro un controllo per adulti.',
         'Domande? Scrivici all’indirizzo qui sotto.'],
       s: [
-        ['Chi siamo', ['Cryptex Vault: enigmi per bambini («l’app») è realizzata da DigiDaga Apps («noi»). Questa informativa spiega come l’app tratta le informazioni. Vale per le versioni Android e iOS e per questo sito.']],
+        ['Chi siamo', ['Cryptex Vault: Gioco educativo («l’app») è realizzata da DigiDaga Apps («noi»). Questa informativa spiega come l’app tratta le informazioni. Vale per le versioni Android e iOS e per questo sito.']],
         ['Informazioni che raccogliamo', ['Nessuna. L’app non ha account né accesso. Non raccoglie nomi, indirizzi email, numeri di telefono, foto, voce, posizione, contatti, identificativi del dispositivo o pubblicitari, e non chiede mai informazioni personali a un bambino.',
           'L’app non chiede l’accesso a fotocamera, microfono, posizione, contatti o foto.']],
         ['Cosa resta sul dispositivo', ['Per ricordare a che punto è tuo figlio, l’app salva progressi, stelle, adesivi e impostazioni (come lingua, suono e nikud) nella memoria locale dell’app, sul dispositivo stesso. Queste informazioni non lasciano mai il dispositivo e non vengono inviate né a noi né ad altri.',
