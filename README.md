@@ -12,6 +12,7 @@ Static site on GitHub Pages: https://digidaga-apps.github.io/
 | Cryptex Vault | `/cryptex-vault/` | Apple Marketing URL |
 | Privacy Policy | `/cryptex-vault/privacy.html` | Google Play + App Store Privacy Policy URL |
 | Help & Support | `/cryptex-vault/support.html` | Apple Support URL |
+| Wiggle Out: Snake Puzzle | `/wiggle-out/` (+ `privacy.html`, `support.html`) | 13+ logic puzzle with AdMob ads; texts in `tools/wiggleout.mjs`, policy mirrors the game repo's `docs/PRIVACY_POLICY.md` |
 
 Every page exists in 7 languages: English at the root URLs above (hreflang x-default), the others under `/he/`, `/es/`,
 `/de/`, `/fr/`, `/pt/`, `/it/` (e.g. `/he/cryptex-vault/privacy.html`). Each has its own `lang`/`dir`, title,

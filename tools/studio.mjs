@@ -1,3 +1,4 @@
+import { WO, WO_CARD, WO_PLAY_LIVE } from './wiggleout.mjs';
 // The studio home page (index.html), 7 languages, and the app list.
 // To add an app: add one entry to APPS (folder, icon, name, category + blurb per language) and give it its own folder
 // with its pages, like cryptex-vault/. The home page grid picks it up.
@@ -30,6 +31,12 @@ export const APPS = [
       it: "I bambini dai 3 ai 7 anni imparano a leggere e scrivere colorando: 100 disegni, 15 colori e 7 lingue narrate. Niente pubblicità, nessun tracciamento, offline.",
     },
   },
+  {
+    slug: 'wiggle-out', icon: 'wiggle-out/img/icon-256.png', name: 'Wiggle Out: Snake Puzzle',
+    nameL: Object.fromEntries(Object.entries(WO).map(([k, w]) => [k, w.name])),
+    live: WO_PLAY_LIVE,   // flip with WO_PLAY_LIVE in wiggleout.mjs once the Play listing is public
+    category: WO_CARD.category, blurb: WO_CARD.blurb,
+  },
 ];
 
 export const STUDIO_T = {
@@ -42,7 +49,7 @@ export const STUDIO_T = {
     lead: 'DigiDaga Apps builds clean, friendly mobile apps that respect your time and your privacy: for families, for learning and for the everyday.',
     valuesH: 'How we build',
     values: [['✨', 'Clean & intuitive design', 'Simple screens, clear choices and no clutter, so anyone can pick it up and feel at home.'],
-      ['🔒', 'Privacy-first', 'We collect as little as possible, ideally nothing. No ads that track you, and no selling of data, ever.'],
+      ['🔒', 'Privacy-first', 'All our kids apps are 100% ad-free, offline, and collect zero data. For our general-audience puzzle games (13+), ads are respectful and non-intrusive, and we never sell personal data.'],
       ['⚡', 'Fast & reliable', 'Lightweight apps that start quickly, work offline wherever they can, and run smoothly on everyday devices.']],
     appsH: 'Our apps', appsSub: 'More apps are on the way.', more: 'Learn more',
     contactH: 'Get in touch', contact: 'Questions, ideas or partnership requests? We read every message.',
@@ -57,7 +64,7 @@ export const STUDIO_T = {
     lead: 'DigiDaga Apps בונה אפליקציות נקיות וידידותיות שמכבדות את הזמן ואת הפרטיות שלכם: למשפחה, ללמידה ולחיי היומיום.',
     valuesH: 'איך אנחנו בונים',
     values: [['✨', 'עיצוב נקי ואינטואיטיבי', 'מסכים פשוטים, בחירות ברורות ובלי עומס, כך שכל אחד מרגיש בבית מהרגע הראשון.'],
-      ['🔒', 'פרטיות קודמת לכול', 'אוספים כמה שפחות מידע, ועדיף שלא בכלל. בלי פרסומות שעוקבות אחריכם ובלי מכירת מידע, אף פעם.'],
+      ['🔒', 'פרטיות קודמת לכול', 'כל אפליקציות הילדים שלנו נקיות לגמרי מפרסומות, עובדות בלי אינטרנט ולא אוספות שום מידע. במשחקי הפאזל שלנו לקהל הרחב (מגיל 13) הפרסומות מכבדות ולא פולשניות, ואנחנו אף פעם לא מוכרים מידע אישי.'],
       ['⚡', 'מהיר ואמין', 'אפליקציות קלות שנפתחות מהר, עובדות בלי אינטרנט בכל מקום שאפשר ורצות חלק גם במכשירים פשוטים.']],
     appsH: 'האפליקציות שלנו', appsSub: 'אפליקציות נוספות בדרך.', more: 'לפרטים נוספים',
     contactH: 'יצירת קשר', contact: 'שאלות, רעיונות או הצעות לשיתוף פעולה? אנחנו קוראים כל הודעה.',
@@ -72,7 +79,7 @@ export const STUDIO_T = {
     lead: 'DigiDaga Apps crea apps móviles claras y amables que respetan tu tiempo y tu privacidad: para la familia, para aprender y para el día a día.',
     valuesH: 'Cómo trabajamos',
     values: [['✨', 'Diseño limpio e intuitivo', 'Pantallas sencillas, opciones claras y nada de ruido, para que cualquiera se sienta cómodo desde el primer momento.'],
-      ['🔒', 'Privacidad ante todo', 'Recopilamos lo mínimo posible, idealmente nada. Sin anuncios que te rastreen y sin vender datos, nunca.'],
+      ['🔒', 'Privacidad ante todo', 'Todas nuestras apps infantiles son 100 % sin anuncios, funcionan sin conexión y no recopilan ningún dato. En nuestros juegos de puzles para todos los públicos (13+), los anuncios son respetuosos y nada invasivos, y nunca vendemos datos personales.'],
       ['⚡', 'Rápidas y fiables', 'Apps ligeras que se abren rápido, funcionan sin conexión siempre que se puede y van fluidas en dispositivos cotidianos.']],
     appsH: 'Nuestras apps', appsSub: 'Hay más apps en camino.', more: 'Saber más',
     contactH: 'Contacto', contact: '¿Preguntas, ideas o propuestas de colaboración? Leemos todos los mensajes.',
@@ -87,7 +94,7 @@ export const STUDIO_T = {
     lead: 'DigiDaga Apps entwickelt klare, freundliche Apps, die deine Zeit und deine Privatsphäre respektieren: für Familien, zum Lernen und für jeden Tag.',
     valuesH: 'Wie wir arbeiten',
     values: [['✨', 'Klares, intuitives Design', 'Einfache Bildschirme, eindeutige Entscheidungen und kein Ballast, damit sich jeder sofort zurechtfindet.'],
-      ['🔒', 'Datenschutz zuerst', 'Wir erheben so wenig wie möglich, am liebsten gar nichts. Keine Werbung, die dich verfolgt, und niemals Datenverkauf.'],
+      ['🔒', 'Datenschutz zuerst', 'Alle unsere Kinder-Apps sind zu 100 % werbefrei, offline und erheben keinerlei Daten. In unseren Puzzlespielen für ein allgemeines Publikum (ab 13) ist die Werbung respektvoll und unaufdringlich, und wir verkaufen niemals personenbezogene Daten.'],
       ['⚡', 'Schnell & zuverlässig', 'Schlanke Apps, die schnell starten, wo immer möglich offline funktionieren und auch auf einfachen Geräten flüssig laufen.']],
     appsH: 'Unsere Apps', appsSub: 'Weitere Apps sind in Arbeit.', more: 'Mehr erfahren',
     contactH: 'Kontakt', contact: 'Fragen, Ideen oder Kooperationsanfragen? Wir lesen jede Nachricht.',
@@ -102,7 +109,7 @@ export const STUDIO_T = {
     lead: 'DigiDaga Apps crée des applis mobiles claires et agréables qui respectent votre temps et votre vie privée : pour la famille, pour apprendre et pour tous les jours.',
     valuesH: 'Notre façon de faire',
     values: [['✨', 'Design épuré et intuitif', 'Des écrans simples, des choix clairs et rien de superflu : chacun s’y retrouve dès la première minute.'],
-      ['🔒', 'La vie privée d’abord', 'Nous collectons le moins possible, idéalement rien. Pas de publicité qui vous piste, jamais de revente de données.'],
+      ['🔒', 'La vie privée d’abord', 'Toutes nos applis pour enfants sont 100 % sans publicité, hors ligne et ne collectent aucune donnée. Dans nos jeux de réflexion tous publics (13 ans et plus), les publicités sont respectueuses et discrètes, et nous ne vendons jamais de données personnelles.'],
       ['⚡', 'Rapide et fiable', 'Des applis légères qui démarrent vite, fonctionnent hors ligne dès que possible et restent fluides sur des appareils ordinaires.']],
     appsH: 'Nos applis', appsSub: 'D’autres applis sont en préparation.', more: 'En savoir plus',
     contactH: 'Nous contacter', contact: 'Des questions, des idées ou une proposition de partenariat ? Nous lisons chaque message.',
@@ -117,7 +124,7 @@ export const STUDIO_T = {
     lead: 'A DigiDaga Apps cria apps claros e amigáveis que respeitam seu tempo e sua privacidade: para a família, para aprender e para o dia a dia.',
     valuesH: 'Como trabalhamos',
     values: [['✨', 'Design limpo e intuitivo', 'Telas simples, escolhas claras e nada de excesso, para que qualquer pessoa se sinta em casa desde o primeiro toque.'],
-      ['🔒', 'Privacidade em primeiro lugar', 'Coletamos o mínimo possível, de preferência nada. Sem anúncios que rastreiam você e sem venda de dados, nunca.'],
+      ['🔒', 'Privacidade em primeiro lugar', 'Todos os nossos apps infantis são 100% sem anúncios, offline e não coletam nenhum dado. Nos nossos jogos de quebra-cabeça para o público geral (13+), os anúncios são respeitosos e nada invasivos, e nunca vendemos dados pessoais.'],
       ['⚡', 'Rápidos e confiáveis', 'Apps leves que abrem rápido, funcionam offline sempre que possível e rodam bem em aparelhos do dia a dia.']],
     appsH: 'Nossos apps', appsSub: 'Mais apps estão a caminho.', more: 'Saiba mais',
     contactH: 'Fale conosco', contact: 'Dúvidas, ideias ou propostas de parceria? Lemos todas as mensagens.',
@@ -132,7 +139,7 @@ export const STUDIO_T = {
     lead: 'DigiDaga Apps crea app chiare e amichevoli che rispettano il tuo tempo e la tua privacy: per la famiglia, per imparare e per ogni giorno.',
     valuesH: 'Come lavoriamo',
     values: [['✨', 'Design pulito e intuitivo', 'Schermate semplici, scelte chiare e niente di superfluo, così chiunque si sente a casa fin da subito.'],
-      ['🔒', 'Privacy prima di tutto', 'Raccogliamo il meno possibile, idealmente niente. Niente pubblicità che ti traccia e mai vendita di dati.'],
+      ['🔒', 'Privacy prima di tutto', 'Tutte le nostre app per bambini sono senza pubblicità al 100%, offline e non raccolgono alcun dato. Nei nostri giochi rompicapo per tutti (13+), gli annunci sono rispettosi e non invadenti, e non vendiamo mai dati personali.'],
       ['⚡', 'Veloci e affidabili', 'App leggere che si aprono in fretta, funzionano offline ovunque sia possibile e girano fluide anche su dispositivi comuni.']],
     appsH: 'Le nostre app', appsSub: 'Altre app sono in arrivo.', more: 'Scopri di più',
     contactH: 'Contattaci', contact: 'Domande, idee o proposte di collaborazione? Leggiamo ogni messaggio.',
