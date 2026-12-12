@@ -1,4 +1,4 @@
-// Wiggle Out: Snake Puzzle texts for its pages (wiggle-out/*), 7 languages. A general-audience (13+) logic puzzle with
+// Wiggle Out: Snake Escape texts for its pages (wiggle-out/*), 7 languages. A general-audience (13+) logic puzzle with
 // AdMob ads, so its privacy policy differs from the kids apps. The English policy mirrors the game repo's
 // docs/PRIVACY_POLICY.md (snake-escape) and the in-app summary (AboutPopup.PRIVACY_POINTS): keep the three in step.
 // In-app names (About, Ad privacy choices) are the game's own translations.
@@ -8,10 +8,10 @@ export const WO_POLICY_DATE = '2026-12-12';
 
 export const WO = {
   en: {
-    name: 'Wiggle Out: Snake Puzzle',
+    name: 'Wiggle Out: Snake Escape',
     footer: 'A logic puzzle for curious minds, 13 and up.',
     website: {
-      title: 'Wiggle Out: Snake Puzzle · DigiDaga Apps',
+      title: 'Wiggle Out: Snake Escape · DigiDaga Apps',
       desc: 'Tap the snakes out in the right order! 1,000 tangle puzzles in 12 languages, offline play with progress saved on your device, and respectful, non-intrusive ads.',
       tagline: 'Tap the snakes out in the right order!',
       lead: 'Untangle the snake pit: tap a snake and it slithers off the board in the direction it faces, but only if nothing blocks its path. Tap the wrong one and it bumps, roars and costs you a heart. Think ahead, clear every snake and set them all free!',
@@ -30,7 +30,7 @@ export const WO = {
     },
     privacy: {
       h1: 'Privacy Policy',
-      sub: 'Wiggle Out: Snake Puzzle · DigiDaga Apps',
+      sub: 'Wiggle Out: Snake Escape · DigiDaga Apps',
       updated: 'Last updated:',
       summaryH: 'In short',
       summary: [
@@ -41,7 +41,7 @@ export const WO = {
         'We never sell personal data.',
       ],
       s: [
-        ['Who we are', ['Wiggle Out: Snake Puzzle (“the game”) is an Android game by DigiDaga Apps (“we”, “us”). This policy explains what information the game handles, why, and the choices you have.']],
+        ['Who we are', ['Wiggle Out: Snake Escape (“the game”) is an Android game by DigiDaga Apps (“we”, “us”). This policy explains what information the game handles, why, and the choices you have.']],
         ['Information stored on your device', ['The game saves a small file on your device with the levels you have completed, your settings (sound, voices, speech bubbles, snake style, escape motion, language) and a counter of levels completed since the last full-screen ad. This file never leaves your device and is not sent to us or anyone else. Uninstalling the game, or clearing its data in Android Settings, deletes it permanently.']],
         ['When the game goes online', ['The game plays offline. It uses the internet only to load ads. Without a connection no ads are shown and no data is sent.']],
         ['Advertising (Google AdMob)', [
@@ -60,7 +60,7 @@ export const WO = {
     },
     support: {
       h1: 'Help & Support',
-      sub: 'Answers to common questions about Wiggle Out: Snake Puzzle.',
+      sub: 'Answers to common questions about Wiggle Out: Snake Escape.',
       faqH: 'Frequently asked questions',
       q: [
         ['How do I play?', 'Tap a snake and it slithers off the board head-first, if the line in front of its head is clear. If it is blocked, it bumps, roars and you lose one of your 3 hearts. Clear every snake to win the level.'],
@@ -75,10 +75,10 @@ export const WO = {
   },
 
   he: {
-    name: 'Wiggle Out: פאזל נחשים',
+    name: 'Wiggle Out: בריחת הנחשים',
     footer: 'פאזל היגיון לראש סקרן, מגיל 13.',
     website: {
-      title: 'Wiggle Out: פאזל נחשים · DigiDaga Apps',
+      title: 'Wiggle Out: בריחת הנחשים · DigiDaga Apps',
       desc: 'מקישים על הנחשים בסדר הנכון! 1,000 פאזלים של סבך נחשים ב־12 שפות, משחק בלי אינטרנט עם התקדמות שנשמרת במכשיר, ופרסומות מכבדות ולא פולשניות.',
       tagline: 'מקישים על הנחשים בסדר הנכון!',
       lead: 'פורמים את סבך הנחשים: מקישים על נחש והוא מחליק מהלוח לכיוון שאליו הוא מסתכל, אבל רק אם שום דבר לא חוסם את דרכו. הקשה על הנחש הלא נכון והוא נתקע, שואג ועולה לכם בלב. חושבים קדימה, משחררים את כל הנחשים ומנצחים!',
@@ -97,7 +97,7 @@ export const WO = {
     },
     privacy: {
       h1: 'מדיניות פרטיות',
-      sub: 'Wiggle Out: פאזל נחשים · DigiDaga Apps',
+      sub: 'Wiggle Out: בריחת הנחשים · DigiDaga Apps',
       updated: 'עודכן לאחרונה:',
       summaryH: 'בקצרה',
       summary: [
@@ -108,7 +108,7 @@ export const WO = {
         'אנחנו אף פעם לא מוכרים מידע אישי.',
       ],
       s: [
-        ['מי אנחנו', ['Wiggle Out: פאזל נחשים (״המשחק״) הוא משחק לאנדרואיד של DigiDaga Apps (״אנחנו״). מדיניות זו מסבירה איזה מידע המשחק מטפל בו, למה, ואילו אפשרויות בחירה יש לכם.']],
+        ['מי אנחנו', ['Wiggle Out: בריחת הנחשים (״המשחק״) הוא משחק לאנדרואיד של DigiDaga Apps (״אנחנו״). מדיניות זו מסבירה איזה מידע המשחק מטפל בו, למה, ואילו אפשרויות בחירה יש לכם.']],
         ['מידע שנשמר במכשיר', ['המשחק שומר במכשיר קובץ קטן עם השלבים שסיימתם, ההגדרות שלכם (צליל, קולות, בועות דיבור, סגנון הנחשים, תנועת הבריחה, שפה) ומונה של שלבים מאז הפרסומת האחרונה במסך מלא. הקובץ לא יוצא מהמכשיר ולא נשלח אלינו או לאף אחד אחר. הסרת המשחק, או מחיקת הנתונים שלו בהגדרות אנדרואיד, מוחקת אותו לצמיתות.']],
         ['מתי המשחק מתחבר לאינטרנט', ['אפשר לשחק בלי אינטרנט. המשחק משתמש באינטרנט רק כדי לטעון פרסומות. בלי חיבור לא מוצגות פרסומות ולא נשלח שום מידע.']],
         ['פרסומות (Google AdMob)', [
@@ -127,7 +127,7 @@ export const WO = {
     },
     support: {
       h1: 'עזרה ותמיכה',
-      sub: 'תשובות לשאלות נפוצות על Wiggle Out: פאזל נחשים.',
+      sub: 'תשובות לשאלות נפוצות על Wiggle Out: בריחת הנחשים.',
       faqH: 'שאלות נפוצות',
       q: [
         ['איך משחקים?', 'מקישים על נחש והוא מחליק מהלוח עם הראש קדימה, אם הקו שמול הראש שלו פנוי. אם הוא חסום, הנחש נתקע, שואג ואתם מאבדים אחד משלושת הלבבות. משחררים את כל הנחשים ומנצחים בשלב.'],
@@ -142,10 +142,10 @@ export const WO = {
   },
 
   es: {
-    name: 'Wiggle Out: Lío de Serpientes',
+    name: 'Wiggle Out: Fuga de Serpientes',
     footer: 'Un puzle de lógica para mentes curiosas, a partir de 13 años.',
     website: {
-      title: 'Wiggle Out: Lío de Serpientes · DigiDaga Apps',
+      title: 'Wiggle Out: Fuga de Serpientes · DigiDaga Apps',
       desc: '¡Saca las serpientes en el orden correcto! 1000 puzles de enredos en 12 idiomas, juego sin conexión con el progreso guardado en tu dispositivo y anuncios respetuosos y nada invasivos.',
       tagline: '¡Saca las serpientes en el orden correcto!',
       lead: 'Desenreda el nido de serpientes: toca una serpiente y saldrá del tablero hacia donde mira, pero solo si nada bloquea su camino. Si tocas la equivocada, chocará, rugirá y te costará un corazón. ¡Piensa con antelación, libera a todas y gana!',
@@ -164,7 +164,7 @@ export const WO = {
     },
     privacy: {
       h1: 'Política de privacidad',
-      sub: 'Wiggle Out: Lío de Serpientes · DigiDaga Apps',
+      sub: 'Wiggle Out: Fuga de Serpientes · DigiDaga Apps',
       updated: 'Última actualización:',
       summaryH: 'En resumen',
       summary: [
@@ -175,7 +175,7 @@ export const WO = {
         'Nunca vendemos datos personales.',
       ],
       s: [
-        ['Quiénes somos', ['Wiggle Out: Lío de Serpientes («el juego») es un juego para Android de DigiDaga Apps («nosotros»). Esta política explica qué información trata el juego, por qué y qué opciones tienes.']],
+        ['Quiénes somos', ['Wiggle Out: Fuga de Serpientes («el juego») es un juego para Android de DigiDaga Apps («nosotros»). Esta política explica qué información trata el juego, por qué y qué opciones tienes.']],
         ['Información guardada en tu dispositivo', ['El juego guarda en tu dispositivo un pequeño archivo con los niveles completados, tus ajustes (sonido, voces, bocadillos, estilo de serpiente, movimiento de escape, idioma) y un contador de niveles desde el último anuncio a pantalla completa. Este archivo nunca sale de tu dispositivo ni se envía a nosotros ni a nadie. Desinstalar el juego o borrar sus datos en los ajustes de Android lo elimina para siempre.']],
         ['Cuándo se conecta el juego', ['El juego funciona sin conexión. Solo usa internet para cargar anuncios. Sin conexión no se muestran anuncios ni se envía ningún dato.']],
         ['Publicidad (Google AdMob)', [
@@ -194,7 +194,7 @@ export const WO = {
     },
     support: {
       h1: 'Ayuda y soporte',
-      sub: 'Respuestas a preguntas frecuentes sobre Wiggle Out: Lío de Serpientes.',
+      sub: 'Respuestas a preguntas frecuentes sobre Wiggle Out: Fuga de Serpientes.',
       faqH: 'Preguntas frecuentes',
       q: [
         ['¿Cómo se juega?', 'Toca una serpiente y saldrá del tablero con la cabeza por delante si la línea frente a su cabeza está libre. Si está bloqueada, choca, ruge y pierdes uno de tus 3 corazones. Libera a todas las serpientes para ganar el nivel.'],
@@ -209,10 +209,10 @@ export const WO = {
   },
 
   de: {
-    name: 'Wiggle Out: Schlangen-Puzzle',
+    name: 'Wiggle Out: Schlangenflucht',
     footer: 'Ein Logikrätsel für neugierige Köpfe, ab 13 Jahren.',
     website: {
-      title: 'Wiggle Out: Schlangen-Puzzle · DigiDaga Apps',
+      title: 'Wiggle Out: Schlangenflucht · DigiDaga Apps',
       desc: 'Tippe die Schlangen in der richtigen Reihenfolge heraus! 1.000 Knoten-Rätsel in 12 Sprachen, offline spielbar mit Fortschritt auf deinem Gerät und respektvoller, unaufdringlicher Werbung.',
       tagline: 'Tippe die Schlangen in der richtigen Reihenfolge heraus!',
       lead: 'Entwirre das Schlangennest: Tippe eine Schlange an und sie gleitet in Blickrichtung vom Brett, aber nur, wenn nichts ihren Weg versperrt. Tippst du die falsche an, stößt sie an, brüllt und kostet dich ein Herz. Denk voraus, befreie alle Schlangen und gewinne!',
@@ -231,7 +231,7 @@ export const WO = {
     },
     privacy: {
       h1: 'Datenschutzerklärung',
-      sub: 'Wiggle Out: Schlangen-Puzzle · DigiDaga Apps',
+      sub: 'Wiggle Out: Schlangenflucht · DigiDaga Apps',
       updated: 'Zuletzt aktualisiert:',
       summaryH: 'Kurz gesagt',
       summary: [
@@ -242,7 +242,7 @@ export const WO = {
         'Wir verkaufen niemals personenbezogene Daten.',
       ],
       s: [
-        ['Wer wir sind', ['Wiggle Out: Schlangen-Puzzle („das Spiel“) ist ein Android-Spiel von DigiDaga Apps („wir“). Diese Erklärung beschreibt, welche Informationen das Spiel verarbeitet, warum und welche Wahlmöglichkeiten du hast.']],
+        ['Wer wir sind', ['Wiggle Out: Schlangenflucht („das Spiel“) ist ein Android-Spiel von DigiDaga Apps („wir“). Diese Erklärung beschreibt, welche Informationen das Spiel verarbeitet, warum und welche Wahlmöglichkeiten du hast.']],
         ['Auf deinem Gerät gespeicherte Informationen', ['Das Spiel speichert auf deinem Gerät eine kleine Datei mit den abgeschlossenen Leveln, deinen Einstellungen (Ton, Stimmen, Sprechblasen, Schlangenstil, Fluchtbewegung, Sprache) und einem Zähler der Level seit der letzten Vollbildwerbung. Diese Datei verlässt dein Gerät nie und wird weder an uns noch an andere gesendet. Wenn du das Spiel deinstallierst oder seine Daten in den Android-Einstellungen löschst, wird sie dauerhaft gelöscht.']],
         ['Wann das Spiel online geht', ['Das Spiel läuft offline. Es nutzt das Internet nur, um Werbung zu laden. Ohne Verbindung wird keine Werbung angezeigt und es werden keine Daten gesendet.']],
         ['Werbung (Google AdMob)', [
@@ -261,7 +261,7 @@ export const WO = {
     },
     support: {
       h1: 'Hilfe & Support',
-      sub: 'Antworten auf häufige Fragen zu Wiggle Out: Schlangen-Puzzle.',
+      sub: 'Antworten auf häufige Fragen zu Wiggle Out: Schlangenflucht.',
       faqH: 'Häufige Fragen',
       q: [
         ['Wie spielt man?', 'Tippe eine Schlange an, und sie gleitet mit dem Kopf voran vom Brett, wenn die Linie vor ihrem Kopf frei ist. Ist sie blockiert, stößt sie an, brüllt und du verlierst eines deiner 3 Herzen. Befreie alle Schlangen, um das Level zu gewinnen.'],
@@ -276,10 +276,10 @@ export const WO = {
   },
 
   fr: {
-    name: 'Wiggle Out : Puzzle Serpents',
+    name: 'Wiggle Out : Serpents en Fuite',
     footer: 'Un jeu de logique pour les esprits curieux, dès 13 ans.',
     website: {
-      title: 'Wiggle Out : Puzzle Serpents · DigiDaga Apps',
+      title: 'Wiggle Out : Serpents en Fuite · DigiDaga Apps',
       desc: 'Fais sortir les serpents dans le bon ordre ! 1 000 casse-têtes en 12 langues, jeu hors ligne avec progression enregistrée sur ton appareil et publicités respectueuses, sans excès.',
       tagline: 'Fais sortir les serpents dans le bon ordre !',
       lead: 'Démêle le nid de serpents : touche un serpent et il glisse hors du plateau dans la direction où il regarde, mais seulement si rien ne bloque son chemin. Touche le mauvais et il se cogne, rugit et te coûte un cœur. Anticipe, libère tous les serpents et gagne !',
@@ -298,7 +298,7 @@ export const WO = {
     },
     privacy: {
       h1: 'Politique de confidentialité',
-      sub: 'Wiggle Out : Puzzle Serpents · DigiDaga Apps',
+      sub: 'Wiggle Out : Serpents en Fuite · DigiDaga Apps',
       updated: 'Dernière mise à jour :',
       summaryH: 'En bref',
       summary: [
@@ -309,7 +309,7 @@ export const WO = {
         'Nous ne vendons jamais de données personnelles.',
       ],
       s: [
-        ['Qui sommes-nous', ['Wiggle Out : Puzzle Serpents (« le jeu ») est un jeu Android de DigiDaga Apps (« nous »). Cette politique explique quelles informations le jeu traite, pourquoi, et quels choix tu as.']],
+        ['Qui sommes-nous', ['Wiggle Out : Serpents en Fuite (« le jeu ») est un jeu Android de DigiDaga Apps (« nous »). Cette politique explique quelles informations le jeu traite, pourquoi, et quels choix tu as.']],
         ['Informations enregistrées sur ton appareil', ['Le jeu enregistre sur ton appareil un petit fichier avec les niveaux terminés, tes réglages (son, voix, bulles, style de serpent, mouvement de fuite, langue) et un compteur de niveaux depuis la dernière publicité plein écran. Ce fichier ne quitte jamais ton appareil et n’est envoyé ni à nous ni à personne. Désinstaller le jeu, ou effacer ses données dans les paramètres Android, le supprime définitivement.']],
         ['Quand le jeu se connecte', ['Le jeu fonctionne hors ligne. Il n’utilise internet que pour charger des publicités. Sans connexion, aucune publicité n’est affichée et aucune donnée n’est envoyée.']],
         ['Publicité (Google AdMob)', [
@@ -328,7 +328,7 @@ export const WO = {
     },
     support: {
       h1: 'Aide et assistance',
-      sub: 'Réponses aux questions fréquentes sur Wiggle Out : Puzzle Serpents.',
+      sub: 'Réponses aux questions fréquentes sur Wiggle Out : Serpents en Fuite.',
       faqH: 'Questions fréquentes',
       q: [
         ['Comment jouer ?', 'Touche un serpent et il glisse hors du plateau tête la première, si la ligne devant sa tête est libre. Si elle est bloquée, il se cogne, rugit et tu perds un de tes 3 cœurs. Libère tous les serpents pour gagner le niveau.'],
@@ -343,10 +343,10 @@ export const WO = {
   },
 
   pt: {
-    name: 'Wiggle Out: Puzzle de Cobras',
+    name: 'Wiggle Out: Fuga das Cobras',
     footer: 'Um jogo de lógica para mentes curiosas, a partir de 13 anos.',
     website: {
-      title: 'Wiggle Out: Puzzle de Cobras · DigiDaga Apps',
+      title: 'Wiggle Out: Fuga das Cobras · DigiDaga Apps',
       desc: 'Tire as cobras na ordem certa! 1.000 quebra-cabeças em 12 idiomas, jogo offline com o progresso salvo no seu aparelho e anúncios respeitosos e nada invasivos.',
       tagline: 'Tire as cobras na ordem certa!',
       lead: 'Desembarace o ninho de cobras: toque numa cobra e ela desliza para fora do tabuleiro na direção para onde olha, mas só se nada bloquear o caminho. Toque na errada e ela bate, ruge e custa um coração. Pense à frente, liberte todas as cobras e vença!',
@@ -365,7 +365,7 @@ export const WO = {
     },
     privacy: {
       h1: 'Política de privacidade',
-      sub: 'Wiggle Out: Puzzle de Cobras · DigiDaga Apps',
+      sub: 'Wiggle Out: Fuga das Cobras · DigiDaga Apps',
       updated: 'Última atualização:',
       summaryH: 'Em resumo',
       summary: [
@@ -376,7 +376,7 @@ export const WO = {
         'Nunca vendemos dados pessoais.',
       ],
       s: [
-        ['Quem somos', ['Wiggle Out: Puzzle de Cobras (“o jogo”) é um jogo para Android da DigiDaga Apps (“nós”). Esta política explica quais informações o jogo trata, por quê, e quais escolhas você tem.']],
+        ['Quem somos', ['Wiggle Out: Fuga das Cobras (“o jogo”) é um jogo para Android da DigiDaga Apps (“nós”). Esta política explica quais informações o jogo trata, por quê, e quais escolhas você tem.']],
         ['Informações salvas no seu aparelho', ['O jogo salva no seu aparelho um pequeno arquivo com os níveis concluídos, suas configurações (som, vozes, balões de fala, estilo da cobra, movimento de fuga, idioma) e um contador de níveis desde o último anúncio em tela cheia. Esse arquivo nunca sai do seu aparelho e não é enviado para nós nem para ninguém. Desinstalar o jogo, ou apagar os dados dele nas configurações do Android, o exclui para sempre.']],
         ['Quando o jogo se conecta', ['O jogo funciona offline. Ele só usa a internet para carregar anúncios. Sem conexão, nenhum anúncio é exibido e nenhum dado é enviado.']],
         ['Publicidade (Google AdMob)', [
@@ -395,7 +395,7 @@ export const WO = {
     },
     support: {
       h1: 'Ajuda e suporte',
-      sub: 'Respostas para dúvidas frequentes sobre Wiggle Out: Puzzle de Cobras.',
+      sub: 'Respostas para dúvidas frequentes sobre Wiggle Out: Fuga das Cobras.',
       faqH: 'Perguntas frequentes',
       q: [
         ['Como se joga?', 'Toque numa cobra e ela desliza para fora do tabuleiro de cabeça, se a linha à frente da cabeça estiver livre. Se estiver bloqueada, ela bate, ruge e você perde um dos seus 3 corações. Liberte todas as cobras para vencer o nível.'],
@@ -410,10 +410,10 @@ export const WO = {
   },
 
   it: {
-    name: 'Wiggle Out: Puzzle Serpenti',
+    name: 'Wiggle Out: Fuga dei Serpenti',
     footer: 'Un rompicapo di logica per menti curiose, dai 13 anni.',
     website: {
-      title: 'Wiggle Out: Puzzle Serpenti · DigiDaga Apps',
+      title: 'Wiggle Out: Fuga dei Serpenti · DigiDaga Apps',
       desc: 'Fai uscire i serpenti nell’ordine giusto! 1.000 rompicapi in 12 lingue, gioco offline con i progressi salvati sul tuo dispositivo e annunci rispettosi e non invadenti.',
       tagline: 'Fai uscire i serpenti nell’ordine giusto!',
       lead: 'Sbroglia il nido di serpenti: tocca un serpente e scivolerà fuori dal tabellone nella direzione in cui guarda, ma solo se niente gli blocca la strada. Tocca quello sbagliato e sbatterà, ruggirà e ti costerà un cuore. Pensa in anticipo, libera tutti i serpenti e vinci!',
@@ -432,7 +432,7 @@ export const WO = {
     },
     privacy: {
       h1: 'Informativa sulla privacy',
-      sub: 'Wiggle Out: Puzzle Serpenti · DigiDaga Apps',
+      sub: 'Wiggle Out: Fuga dei Serpenti · DigiDaga Apps',
       updated: 'Ultimo aggiornamento:',
       summaryH: 'In breve',
       summary: [
@@ -443,7 +443,7 @@ export const WO = {
         'Non vendiamo mai dati personali.',
       ],
       s: [
-        ['Chi siamo', ['Wiggle Out: Puzzle Serpenti (“il gioco”) è un gioco Android di DigiDaga Apps (“noi”). Questa informativa spiega quali informazioni tratta il gioco, perché e quali scelte hai.']],
+        ['Chi siamo', ['Wiggle Out: Fuga dei Serpenti (“il gioco”) è un gioco Android di DigiDaga Apps (“noi”). Questa informativa spiega quali informazioni tratta il gioco, perché e quali scelte hai.']],
         ['Informazioni salvate sul tuo dispositivo', ['Il gioco salva sul tuo dispositivo un piccolo file con i livelli completati, le tue impostazioni (audio, voci, fumetti, stile dei serpenti, movimento di fuga, lingua) e un contatore dei livelli dall’ultimo annuncio a schermo intero. Il file non lascia mai il dispositivo e non viene inviato a noi né ad altri. Disinstallare il gioco, o cancellarne i dati nelle impostazioni di Android, lo elimina definitivamente.']],
         ['Quando il gioco va online', ['Il gioco funziona offline. Usa internet solo per caricare gli annunci. Senza connessione non vengono mostrati annunci e non viene inviato alcun dato.']],
         ['Pubblicità (Google AdMob)', [
@@ -462,7 +462,7 @@ export const WO = {
     },
     support: {
       h1: 'Aiuto e assistenza',
-      sub: 'Risposte alle domande frequenti su Wiggle Out: Puzzle Serpenti.',
+      sub: 'Risposte alle domande frequenti su Wiggle Out: Fuga dei Serpenti.',
       faqH: 'Domande frequenti',
       q: [
         ['Come si gioca?', 'Tocca un serpente e scivolerà fuori dal tabellone a testa avanti, se la linea davanti alla sua testa è libera. Se è bloccata, sbatte, ruggisce e perdi uno dei tuoi 3 cuori. Libera tutti i serpenti per vincere il livello.'],

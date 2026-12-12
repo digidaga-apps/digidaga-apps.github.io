@@ -32,7 +32,7 @@ export const APPS = [
     },
   },
   {
-    slug: 'wiggle-out', icon: 'wiggle-out/img/icon-256.png', name: 'Wiggle Out: Snake Puzzle',
+    slug: 'wiggle-out', icon: 'wiggle-out/img/icon-256.png', name: 'Wiggle Out: Snake Escape',
     nameL: Object.fromEntries(Object.entries(WO).map(([k, w]) => [k, w.name])),
     live: WO_PLAY_LIVE,   // flip with WO_PLAY_LIVE in wiggleout.mjs once the Play listing is public
     category: WO_CARD.category, blurb: WO_CARD.blurb,

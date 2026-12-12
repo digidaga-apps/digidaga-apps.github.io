@@ -336,7 +336,7 @@ function csVideo(code) {
     publisher: { '@id': ORG_ID }, about: { '@id': CS_ID } };
 }
 const WO_ID = `${SITE}/wiggle-out/#app`;
-const woApp = (code) => ({ '@type': 'MobileApplication', '@id': WO_ID, name: 'Wiggle Out: Snake Puzzle', alternateName: WO[code].name,
+const woApp = (code) => ({ '@type': 'MobileApplication', '@id': WO_ID, name: 'Wiggle Out: Snake Escape', alternateName: WO[code].name,
   url: `${SITE}${pageUrl('wiggle-out/index.html', code)}`, description: WO[code].website.desc, operatingSystem: 'Android',
   applicationCategory: 'GameApplication', applicationSubCategory: 'Logic puzzle game', inLanguage: LANGS.map((l) => HREFLANG[l.code]),
   image: `${SITE}${WIGGLE.icon(code)}`, audience: { '@type': 'PeopleAudience', suggestedMinAge: 13 },
