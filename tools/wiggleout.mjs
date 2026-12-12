@@ -23,7 +23,7 @@ export const WO = {
         ['🏆', '75 bosses', 'Every 10th level from 260 is an all-villain boss board. Capture them in your Trophy Room.'],
         ['🌍', '20 chapters, 8 worlds', 'From the Sandstone Temple to the Obsidian Volcano, each world with its own colours.'],
         ['📴', 'Plays offline', 'Your progress is saved on your device. The internet is used only to load ads.'],
-        ['🤝', 'Respectful ads', 'No banner clutter: optional videos for a hint or the hammer, a short break at most every 10 levels. Non-personalized and rated G.'],
+        ['🤝', 'Respectful ads', 'No banner clutter: optional videos for a hint or the hammer, and a short break at most every 7 levels (never more than once in 3 minutes). Rated G.'],
       ],
       linksH: 'Good to know',
       privacyLink: 'Privacy Policy', supportLink: 'Help & Support',
@@ -37,7 +37,7 @@ export const WO = {
         'No account: we never ask for your name, email address, phone number, photos, contacts or location.',
         'Your progress and settings stay only on your device. We do not receive them.',
         'The game plays offline. The internet is used only to load ads from Google AdMob.',
-        'Ads are non-personalized and limited to general-audience content (rated G). Where the law requires it, Google asks for your consent first.',
+        'Ads are rated G (general audiences) and served via Google AdMob according to your consent choices. Where the law requires it, Google asks for your consent first.',
         'We never sell personal data.',
       ],
       s: [
@@ -45,8 +45,8 @@ export const WO = {
         ['Information stored on your device', ['The game saves a small file on your device with the levels you have completed, your settings (sound, voices, speech bubbles, snake style, escape motion, language) and a counter of levels completed since the last full-screen ad. This file never leaves your device and is not sent to us or anyone else. Uninstalling the game, or clearing its data in Android Settings, deletes it permanently.']],
         ['When the game goes online', ['The game plays offline. It uses the internet only to load ads. Without a connection no ads are shown and no data is sent.']],
         ['Advertising (Google AdMob)', [
-          'The game shows ads from Google AdMob, a service of Google LLC: rewarded video ads only when you choose to watch one (for a hint, the hammer, or to continue after running out of hearts), and a full-screen ad at most once every 10 completed levels. There are no banner ads.',
-          'Non-personalized ads only: every ad request from the game asks Google for non-personalized ads, so ads are not chosen based on your past behaviour or interests; they may still depend on context such as the app and your general location. Ads are limited to content suitable for general audiences (maximum ad content rating “G”).',
+          'The game shows ads from Google AdMob, a service of Google LLC: rewarded video ads only when you choose to watch one (for a hint, the hammer, or to continue after running out of hearts), and a full-screen ad at most once every 7 completed levels and never more often than once every 3 minutes. There are no banner ads.',
+          'Ads and your consent: ads are limited to content suitable for general audiences (maximum ad content rating “G”) and are served by Google AdMob according to your consent choices. Where consent is required, Google shows personalized ads only if you agree; otherwise it shows non-personalized or limited ads. Elsewhere, Google may personalize ads using your advertising ID, which you can reset or opt out of in your device settings (see below).',
           'To deliver and measure ads, limit how often you see the same ad and prevent fraud, the Google Mobile Ads SDK may collect and process device identifiers such as the Android advertising ID, your IP address (which may indicate your general location), device and app information, and your interactions with ads. This information is processed by Google, not by DigiDaga Apps. How Google uses it: policies.google.com/technologies/partner-sites · Google Privacy Policy: policies.google.com/privacy.']],
         ['Consent and your choices', [
           'Where the law requires it (for example in the European Economic Area, the UK and Switzerland), the game shows Google’s consent message before any ad is requested. You can change your choice at any time in the game under About → Ad privacy choices.',
@@ -90,7 +90,7 @@ export const WO = {
         ['🏆', '75 בוסים', 'כל שלב עשירי החל מ־260 הוא לוח בוס של נבלים בלבד. לוכדים אותם בחדר הגביעים.'],
         ['🌍', '20 פרקים, 8 עולמות', 'ממקדש אבן החול ועד הר הגעש מאובסידיאן, ולכל עולם צבעים משלו.'],
         ['📴', 'משחק בלי אינטרנט', 'ההתקדמות נשמרת במכשיר שלכם. האינטרנט משמש רק לטעינת פרסומות.'],
-        ['🤝', 'פרסומות מכבדות', 'בלי באנרים מעצבנים: סרטונים לבחירתכם תמורת רמז או פטיש, והפסקה קצרה לכל היותר פעם ב־10 שלבים. לא מותאמות אישית ובדירוג G.'],
+        ['🤝', 'פרסומות מכבדות', 'בלי באנרים מעצבנים: סרטונים לבחירתכם תמורת רמז או פטיש, והפסקה קצרה לכל היותר פעם ב־7 שלבים (ולא יותר מפעם ב־3 דקות). בדירוג G.'],
       ],
       linksH: 'כדאי לדעת',
       privacyLink: 'מדיניות פרטיות', supportLink: 'עזרה ותמיכה',
@@ -104,7 +104,7 @@ export const WO = {
         'בלי חשבון: אנחנו אף פעם לא מבקשים שם, כתובת אימייל, מספר טלפון, תמונות, אנשי קשר או מיקום.',
         'ההתקדמות וההגדרות נשמרות רק במכשיר שלכם. אנחנו לא מקבלים אותן.',
         'אפשר לשחק בלי אינטרנט. האינטרנט משמש רק לטעינת פרסומות מ־Google AdMob.',
-        'הפרסומות אינן מותאמות אישית ומוגבלות לתוכן לכל הגילים (דירוג G). במקומות שהחוק מחייב זאת, Google מבקשת קודם את הסכמתכם.',
+        'הפרסומות בדירוג G (לכל הגילים) ומוצגות דרך Google AdMob בהתאם לבחירות ההסכמה שלכם. במקומות שהחוק מחייב זאת, Google מבקשת קודם את הסכמתכם.',
         'אנחנו אף פעם לא מוכרים מידע אישי.',
       ],
       s: [
@@ -112,8 +112,8 @@ export const WO = {
         ['מידע שנשמר במכשיר', ['המשחק שומר במכשיר קובץ קטן עם השלבים שסיימתם, ההגדרות שלכם (צליל, קולות, בועות דיבור, סגנון הנחשים, תנועת הבריחה, שפה) ומונה של שלבים מאז הפרסומת האחרונה במסך מלא. הקובץ לא יוצא מהמכשיר ולא נשלח אלינו או לאף אחד אחר. הסרת המשחק, או מחיקת הנתונים שלו בהגדרות אנדרואיד, מוחקת אותו לצמיתות.']],
         ['מתי המשחק מתחבר לאינטרנט', ['אפשר לשחק בלי אינטרנט. המשחק משתמש באינטרנט רק כדי לטעון פרסומות. בלי חיבור לא מוצגות פרסומות ולא נשלח שום מידע.']],
         ['פרסומות (Google AdMob)', [
-          'המשחק מציג פרסומות מ־Google AdMob, שירות של Google LLC: סרטוני פרס רק כשאתם בוחרים לצפות באחד (תמורת רמז, הפטיש או המשך אחרי שנגמרו הלבבות), ופרסומת במסך מלא לכל היותר פעם ב־10 שלבים שהושלמו. אין פרסומות באנר.',
-          'רק פרסומות לא מותאמות אישית: כל בקשת פרסומת מהמשחק מבקשת מ־Google פרסומות לא מותאמות אישית, כך שהן לא נבחרות לפי ההתנהגות או תחומי העניין שלכם; הן עשויות להתאים להקשר, כמו האפליקציה והאזור הכללי שלכם. הפרסומות מוגבלות לתוכן שמתאים לכל הגילים (דירוג תוכן מרבי G).',
+          'המשחק מציג פרסומות מ־Google AdMob, שירות של Google LLC: סרטוני פרס רק כשאתם בוחרים לצפות באחד (תמורת רמז, הפטיש או המשך אחרי שנגמרו הלבבות), ופרסומת במסך מלא לכל היותר פעם ב־7 שלבים שהושלמו ולא יותר מפעם ב־3 דקות. אין פרסומות באנר.',
+          'פרסומות והסכמה: הפרסומות מוגבלות לתוכן שמתאים לכל הגילים (דירוג תוכן מרבי G) ומוצגות דרך Google AdMob בהתאם לבחירות ההסכמה שלכם. במקומות שנדרשת בהם הסכמה, Google מציגה פרסומות מותאמות אישית רק אם הסכמתם; אחרת היא מציגה פרסומות לא מותאמות אישית או מוגבלות. במקומות אחרים Google עשויה להתאים פרסומות אישית לפי מזהה הפרסום, שאותו אפשר לאפס או לבטל בהגדרות המכשיר (ראו בהמשך).',
           'כדי להציג ולמדוד פרסומות, להגביל חזרות ולמנוע הונאות, ערכת ה־SDK של Google Mobile Ads עשויה לאסוף ולעבד מזהי מכשיר כמו מזהה הפרסום של אנדרואיד, את כתובת ה־IP (שעשויה להעיד על האזור הכללי שלכם), מידע על המכשיר והאפליקציה, ואת האינטראקציות שלכם עם הפרסומות. Google מעבדת את המידע הזה, לא DigiDaga Apps. כך Google משתמשת בו: policies.google.com/technologies/partner-sites · מדיניות הפרטיות של Google: policies.google.com/privacy.']],
         ['הסכמה ואפשרויות הבחירה שלכם', [
           'במקומות שהחוק מחייב זאת (למשל באזור הכלכלי האירופי, בבריטניה ובשווייץ), המשחק מציג את הודעת ההסכמה של Google לפני שמתבקשת פרסומת כלשהי. אפשר לשנות את הבחירה בכל עת במשחק תחת אודות ← הגדרות פרטיות לפרסומות.',
@@ -157,7 +157,7 @@ export const WO = {
         ['🏆', '75 jefes', 'Cada décimo nivel desde el 260 es un tablero de jefe lleno de villanos. Atrápalos en tu Sala de Trofeos.'],
         ['🌍', '20 capítulos, 8 mundos', 'Del Templo de Arenisca al Volcán de Obsidiana, cada mundo con sus propios colores.'],
         ['📴', 'Sin conexión', 'Tu progreso se guarda en tu dispositivo. Internet solo se usa para cargar anuncios.'],
-        ['🤝', 'Anuncios respetuosos', 'Sin banners molestos: vídeos opcionales a cambio de una pista o el martillo y una pausa breve como mucho cada 10 niveles. No personalizados y con clasificación G.'],
+        ['🤝', 'Anuncios respetuosos', 'Sin banners molestos: vídeos opcionales a cambio de una pista o el martillo y una pausa breve como mucho cada 7 niveles (nunca más de una vez cada 3 minutos). Clasificación G.'],
       ],
       linksH: 'Información útil',
       privacyLink: 'Política de privacidad', supportLink: 'Ayuda y soporte',
@@ -171,7 +171,7 @@ export const WO = {
         'Sin cuenta: nunca pedimos tu nombre, correo electrónico, teléfono, fotos, contactos ni ubicación.',
         'Tu progreso y tus ajustes se quedan solo en tu dispositivo. No los recibimos.',
         'El juego funciona sin conexión. Internet solo se usa para cargar anuncios de Google AdMob.',
-        'Los anuncios no son personalizados y se limitan a contenido para todos los públicos (clasificación G). Donde la ley lo exige, Google te pide antes tu consentimiento.',
+        'Los anuncios tienen clasificación G (todos los públicos) y Google AdMob los muestra según tus opciones de consentimiento. Donde la ley lo exige, Google te pide antes tu consentimiento.',
         'Nunca vendemos datos personales.',
       ],
       s: [
@@ -179,8 +179,8 @@ export const WO = {
         ['Información guardada en tu dispositivo', ['El juego guarda en tu dispositivo un pequeño archivo con los niveles completados, tus ajustes (sonido, voces, bocadillos, estilo de serpiente, movimiento de escape, idioma) y un contador de niveles desde el último anuncio a pantalla completa. Este archivo nunca sale de tu dispositivo ni se envía a nosotros ni a nadie. Desinstalar el juego o borrar sus datos en los ajustes de Android lo elimina para siempre.']],
         ['Cuándo se conecta el juego', ['El juego funciona sin conexión. Solo usa internet para cargar anuncios. Sin conexión no se muestran anuncios ni se envía ningún dato.']],
         ['Publicidad (Google AdMob)', [
-          'El juego muestra anuncios de Google AdMob, un servicio de Google LLC: vídeos con recompensa solo cuando decides ver uno (para una pista, el martillo o seguir tras quedarte sin corazones) y un anuncio a pantalla completa como mucho una vez cada 10 niveles completados. No hay anuncios de banner.',
-          'Solo anuncios no personalizados: cada solicitud de anuncio del juego pide a Google anuncios no personalizados, así que no se eligen según tu comportamiento o tus intereses; pueden depender del contexto, como la app y tu ubicación aproximada. Los anuncios se limitan a contenido apto para todos los públicos (clasificación máxima de contenido «G»).',
+          'El juego muestra anuncios de Google AdMob, un servicio de Google LLC: vídeos con recompensa solo cuando decides ver uno (para una pista, el martillo o seguir tras quedarte sin corazones) y un anuncio a pantalla completa como mucho una vez cada 7 niveles completados y nunca más de una vez cada 3 minutos. No hay anuncios de banner.',
+          'Anuncios y consentimiento: los anuncios se limitan a contenido apto para todos los públicos (clasificación máxima de contenido «G») y Google AdMob los muestra según tus opciones de consentimiento. Donde se requiere consentimiento, Google solo muestra anuncios personalizados si aceptas; si no, muestra anuncios no personalizados o limitados. En otros lugares, Google puede personalizar los anuncios con tu ID de publicidad, que puedes restablecer o desactivar en los ajustes del dispositivo (ver más abajo).',
           'Para mostrar y medir los anuncios, limitar las repeticiones y prevenir el fraude, el SDK de Google Mobile Ads puede recopilar y tratar identificadores del dispositivo como el ID de publicidad de Android, tu dirección IP (que puede indicar tu ubicación aproximada), información del dispositivo y de la app, y tus interacciones con los anuncios. Esta información la trata Google, no DigiDaga Apps. Cómo la usa Google: policies.google.com/technologies/partner-sites · Política de privacidad de Google: policies.google.com/privacy.']],
         ['Consentimiento y tus opciones', [
           'Donde la ley lo exige (por ejemplo en el Espacio Económico Europeo, el Reino Unido y Suiza), el juego muestra el mensaje de consentimiento de Google antes de solicitar ningún anuncio. Puedes cambiar tu elección en cualquier momento en el juego, en Acerca de → Opciones de privacidad de anuncios.',
@@ -224,7 +224,7 @@ export const WO = {
         ['🏆', '75 Bosse', 'Jedes 10. Level ab 260 ist ein Bossbrett voller Bösewichte. Fang sie für deinen Trophäenraum.'],
         ['🌍', '20 Kapitel, 8 Welten', 'Vom Sandsteintempel bis zum Obsidianvulkan, jede Welt mit eigenen Farben.'],
         ['📴', 'Offline spielbar', 'Dein Fortschritt wird auf deinem Gerät gespeichert. Das Internet wird nur zum Laden von Werbung genutzt.'],
-        ['🤝', 'Respektvolle Werbung', 'Kein Banner-Durcheinander: freiwillige Videos für einen Tipp oder den Hammer, eine kurze Pause höchstens alle 10 Level. Nicht personalisiert und mit Einstufung G.'],
+        ['🤝', 'Respektvolle Werbung', 'Kein Banner-Durcheinander: freiwillige Videos für einen Tipp oder den Hammer, eine kurze Pause höchstens alle 7 Level (nie öfter als einmal in 3 Minuten). Einstufung G.'],
       ],
       linksH: 'Gut zu wissen',
       privacyLink: 'Datenschutzerklärung', supportLink: 'Hilfe & Support',
@@ -238,7 +238,7 @@ export const WO = {
         'Kein Konto: Wir fragen nie nach Name, E-Mail-Adresse, Telefonnummer, Fotos, Kontakten oder Standort.',
         'Dein Fortschritt und deine Einstellungen bleiben nur auf deinem Gerät. Wir erhalten sie nicht.',
         'Das Spiel läuft offline. Das Internet wird nur genutzt, um Werbung von Google AdMob zu laden.',
-        'Die Werbung ist nicht personalisiert und auf Inhalte für alle Altersgruppen beschränkt (Einstufung G). Wo es gesetzlich vorgeschrieben ist, fragt Google vorher nach deiner Einwilligung.',
+        'Die Werbung ist als G (alle Altersgruppen) eingestuft und wird von Google AdMob gemäß deiner Einwilligung ausgeliefert. Wo es gesetzlich vorgeschrieben ist, fragt Google vorher nach deiner Einwilligung.',
         'Wir verkaufen niemals personenbezogene Daten.',
       ],
       s: [
@@ -246,8 +246,8 @@ export const WO = {
         ['Auf deinem Gerät gespeicherte Informationen', ['Das Spiel speichert auf deinem Gerät eine kleine Datei mit den abgeschlossenen Leveln, deinen Einstellungen (Ton, Stimmen, Sprechblasen, Schlangenstil, Fluchtbewegung, Sprache) und einem Zähler der Level seit der letzten Vollbildwerbung. Diese Datei verlässt dein Gerät nie und wird weder an uns noch an andere gesendet. Wenn du das Spiel deinstallierst oder seine Daten in den Android-Einstellungen löschst, wird sie dauerhaft gelöscht.']],
         ['Wann das Spiel online geht', ['Das Spiel läuft offline. Es nutzt das Internet nur, um Werbung zu laden. Ohne Verbindung wird keine Werbung angezeigt und es werden keine Daten gesendet.']],
         ['Werbung (Google AdMob)', [
-          'Das Spiel zeigt Werbung von Google AdMob, einem Dienst der Google LLC: Videos mit Belohnung nur, wenn du dich dafür entscheidest (für einen Tipp, den Hammer oder zum Weiterspielen ohne Herzen), und eine Vollbildwerbung höchstens einmal alle 10 abgeschlossenen Level. Es gibt keine Bannerwerbung.',
-          'Nur nicht personalisierte Werbung: Jede Werbeanfrage des Spiels fordert bei Google nicht personalisierte Werbung an. Sie wird also nicht nach deinem bisherigen Verhalten oder deinen Interessen ausgewählt; sie kann aber vom Kontext abhängen, etwa von der App und deinem ungefähren Standort. Die Werbung ist auf Inhalte für alle Altersgruppen beschränkt (höchste Inhaltseinstufung „G“).',
+          'Das Spiel zeigt Werbung von Google AdMob, einem Dienst der Google LLC: Videos mit Belohnung nur, wenn du dich dafür entscheidest (für einen Tipp, den Hammer oder zum Weiterspielen ohne Herzen), und eine Vollbildwerbung höchstens einmal alle 7 abgeschlossenen Level und nie öfter als einmal in 3 Minuten. Es gibt keine Bannerwerbung.',
+          'Werbung und Einwilligung: Die Werbung ist auf Inhalte für alle Altersgruppen beschränkt (höchste Inhaltseinstufung „G“) und wird von Google AdMob gemäß deiner Einwilligung ausgeliefert. Wo eine Einwilligung nötig ist, zeigt Google personalisierte Werbung nur mit deiner Zustimmung, sonst nicht personalisierte oder eingeschränkte Werbung. Anderswo kann Google Werbung anhand deiner Werbe-ID personalisieren; du kannst sie in den Geräteeinstellungen zurücksetzen oder deaktivieren (siehe unten).',
           'Um Werbung auszuliefern und zu messen, Wiederholungen zu begrenzen und Betrug zu verhindern, kann das Google Mobile Ads SDK Gerätekennungen wie die Android-Werbe-ID, deine IP-Adresse (die auf deinen ungefähren Standort hinweisen kann), Geräte- und App-Informationen sowie deine Interaktionen mit Werbung erheben und verarbeiten. Diese Informationen verarbeitet Google, nicht DigiDaga Apps. So nutzt Google sie: policies.google.com/technologies/partner-sites · Datenschutzerklärung von Google: policies.google.com/privacy.']],
         ['Einwilligung und deine Wahlmöglichkeiten', [
           'Wo es gesetzlich vorgeschrieben ist (zum Beispiel im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz), zeigt das Spiel die Einwilligungsabfrage von Google, bevor Werbung angefordert wird. Du kannst deine Wahl jederzeit im Spiel unter Info → Werbe-Datenschutz ändern.',
@@ -291,7 +291,7 @@ export const WO = {
         ['🏆', '75 boss', 'Tous les 10 niveaux à partir du 260, un plateau de boss rempli de méchants. Capture-les pour ta Salle des trophées.'],
         ['🌍', '20 chapitres, 8 mondes', 'Du Temple de Grès au Volcan d’Obsidienne, chaque monde avec ses propres couleurs.'],
         ['📴', 'Hors ligne', 'Ta progression est enregistrée sur ton appareil. Internet sert uniquement à charger les publicités.'],
-        ['🤝', 'Publicités respectueuses', 'Pas de bannières envahissantes : des vidéos facultatives pour un indice ou le marteau, une courte pause au plus tous les 10 niveaux. Non personnalisées et classées G.'],
+        ['🤝', 'Publicités respectueuses', 'Pas de bannières envahissantes : des vidéos facultatives pour un indice ou le marteau, une courte pause au plus tous les 7 niveaux (jamais plus d’une fois toutes les 3 minutes). Classées G.'],
       ],
       linksH: 'Bon à savoir',
       privacyLink: 'Politique de confidentialité', supportLink: 'Aide et assistance',
@@ -305,7 +305,7 @@ export const WO = {
         'Pas de compte : nous ne demandons jamais ton nom, ton adresse e-mail, ton numéro de téléphone, tes photos, tes contacts ni ta position.',
         'Ta progression et tes réglages restent uniquement sur ton appareil. Nous ne les recevons pas.',
         'Le jeu fonctionne hors ligne. Internet sert uniquement à charger les publicités de Google AdMob.',
-        'Les publicités ne sont pas personnalisées et se limitent à des contenus tous publics (classification G). Là où la loi l’exige, Google te demande d’abord ton consentement.',
+        'Les publicités sont classées G (tous publics) et diffusées par Google AdMob selon tes choix de consentement. Là où la loi l’exige, Google te demande d’abord ton consentement.',
         'Nous ne vendons jamais de données personnelles.',
       ],
       s: [
@@ -313,8 +313,8 @@ export const WO = {
         ['Informations enregistrées sur ton appareil', ['Le jeu enregistre sur ton appareil un petit fichier avec les niveaux terminés, tes réglages (son, voix, bulles, style de serpent, mouvement de fuite, langue) et un compteur de niveaux depuis la dernière publicité plein écran. Ce fichier ne quitte jamais ton appareil et n’est envoyé ni à nous ni à personne. Désinstaller le jeu, ou effacer ses données dans les paramètres Android, le supprime définitivement.']],
         ['Quand le jeu se connecte', ['Le jeu fonctionne hors ligne. Il n’utilise internet que pour charger des publicités. Sans connexion, aucune publicité n’est affichée et aucune donnée n’est envoyée.']],
         ['Publicité (Google AdMob)', [
-          'Le jeu affiche des publicités de Google AdMob, un service de Google LLC : des vidéos avec récompense uniquement quand tu choisis d’en regarder une (pour un indice, le marteau ou continuer après avoir perdu tes cœurs), et une publicité plein écran au plus une fois tous les 10 niveaux terminés. Il n’y a pas de bannières publicitaires.',
-          'Uniquement des publicités non personnalisées : chaque demande de publicité du jeu demande à Google des publicités non personnalisées ; elles ne sont donc pas choisies selon ton comportement ou tes centres d’intérêt, mais peuvent dépendre du contexte, comme l’appli et ta position approximative. Les publicités se limitent à des contenus adaptés à tous les publics (classification de contenu maximale « G »).',
+          'Le jeu affiche des publicités de Google AdMob, un service de Google LLC : des vidéos avec récompense uniquement quand tu choisis d’en regarder une (pour un indice, le marteau ou continuer après avoir perdu tes cœurs), et une publicité plein écran au plus une fois tous les 7 niveaux terminés et jamais plus d’une fois toutes les 3 minutes. Il n’y a pas de bannières publicitaires.',
+          'Publicités et consentement : les publicités se limitent à des contenus adaptés à tous les publics (classification de contenu maximale « G ») et sont diffusées par Google AdMob selon tes choix de consentement. Là où le consentement est requis, Google n’affiche des publicités personnalisées que si tu acceptes ; sinon, il affiche des publicités non personnalisées ou limitées. Ailleurs, Google peut personnaliser les publicités avec ton identifiant publicitaire, que tu peux réinitialiser ou désactiver dans les paramètres de l’appareil (voir plus bas).',
           'Pour diffuser et mesurer les publicités, limiter les répétitions et prévenir la fraude, le SDK Google Mobile Ads peut collecter et traiter des identifiants de l’appareil comme l’identifiant publicitaire Android, ton adresse IP (qui peut indiquer ta position approximative), des informations sur l’appareil et l’appli, et tes interactions avec les publicités. Ces informations sont traitées par Google, pas par DigiDaga Apps. Comment Google les utilise : policies.google.com/technologies/partner-sites · Règles de confidentialité de Google : policies.google.com/privacy.']],
         ['Consentement et tes choix', [
           'Là où la loi l’exige (par exemple dans l’Espace économique européen, au Royaume-Uni et en Suisse), le jeu affiche le message de consentement de Google avant toute demande de publicité. Tu peux modifier ton choix à tout moment dans le jeu, sous À propos → Choix de confidentialité (pubs).',
@@ -358,7 +358,7 @@ export const WO = {
         ['🏆', '75 chefões', 'A cada 10 níveis a partir do 260, um tabuleiro de chefão só com vilões. Capture-os na sua Sala de Troféus.'],
         ['🌍', '20 capítulos, 8 mundos', 'Do Templo de Arenito ao Vulcão de Obsidiana, cada mundo com suas próprias cores.'],
         ['📴', 'Offline', 'Seu progresso fica salvo no seu aparelho. A internet só é usada para carregar anúncios.'],
-        ['🤝', 'Anúncios respeitosos', 'Sem poluição de banners: vídeos opcionais em troca de uma dica ou do martelo e uma pausa curta no máximo a cada 10 níveis. Não personalizados e com classificação G.'],
+        ['🤝', 'Anúncios respeitosos', 'Sem poluição de banners: vídeos opcionais em troca de uma dica ou do martelo e uma pausa curta no máximo a cada 7 níveis (nunca mais de uma vez a cada 3 minutos). Classificação G.'],
       ],
       linksH: 'Bom saber',
       privacyLink: 'Política de privacidade', supportLink: 'Ajuda e suporte',
@@ -372,7 +372,7 @@ export const WO = {
         'Sem conta: nunca pedimos seu nome, e-mail, telefone, fotos, contatos ou localização.',
         'Seu progresso e suas configurações ficam só no seu aparelho. Nós não os recebemos.',
         'O jogo funciona offline. A internet só é usada para carregar anúncios do Google AdMob.',
-        'Os anúncios não são personalizados e se limitam a conteúdo para todos os públicos (classificação G). Onde a lei exige, o Google pede seu consentimento antes.',
+        'Os anúncios têm classificação G (todos os públicos) e são exibidos pelo Google AdMob de acordo com suas escolhas de consentimento. Onde a lei exige, o Google pede seu consentimento antes.',
         'Nunca vendemos dados pessoais.',
       ],
       s: [
@@ -380,8 +380,8 @@ export const WO = {
         ['Informações salvas no seu aparelho', ['O jogo salva no seu aparelho um pequeno arquivo com os níveis concluídos, suas configurações (som, vozes, balões de fala, estilo da cobra, movimento de fuga, idioma) e um contador de níveis desde o último anúncio em tela cheia. Esse arquivo nunca sai do seu aparelho e não é enviado para nós nem para ninguém. Desinstalar o jogo, ou apagar os dados dele nas configurações do Android, o exclui para sempre.']],
         ['Quando o jogo se conecta', ['O jogo funciona offline. Ele só usa a internet para carregar anúncios. Sem conexão, nenhum anúncio é exibido e nenhum dado é enviado.']],
         ['Publicidade (Google AdMob)', [
-          'O jogo exibe anúncios do Google AdMob, um serviço do Google LLC: vídeos premiados só quando você escolhe assistir a um (para uma dica, o martelo ou continuar depois de ficar sem corações) e um anúncio em tela cheia no máximo uma vez a cada 10 níveis concluídos. Não há anúncios em banner.',
-          'Somente anúncios não personalizados: cada pedido de anúncio do jogo pede ao Google anúncios não personalizados, então eles não são escolhidos com base no seu comportamento ou nos seus interesses; podem depender do contexto, como o app e sua localização aproximada. Os anúncios se limitam a conteúdo adequado para todos os públicos (classificação máxima de conteúdo “G”).',
+          'O jogo exibe anúncios do Google AdMob, um serviço do Google LLC: vídeos premiados só quando você escolhe assistir a um (para uma dica, o martelo ou continuar depois de ficar sem corações) e um anúncio em tela cheia no máximo uma vez a cada 7 níveis concluídos e nunca mais de uma vez a cada 3 minutos. Não há anúncios em banner.',
+          'Anúncios e consentimento: os anúncios se limitam a conteúdo adequado para todos os públicos (classificação máxima de conteúdo “G”) e são exibidos pelo Google AdMob de acordo com suas escolhas de consentimento. Onde o consentimento é exigido, o Google só mostra anúncios personalizados se você concordar; caso contrário, mostra anúncios não personalizados ou limitados. Em outros lugares, o Google pode personalizar anúncios com seu ID de publicidade, que você pode redefinir ou desativar nas configurações do aparelho (veja abaixo).',
           'Para exibir e medir anúncios, limitar repetições e evitar fraudes, o SDK do Google Mobile Ads pode coletar e tratar identificadores do aparelho, como o ID de publicidade do Android, seu endereço IP (que pode indicar sua localização aproximada), informações do aparelho e do app e suas interações com os anúncios. Essas informações são tratadas pelo Google, não pela DigiDaga Apps. Como o Google as usa: policies.google.com/technologies/partner-sites · Política de privacidade do Google: policies.google.com/privacy.']],
         ['Consentimento e suas escolhas', [
           'Onde a lei exige (por exemplo no Espaço Econômico Europeu, no Reino Unido e na Suíça), o jogo mostra a mensagem de consentimento do Google antes de pedir qualquer anúncio. Você pode mudar sua escolha a qualquer momento no jogo, em Sobre → Escolhas de privacidade de anúncios.',
@@ -425,7 +425,7 @@ export const WO = {
         ['🏆', '75 boss', 'Ogni 10 livelli dal 260 c’è un tabellone boss pieno di cattivi. Catturali per la tua Sala dei trofei.'],
         ['🌍', '20 capitoli, 8 mondi', 'Dal Tempio di Arenaria al Vulcano di Ossidiana, ogni mondo con i suoi colori.'],
         ['📴', 'Offline', 'I tuoi progressi sono salvati sul tuo dispositivo. Internet serve solo a caricare gli annunci.'],
-        ['🤝', 'Annunci rispettosi', 'Niente banner invadenti: video facoltativi per un suggerimento o il martello e una breve pausa al massimo ogni 10 livelli. Non personalizzati e con classificazione G.'],
+        ['🤝', 'Annunci rispettosi', 'Niente banner invadenti: video facoltativi per un suggerimento o il martello e una breve pausa al massimo ogni 7 livelli (mai più di una volta ogni 3 minuti). Classificazione G.'],
       ],
       linksH: 'Buono a sapersi',
       privacyLink: 'Informativa sulla privacy', supportLink: 'Aiuto e assistenza',
@@ -439,7 +439,7 @@ export const WO = {
         'Nessun account: non chiediamo mai nome, indirizzo email, numero di telefono, foto, contatti o posizione.',
         'Progressi e impostazioni restano solo sul tuo dispositivo. Non li riceviamo.',
         'Il gioco funziona offline. Internet serve solo a caricare gli annunci di Google AdMob.',
-        'Gli annunci non sono personalizzati e sono limitati a contenuti per tutti (classificazione G). Dove la legge lo richiede, Google chiede prima il tuo consenso.',
+        'Gli annunci hanno classificazione G (per tutti) e sono forniti da Google AdMob in base alle tue scelte di consenso. Dove la legge lo richiede, Google chiede prima il tuo consenso.',
         'Non vendiamo mai dati personali.',
       ],
       s: [
@@ -447,8 +447,8 @@ export const WO = {
         ['Informazioni salvate sul tuo dispositivo', ['Il gioco salva sul tuo dispositivo un piccolo file con i livelli completati, le tue impostazioni (audio, voci, fumetti, stile dei serpenti, movimento di fuga, lingua) e un contatore dei livelli dall’ultimo annuncio a schermo intero. Il file non lascia mai il dispositivo e non viene inviato a noi né ad altri. Disinstallare il gioco, o cancellarne i dati nelle impostazioni di Android, lo elimina definitivamente.']],
         ['Quando il gioco va online', ['Il gioco funziona offline. Usa internet solo per caricare gli annunci. Senza connessione non vengono mostrati annunci e non viene inviato alcun dato.']],
         ['Pubblicità (Google AdMob)', [
-          'Il gioco mostra annunci di Google AdMob, un servizio di Google LLC: video con premio solo quando scegli di guardarne uno (per un suggerimento, il martello o continuare dopo aver finito i cuori) e un annuncio a schermo intero al massimo una volta ogni 10 livelli completati. Non ci sono banner pubblicitari.',
-          'Solo annunci non personalizzati: ogni richiesta di annuncio del gioco chiede a Google annunci non personalizzati, quindi non vengono scelti in base al tuo comportamento o ai tuoi interessi; possono dipendere dal contesto, come l’app e la tua posizione approssimativa. Gli annunci sono limitati a contenuti adatti a tutti (classificazione massima dei contenuti “G”).',
+          'Il gioco mostra annunci di Google AdMob, un servizio di Google LLC: video con premio solo quando scegli di guardarne uno (per un suggerimento, il martello o continuare dopo aver finito i cuori) e un annuncio a schermo intero al massimo una volta ogni 7 livelli completati e mai più di una volta ogni 3 minuti. Non ci sono banner pubblicitari.',
+          'Annunci e consenso: gli annunci sono limitati a contenuti adatti a tutti (classificazione massima dei contenuti “G”) e sono forniti da Google AdMob in base alle tue scelte di consenso. Dove il consenso è richiesto, Google mostra annunci personalizzati solo se accetti; altrimenti mostra annunci non personalizzati o limitati. Altrove, Google può personalizzare gli annunci con il tuo ID pubblicità, che puoi reimpostare o disattivare nelle impostazioni del dispositivo (vedi sotto).',
           'Per mostrare e misurare gli annunci, limitare le ripetizioni e prevenire le frodi, l’SDK Google Mobile Ads può raccogliere e trattare identificatori del dispositivo come l’ID pubblicità di Android, il tuo indirizzo IP (che può indicare la tua posizione approssimativa), informazioni sul dispositivo e sull’app e le tue interazioni con gli annunci. Queste informazioni sono trattate da Google, non da DigiDaga Apps. Come le usa Google: policies.google.com/technologies/partner-sites · Norme sulla privacy di Google: policies.google.com/privacy.']],
         ['Consenso e le tue scelte', [
           'Dove la legge lo richiede (ad esempio nello Spazio economico europeo, nel Regno Unito e in Svizzera), il gioco mostra il messaggio di consenso di Google prima di richiedere qualsiasi annuncio. Puoi cambiare la tua scelta in qualsiasi momento nel gioco, in Info → Scelte privacy annunci.',
