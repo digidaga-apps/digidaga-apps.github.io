@@ -1,6 +1,6 @@
 // Builds the static site: index.html, cryptex-vault/{index,privacy,support,parents-guide}.html,
 // color-and-spell/{index,privacy,support}.html (texts in tools/colorspell.json, exported from the game repo by its
-// tools/export_website.mjs), wiggle-out/{index,privacy,support}.html (texts in tools/wiggleout.mjs), sitemap.xml, robots.txt.
+// tools/export_website.mjs), wiggle-out/{index,privacy,support}.html (texts in tools/wiggleout.mjs), sitemap.xml, robots.txt, app-ads.txt.
 // Every page exists once per language: English at the root (x-default), the others under /<code>/ (he/, es/, de/, fr/,
 // pt/, it/), each with its own lang/dir, title, description, keywords, Open Graph tags, canonical and the full hreflang
 // set. Assets use root paths (/assets/, /cryptex-vault/img/), page links stay relative, so every link stays inside its
@@ -432,4 +432,6 @@ ${LANGS.map((x) => `    <xhtml:link rel="alternate" hreflang="${HREFLANG[x.code]
 </urlset>
 `);
 fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
-console.log(`sitemap.xml: ${files.length} URLs with hreflang alternates, robots.txt`);
+// app-ads.txt (IAB): AdMob checks it on the developer website listed in Google Play
+fs.writeFileSync(path.join(ROOT, 'app-ads.txt'), 'google.com, pub-2408249296350400, DIRECT, f08c47fec0942fa0\n');
+console.log(`sitemap.xml: ${files.length} URLs with hreflang alternates, robots.txt, app-ads.txt`);
