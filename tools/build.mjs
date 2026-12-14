@@ -17,7 +17,7 @@ import { STUDIO_T, APPS } from './studio.mjs';
 import { YT_CHANNEL, YT_VIDEO, YT_FALLBACK, YT_UPLOADED, VIDEO_T } from './videos.mjs';
 import { PREFIX, OG_LOCALE, HREFLANG, keywords } from './seo.mjs';
 import { CS, CS_PLAY_LIVE, CS_PLAY_URL } from './colorspell.mjs';
-import { WO, WO_PLAY_LIVE, WO_PLAY_URL } from './wiggleout.mjs';
+import { WO, WO_PLAY_LIVE, WO_PLAY_URL, WO_VIDEO, WO_VIDEO_UPLOADED } from './wiggleout.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPSTR = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/app_strings.json'), 'utf8'));
@@ -247,6 +247,7 @@ function woAppBody(t, code) {
   <ul class="chips">${w.chips.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
   ${woPlayOrSoon(t, code)}</div>
 </div></section>
+${videoSection(code, WO_VIDEO, '/wiggle-out/img')}
 <section class="wrap"><h2>${esc(w.featH)}</h2>
   <div class="grid3">${w.feats.map(([i, x, y]) => `<div class="card"><div class="emo" aria-hidden="true">${i}</div><h3>${esc(x)}</h3><p>${esc(y)}</p></div>`).join('')}</div>
 </section>
@@ -343,10 +344,17 @@ const woApp = (code) => ({ '@type': 'MobileApplication', '@id': WO_ID, name: 'Wi
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   ...(WO_PLAY_LIVE ? { installUrl: woPlayUrl(code), downloadUrl: woPlayUrl(code), sameAs: [WO_PLAY_URL] } : {}),
   publisher: { '@id': ORG_ID }, author: { '@id': ORG_ID } });
+function woVideo(code) {
+  const pc = WO_VIDEO[code] ? code : YT_FALLBACK, id = WO_VIDEO[pc];
+  return { '@type': 'VideoObject', name: `${WO[code].name} – ${VIDEO_T[code].h}`, description: WO[code].website.desc,
+    thumbnailUrl: `${SITE}/wiggle-out/img/video-${pc}.jpg`, uploadDate: WO_VIDEO_UPLOADED[pc],
+    embedUrl: `https://www.youtube.com/embed/${id}`, url: `https://www.youtube.com/watch?v=${id}`, inLanguage: HREFLANG[pc],
+    publisher: { '@id': ORG_ID }, about: { '@id': WO_ID } };
+}
 function graph(P, code, m) {
   const url = `${SITE}${pageUrl(P.file, code)}`, lang = HREFLANG[code];
   const page = { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: m.title, description: m.desc, inLanguage: lang, isPartOf: { '@id': SITE_ID } };
-  if (P.app === WIGGLE) return [org, website(code), woApp(code), P.key === 'app'
+  if (P.app === WIGGLE) return [org, website(code), woApp(code), ...(P.key === 'app' ? [woVideo(code)] : []), P.key === 'app'
     ? { ...page, about: { '@id': WO_ID }, mainEntity: { '@id': WO_ID } } : { ...page, about: { '@id': WO_ID } }];
   if (P.app === COLORSPELL) return [org, website(code), csApp(code), ...(P.key === 'app' && csVideoOn ? [csVideo(code)] : []), P.key === 'app'
     ? { ...page, about: { '@id': CS_ID }, mainEntity: { '@id': CS_ID } } : { ...page, about: { '@id': CS_ID } }];
