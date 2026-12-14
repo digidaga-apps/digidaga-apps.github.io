@@ -7,8 +7,8 @@ export const WO_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.di
 export const WO_POLICY_DATE = '2026-12-12';
 // The 1920x1080 English promo film (unlisted on the DigiDaga Apps channel; the game repo's store_assets/youtube_urls.json,
 // en "landscape"). Every language shows it, labelled "Video in English"; poster: wiggle-out/img/video-en.jpg.
-export const WO_VIDEO = { en: 'PnlgGxTxaBg' };
-export const WO_VIDEO_UPLOADED = { en: '2026-12-14T10:15:09+02:00' };
+export const WO_VIDEO = { en: 'M7KmM-EXKu4' };
+export const WO_VIDEO_UPLOADED = { en: '2026-12-14T12:52:56+02:00' };
 
 export const WO = {
   en: {
