@@ -7,7 +7,7 @@ import { fileURLToPath } from 'url';
 
 const data = JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'colorspell.json'), 'utf8'));
 // Google Play: flip CS_PLAY_LIVE to true once the listing is approved and public, then node tools/build.mjs and publish.
-export const CS_PLAY_LIVE = false;
+export const CS_PLAY_LIVE = true;
 export const CS_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.digidaga.colorspell';
 const LOCALE = { en: 'en-US', he: 'he-IL', es: 'es-ES', de: 'de-DE', fr: 'fr-FR', pt: 'pt-BR', it: 'it-IT' };
 export const CS = Object.fromEntries(Object.entries(data.langs).map(([code, c]) => [code, { ...c,
