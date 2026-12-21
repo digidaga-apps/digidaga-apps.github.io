@@ -2,7 +2,7 @@
 // AdMob ads, so its privacy policy differs from the kids apps. The English policy mirrors the game repo's
 // docs/PRIVACY_POLICY.md (snake-escape) and the in-app summary (AboutPopup.PRIVACY_POINTS): keep the three in step.
 // In-app names (About, Ad privacy choices) are the game's own translations.
-export const WO_PLAY_LIVE = false;   // flip once the Google Play listing is public, then node tools/build.mjs and publish
+export const WO_PLAY_LIVE = true;    // flip once the Google Play listing is public, then node tools/build.mjs and publish
 export const WO_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.digidaga.snakeescape';
 export const WO_POLICY_DATE = '2026-12-12';
 // The 1920x1080 English promo film (unlisted on the DigiDaga Apps channel; the game repo's store_assets/youtube_urls.json,
