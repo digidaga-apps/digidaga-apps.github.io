@@ -1,5 +1,5 @@
 // Builds the static site: index.html, cryptex-vault/{index,privacy,support,parents-guide}.html,
-// color-and-spell/{index,privacy,support}.html (texts in tools/colorspell.json, exported from the game repo by its
+// mikas-mysteries/privacy.html (texts in tools/mikas.json), color-and-spell/{index,privacy,support}.html (texts in tools/colorspell.json, exported from the game repo by its
 // tools/export_website.mjs), wiggle-out/{index,privacy,support}.html (texts in tools/wiggleout.mjs), sitemap.xml, robots.txt, app-ads.txt.
 // Every page exists once per language: English at the root (x-default), the others under /<code>/ (he/, es/, de/, fr/,
 // pt/, it/), each with its own lang/dir, title, description, keywords, Open Graph tags, canonical and the full hreflang
@@ -18,6 +18,7 @@ import { YT_CHANNEL, YT_VIDEO, YT_FALLBACK, YT_UPLOADED, VIDEO_T } from './video
 import { PREFIX, OG_LOCALE, HREFLANG, keywords } from './seo.mjs';
 import { CS, CS_PLAY_LIVE, CS_PLAY_URL } from './colorspell.mjs';
 import { WO, WO_PLAY_LIVE, WO_PLAY_URL, WO_VIDEO, WO_VIDEO_UPLOADED } from './wiggleout.mjs';
+import { MK } from './mikas.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPSTR = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/app_strings.json'), 'utf8'));
@@ -60,6 +61,9 @@ const COLORSPELL = { slug: 'color-and-spell', icon: (code) => `/color-and-spell/
   name: (code) => CS[code].name, guide: false };
 const WIGGLE = { slug: 'wiggle-out', icon: () => '/wiggle-out/img/icon-256.png', name: (code) => WO[code].name, guide: false,
   footer: (code) => WO[code].footer, links: (code) => WO[code].website };
+// Mika's Mysteries: only a privacy page until the app is public, so its header and footer link to that page alone
+const MIKA = { slug: 'mikas-mysteries', icon: () => '/mikas-mysteries/img/icon-256.png', name: (code) => MK[code].name, guide: false,
+  footer: (code) => MK[code].footer, links: (code) => ({ privacyLink: MK[code].privacy.title }), privacyOnly: true };
 
 // The studio root (index.html) has the studio's own header: Home · Apps · Contact. Every app page (cryptex-vault/*) has
 // the app's header: a small ‹ DigiDaga Apps back link, the app's icon and name, and its own sub-navigation.
@@ -76,8 +80,8 @@ function appHeader(t, st, page, code, file, A = CRYPTEX) {
   const link = (key, href) => `<a href="${href}"${page === key ? ' aria-current="page"' : ''}>${esc(t.nav[key])}</a>`;
   return `<header class="top app-top"><div class="wrap top-in">
   <a class="back" href="../index.html" aria-label="${esc(st.nav.back)}"><span class="arr" aria-hidden="true">‹</span> ${STUDIO}</a>
-  <a class="brand" href="index.html"><img src="${A.icon(code)}" width="34" height="34" alt="" class="brand-icon"><span>${esc(A.name(code))}</span></a>
-  <nav class="nav">${link('overview', 'index.html')}${link('privacy', 'privacy.html')}${link('support', 'support.html')}</nav>
+  <a class="brand" href="${A.privacyOnly ? 'privacy.html' : 'index.html'}"><img src="${A.icon(code)}" width="34" height="34" alt="" class="brand-icon"><span>${esc(A.name(code))}</span></a>
+  <nav class="nav">${A.privacyOnly ? link('privacy', 'privacy.html') : `${link('overview', 'index.html')}${link('privacy', 'privacy.html')}${link('support', 'support.html')}`}</nav>
   ${langButtons(t.nav.lang, code, file)}
 </div></header>`;
 }
@@ -89,7 +93,7 @@ const studioFooter = (st) => `<footer class="foot"><div class="wrap">
 </div></footer>`;
 const appFooter = (t, st, A = CRYPTEX) => `<footer class="foot"><div class="wrap">
   <p>${esc(A.footer ? A.footer(t.code) : t.footer)}</p>
-  <p><a href="privacy.html">${esc((A.links ? A.links(t.code) : t.app).privacyLink)}</a> · <a href="support.html">${esc((A.links ? A.links(t.code) : t.app).supportLink)}</a>${A.guide ? ` · <a href="parents-guide.html">${esc(GUIDE_LINK[t.code])}</a>` : ''} · ${ytLink} · ${mail}</p>
+  <p><a href="privacy.html">${esc((A.links ? A.links(t.code) : t.app).privacyLink)}</a>${A.privacyOnly ? '' : ` · <a href="support.html">${esc((A.links ? A.links(t.code) : t.app).supportLink)}</a>`}${A.guide ? ` · <a href="parents-guide.html">${esc(GUIDE_LINK[t.code])}</a>` : ''} · ${ytLink} · ${mail}</p>
   <p class="small">${esc(A.name(t.code))} · © 2026 <a href="../index.html">${STUDIO}</a></p>
 </div></footer>`;
 
@@ -219,6 +223,19 @@ function csPrivacyBody(t, code) {
   <div class="summary"><p>${esc(p.contactAsk)}</p><p>${mail}</p></div>
 </div></main>`;
 }
+// Mika's Mysteries privacy page: the first paragraph starts with the app's name, which has a colon ("Mika's Mysteries:
+// Kids Story"), so it is never shown as a bold "Lead:"; the other paragraphs follow the "Lead: rest" rule
+function mkPrivacyBody(t, code) {
+  const c = MK[code], p = c.privacy, [first, ...rest] = p.paragraphs;
+  return `<main class="doc"><div class="wrap narrow">
+  <h1>${esc(p.title)}</h1>
+  <p class="sub">${esc(c.name)} · ${STUDIO}</p>
+  <p class="small">${esc(p.updated)}: ${esc(c.updatedDate)}</p>
+  <section><p>${esc(first)}</p>
+  ${[...rest.slice(0, -1), siteNote(code), rest.at(-1)].map(leadPara).join('\n  ')}</section>
+  <div class="summary"><p>${esc(p.contactAsk)}</p><p>${mail}</p></div>
+</div></main>`;
+}
 function csSupportBody(t, code) {
   const c = CS[code], g = c.guide, s = t.support;
   return `<main class="doc"><div class="wrap narrow">
@@ -296,6 +313,8 @@ const PAGES = [
     meta: (t) => ({ title: `${WO[t.code].privacy.h1} · ${WO[t.code].name} · ${STUDIO}`, desc: WO[t.code].privacy.summary.slice(1, 4).join(' ') }) },
   { file: 'wiggle-out/support.html', key: 'support', page: 'support', app: WIGGLE, body: (t, st, code) => woSupportBody(t, code),
     meta: (t) => ({ title: `${WO[t.code].support.h1} · ${WO[t.code].name} · ${STUDIO}`, desc: WO[t.code].support.sub }) },
+  { file: 'mikas-mysteries/privacy.html', key: 'privacy', page: 'privacy', app: MIKA, body: (t, st, code) => mkPrivacyBody(t, code),
+    meta: (t) => ({ title: `${MK[t.code].privacy.title} · ${MK[t.code].name} · ${STUDIO}`, desc: MK[t.code].privacy.paragraphs[0] }) },
 ];
 for (const l of LANGS) T[l.code].code = l.code;
 
@@ -336,6 +355,12 @@ function csVideo(code) {
     embedUrl: `https://www.youtube.com/embed/${id}`, url: `https://www.youtube.com/watch?v=${id}`, inLanguage: HREFLANG[pc],
     publisher: { '@id': ORG_ID }, about: { '@id': CS_ID } };
 }
+const MK_ID = `${SITE}/mikas-mysteries/#app`;
+const mkApp = (code) => ({ '@type': 'MobileApplication', '@id': MK_ID, name: "Mika's Mysteries", alternateName: MK[code].name,
+  description: MK[code].footer, operatingSystem: 'Android', applicationCategory: 'EducationalApplication',
+  applicationSubCategory: 'Kids story and detective game', inLanguage: LANGS.map((l) => HREFLANG[l.code]),
+  image: `${SITE}${MIKA.icon(code)}`, audience: { '@type': 'PeopleAudience', suggestedMinAge: 4, suggestedMaxAge: 7 },
+  publisher: { '@id': ORG_ID }, author: { '@id': ORG_ID } });
 const WO_ID = `${SITE}/wiggle-out/#app`;
 const woApp = (code) => ({ '@type': 'MobileApplication', '@id': WO_ID, name: 'Wiggle Out: Snake Escape', alternateName: WO[code].name,
   url: `${SITE}${pageUrl('wiggle-out/index.html', code)}`, description: WO[code].website.desc, operatingSystem: 'Android',
@@ -354,6 +379,7 @@ function woVideo(code) {
 function graph(P, code, m) {
   const url = `${SITE}${pageUrl(P.file, code)}`, lang = HREFLANG[code];
   const page = { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: m.title, description: m.desc, inLanguage: lang, isPartOf: { '@id': SITE_ID } };
+  if (P.app === MIKA) return [org, website(code), mkApp(code), { ...page, about: { '@id': MK_ID } }];
   if (P.app === WIGGLE) return [org, website(code), woApp(code), ...(P.key === 'app' ? [woVideo(code)] : []), P.key === 'app'
     ? { ...page, about: { '@id': WO_ID }, mainEntity: { '@id': WO_ID } } : { ...page, about: { '@id': WO_ID } }];
   if (P.app === COLORSPELL) return [org, website(code), csApp(code), ...(P.key === 'app' && csVideoOn ? [csVideo(code)] : []), P.key === 'app'
@@ -376,6 +402,7 @@ const WO_KW = { en: ['snake puzzle', 'logic puzzle', 'brain teaser', 'tap away p
 const woKeywords = (key, code) => ['Wiggle Out', WO[code].name, STUDIO,
   ...(key === 'app' ? WO_KW[code] : key === 'privacy' ? [WO[code].privacy.h1] : [WO[code].support.h1])]
   .filter((x, i, a) => a.indexOf(x) === i).join(', ');
+const mkKeywords = (code) => ["Mika's Mysteries", MK[code].name, STUDIO, MK[code].privacy.title].filter((x, i, a) => a.indexOf(x) === i).join(', ');
 const files = [];
 for (const P of PAGES) {
   for (const l of LANGS) {
@@ -391,7 +418,7 @@ for (const P of PAGES) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(m.title)}</title>
 <meta name="description" content="${esc(m.desc)}">
-<meta name="keywords" content="${esc(P.app === COLORSPELL ? csKeywords(P.key, code) : P.app === WIGGLE ? woKeywords(P.key, code) : keywords(P.key, code))}">
+<meta name="keywords" content="${esc(P.app === COLORSPELL ? csKeywords(P.key, code) : P.app === WIGGLE ? woKeywords(P.key, code) : P.app === MIKA ? mkKeywords(code) : keywords(P.key, code))}">
 ${P.studio && code === 'en' ? `<meta name="google-site-verification" content="${GOOGLE_VERIFY}" />\n` : ''}<link rel="canonical" href="${url}">
 ${alts}
 <meta property="og:type" content="${P.article ? 'article' : 'website'}">

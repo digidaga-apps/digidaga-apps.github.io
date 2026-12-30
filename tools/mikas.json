@@ -1,0 +1,153 @@
+{
+ "_note": "Mika's Mysteries texts for mikas-mysteries/privacy.html: privacy from the game repo's docs/privacy/privacy_policy.json, name and footer line from store-assets/store_copy.json (play_title, short). Edit them in the game repo (tools/privacy_page.py, tools/store_copy.py), then copy here again.",
+ "policy_date": "2026-12-30",
+ "langs": {
+  "en": {
+   "name": "Mika's Mysteries: Kids Story",
+   "footer": "A detective storybook that talks! Kids listen, find clues and solve it solo.",
+   "privacy": {
+    "title": "Privacy Policy",
+    "updated": "Last updated",
+    "contactAsk": "Questions? Write to us:",
+    "paragraphs": [
+     "Mika's Mysteries: Kids Story, by DigiDaga Apps, is made for children ages 4–7, and we collect no data about them or you.",
+     "No personal information: we do not collect names, email addresses, accounts, photos, voice recordings, location, contacts or device identifiers. We have no server that the app sends information to.",
+     "No microphone: Mika asks questions out loud, and children answer with a tap. The app never listens or records, and it does not use the camera, location or contacts.",
+     "No ads and no tracking: the app contains no advertising and no analytics. There is no chat, there are no outside links, and there is no way to contact other people.",
+     "Saved on your device: solved mysteries, where your child stopped, the language, the sound setting and a note of the seasons you bought. We cannot see any of it. If backup is turned on in your device's settings, Android may keep a copy in your own Google account. Deleting the app removes what is saved on the device.",
+     "When the app goes online: only to Google Play, to check prices and which seasons you bought, to make a purchase, and to download Mika's voice for the seasons you own. The free mysteries work without internet, and so do your seasons once their voices are downloaded.",
+     "Google Play: Google handles purchases and downloads, and may process technical data for them under Google's own privacy policy. We never see or store your payment details.",
+     "Grown-ups' gate: purchases and settings are behind a gate for grown-ups, so children do not reach them by accident.",
+     "Keeping and deleting data: we hold no data about you or your child, so there is nothing for us to delete. If you email us, we use your address only to answer you, and we delete the messages if you ask.",
+     "Changes: if this policy changes, the new version will be published here with a new date."
+    ]
+   }
+  },
+  "he": {
+   "name": "התעלומות של מיקה: סיפור לילדים",
+   "footer": "ספר בלשים שמדבר עם הילדים: מקשיבים, מוצאים רמזים ופותרים לבד.",
+   "privacy": {
+    "title": "מדיניות פרטיות",
+    "updated": "עודכן לאחרונה",
+    "contactAsk": "שאלות? כתבו לנו:",
+    "paragraphs": [
+     "התעלומות של מיקה: סיפור לילדים, מבית DigiDaga Apps, נועד לילדים בגילאי 4–7, ואיננו אוספים שום מידע עליהם או עליכם.",
+     "אין מידע אישי: איננו אוספים שמות, כתובות דוא״ל, חשבונות, תמונות, הקלטות קול, מיקום, אנשי קשר או מזהי מכשיר. אין לנו שרת שהאפליקציה שולחת אליו מידע.",
+     "בלי מיקרופון: מיקה שואלת שאלות בקול, והילדים עונים בנגיעה. האפליקציה אף פעם לא מקשיבה ולא מקליטה, והיא לא משתמשת במצלמה, במיקום או באנשי הקשר.",
+     "אין פרסומות ואין מעקב: באפליקציה אין פרסומות ואין ניתוח נתונים. אין צ׳אט, אין קישורים החוצה ואין דרך ליצור קשר עם אנשים אחרים.",
+     "נשמר במכשיר שלכם: התעלומות שנפתרו, המקום שבו הילדים עצרו, השפה, הגדרת הצליל ורישום של העונות שקניתם. איננו יכולים לראות דבר מכל זה. אם הגיבוי מופעל בהגדרות המכשיר, ייתכן ש־Android ישמור עותק בחשבון Google שלכם. מחיקת האפליקציה מוחקת את מה ששמור במכשיר.",
+     "מתי האפליקציה מתחברת לאינטרנט: רק אל Google Play, כדי לבדוק מחירים ואילו עונות קניתם, לבצע רכישה ולהוריד את הקול של מיקה לעונות שברשותכם. התעלומות החינמיות עובדות בלי אינטרנט, וכך גם העונות שלכם אחרי שהקול שלהן ירד.",
+     "‏Google Play: החברה Google מטפלת ברכישות ובהורדות, וייתכן שתעבד לשם כך מידע טכני לפי מדיניות הפרטיות שלה. איננו רואים ואיננו שומרים פרטי תשלום.",
+     "שער להורים: הרכישות וההגדרות נמצאות מאחורי שער למבוגרים, כדי שילדים לא יגיעו אליהן בטעות.",
+     "שמירה ומחיקה של מידע: איננו מחזיקים מידע עליכם או על הילדים, ולכן אין לנו מה למחוק. אם כתבתם לנו דוא״ל, נשתמש בכתובת רק כדי לענות לכם, ונמחק את ההודעות אם תבקשו.",
+     "שינויים: אם המדיניות תשתנה, הגרסה החדשה תפורסם כאן עם תאריך חדש."
+    ]
+   }
+  },
+  "es": {
+   "name": "Los misterios de Mika: cuentos",
+   "footer": "Cuento de detectives que habla: escuchar, buscar pistas y resolver misterios.",
+   "privacy": {
+    "title": "Política de privacidad",
+    "updated": "Última actualización",
+    "contactAsk": "¿Preguntas? Escríbenos:",
+    "paragraphs": [
+     "Los misterios de Mika: cuentos, de DigiDaga Apps, está hecho para niños de 4 a 7 años, y no recopilamos ningún dato sobre ellos ni sobre ti.",
+     "Sin datos personales: no recopilamos nombres, correos electrónicos, cuentas, fotos, grabaciones de voz, ubicación, contactos ni identificadores del dispositivo. No tenemos ningún servidor al que la app envíe información.",
+     "Sin micrófono: Mika hace preguntas en voz alta y los niños responden con un toque. La app nunca escucha ni graba, y no usa la cámara, la ubicación ni los contactos.",
+     "Sin anuncios ni rastreo: la app no contiene publicidad ni analíticas. No hay chat, ni enlaces externos, ni forma de contactar con otras personas.",
+     "Guardado en tu dispositivo: los misterios resueltos, el punto donde se quedó el juego, el idioma, el ajuste de sonido y un registro de las temporadas compradas. No podemos ver nada de esto. Si la copia de seguridad está activada en los ajustes del dispositivo, Android puede guardar una copia en tu propia cuenta de Google. Al borrar la app se elimina lo guardado en el dispositivo.",
+     "Cuándo se conecta la app: solo a Google Play, para consultar los precios y las temporadas compradas, hacer una compra y descargar la voz de Mika de tus temporadas. Los misterios gratuitos funcionan sin internet, y tus temporadas también, una vez descargadas sus voces.",
+     "Google Play: Google gestiona las compras y las descargas, y puede tratar datos técnicos para ello según su propia política de privacidad. Nunca vemos ni guardamos tus datos de pago.",
+     "Control para adultos: las compras y los ajustes están detrás de un control para adultos, para que los niños no lleguen a ellos por accidente.",
+     "Conservación y eliminación de datos: no tenemos datos sobre ti ni sobre tus hijos, así que no hay nada que debamos borrar. Si nos escribes un correo, usamos tu dirección solo para responderte y borramos los mensajes si lo pides.",
+     "Cambios: si esta política cambia, la nueva versión se publicará aquí con una fecha nueva."
+    ]
+   }
+  },
+  "fr": {
+   "name": "Les Mystères de Mika : contes",
+   "footer": "Un livre de détective qui parle : écouter, chercher les indices et résoudre.",
+   "privacy": {
+    "title": "Politique de confidentialité",
+    "updated": "Dernière mise à jour",
+    "contactAsk": "Des questions ? Écrivez-nous :",
+    "paragraphs": [
+     "Les Mystères de Mika : contes, de DigiDaga Apps, est conçu pour les enfants de 4 à 7 ans, et nous ne collectons aucune donnée sur eux ni sur vous.",
+     "Aucune donnée personnelle : nous ne collectons ni noms, ni adresses e-mail, ni comptes, ni photos, ni enregistrements vocaux, ni localisation, ni contacts, ni identifiants de l’appareil. Nous n’avons aucun serveur auquel l’application envoie des informations.",
+     "Pas de micro : Mika pose ses questions à voix haute, et les enfants répondent en touchant l’écran. L’application n’écoute et n’enregistre jamais, et elle n’utilise ni l’appareil photo, ni la localisation, ni les contacts.",
+     "Ni publicité ni pistage : l’application ne contient ni publicité ni outil d’analyse. Il n’y a pas de messagerie, pas de liens externes et aucun moyen de contacter d’autres personnes.",
+     "Enregistré sur votre appareil : les mystères résolus, l’endroit où la partie s’est arrêtée, la langue, le réglage du son et la liste des saisons achetées. Nous ne voyons rien de tout cela. Si la sauvegarde est activée dans les réglages de l’appareil, Android peut en garder une copie dans votre propre compte Google. Supprimer l’application efface ce qui est enregistré sur l’appareil.",
+     "Quand l’application se connecte : uniquement à Google Play, pour vérifier les prix et les saisons achetées, effectuer un achat et télécharger la voix de Mika pour vos saisons. Les mystères gratuits fonctionnent sans internet, et vos saisons aussi, une fois leurs voix téléchargées.",
+     "Google Play : Google gère les achats et les téléchargements, et peut traiter pour cela des données techniques selon ses propres règles de confidentialité. Nous ne voyons ni ne conservons vos données de paiement.",
+     "Contrôle pour adultes : les achats et les réglages sont protégés par un contrôle réservé aux adultes, pour que les enfants n’y accèdent pas par accident.",
+     "Conservation et suppression des données : nous ne détenons aucune donnée sur vous ni sur votre enfant, nous n’avons donc rien à supprimer. Si vous nous écrivez, nous utilisons votre adresse uniquement pour vous répondre, et nous supprimons les messages sur demande.",
+     "Modifications : si cette politique change, la nouvelle version sera publiée ici avec une nouvelle date."
+    ]
+   }
+  },
+  "de": {
+   "name": "Mikas Rätsel: Kindergeschichte",
+   "footer": "Das Detektivbuch, das spricht: zuhören, Spuren finden und Rätsel selbst lösen.",
+   "privacy": {
+    "title": "Datenschutzerklärung",
+    "updated": "Zuletzt aktualisiert",
+    "contactAsk": "Fragen? Schreiben Sie uns:",
+    "paragraphs": [
+     "Mikas Rätsel: Kindergeschichte von DigiDaga Apps ist für Kinder von 4 bis 7 Jahren gemacht. Wir erfassen keine Daten über sie oder über Sie.",
+     "Keine persönlichen Daten: Wir erfassen keine Namen, E-Mail-Adressen, Konten, Fotos, Sprachaufnahmen, Standorte, Kontakte oder Gerätekennungen. Wir haben keinen Server, an den die App Informationen sendet.",
+     "Kein Mikrofon: Mika stellt ihre Fragen laut, und Kinder antworten durch Antippen. Die App hört nie zu und nimmt nichts auf. Sie nutzt weder Kamera noch Standort oder Kontakte.",
+     "Keine Werbung, kein Tracking: Die App enthält keine Werbung und keine Analysen. Es gibt keinen Chat, keine Links nach außen und keine Möglichkeit, andere Personen zu kontaktieren.",
+     "Auf Ihrem Gerät gespeichert: gelöste Rätsel, die Stelle, an der das Spiel unterbrochen wurde, die Sprache, die Toneinstellung und ein Vermerk über gekaufte Staffeln. Wir können nichts davon sehen. Ist die Sicherung in den Geräteeinstellungen aktiviert, kann Android eine Kopie in Ihrem eigenen Google-Konto ablegen. Beim Löschen der App wird entfernt, was auf dem Gerät gespeichert ist.",
+     "Wann die App online geht: nur zu Google Play, um Preise und gekaufte Staffeln abzufragen, einen Kauf auszuführen und Mikas Stimme für Ihre Staffeln herunterzuladen. Die kostenlosen Rätsel funktionieren ohne Internet, ebenso Ihre Staffeln, sobald die Stimmen geladen sind.",
+     "Google Play: Google wickelt Käufe und Downloads ab und kann dafür technische Daten nach seiner eigenen Datenschutzerklärung verarbeiten. Wir sehen und speichern keine Zahlungsdaten.",
+     "Elternsperre: Käufe und Einstellungen liegen hinter einer Sperre für Erwachsene, damit Kinder sie nicht versehentlich erreichen.",
+     "Speicherung und Löschung: Wir besitzen keine Daten über Sie oder Ihr Kind und haben daher nichts zu löschen. Wenn Sie uns eine E-Mail schreiben, nutzen wir Ihre Adresse nur für die Antwort und löschen die Nachrichten auf Wunsch.",
+     "Änderungen: Ändert sich diese Erklärung, wird die neue Fassung hier mit neuem Datum veröffentlicht."
+    ]
+   }
+  },
+  "pt": {
+   "name": "Os Mistérios da Mika: história",
+   "footer": "Um livro de detetive que fala: ouvir, achar pistas e resolver os mistérios.",
+   "privacy": {
+    "title": "Política de Privacidade",
+    "updated": "Última atualização",
+    "contactAsk": "Dúvidas? Escreva para nós:",
+    "paragraphs": [
+     "Os Mistérios da Mika: história, da DigiDaga Apps, foi feito para crianças de 4 a 7 anos, e não coletamos nenhum dado sobre elas nem sobre você.",
+     "Nenhum dado pessoal: não coletamos nomes, e-mails, contas, fotos, gravações de voz, localização, contatos nem identificadores do aparelho. Não temos nenhum servidor para o qual o app envie informações.",
+     "Sem microfone: a Mika faz perguntas em voz alta, e as crianças respondem com um toque. O app nunca escuta nem grava, e não usa câmera, localização nem contatos.",
+     "Sem anúncios e sem rastreamento: o app não tem publicidade nem ferramentas de análise. Não há chat, links externos nem forma de contatar outras pessoas.",
+     "Salvo no seu aparelho: os mistérios resolvidos, o ponto em que o jogo parou, o idioma, a configuração de som e um registro das temporadas compradas. Não podemos ver nada disso. Se o backup estiver ativado nas configurações do aparelho, o Android pode guardar uma cópia na sua própria conta do Google. Apagar o app remove o que está salvo no aparelho.",
+     "Quando o app se conecta: somente ao Google Play, para consultar preços e as temporadas compradas, fazer uma compra e baixar a voz da Mika das suas temporadas. Os mistérios grátis funcionam sem internet, e as suas temporadas também, depois que as vozes são baixadas.",
+     "Google Play: o Google cuida das compras e dos downloads, e pode tratar dados técnicos para isso segundo a própria política de privacidade. Nunca vemos nem guardamos seus dados de pagamento.",
+     "Controle para adultos: as compras e as configurações ficam atrás de um controle para adultos, para que as crianças não cheguem a elas sem querer.",
+     "Guarda e exclusão de dados: não temos dados sobre você nem sobre a criança, então não há nada para apagarmos. Se você nos enviar um e-mail, usamos seu endereço só para responder e apagamos as mensagens se você pedir.",
+     "Alterações: se esta política mudar, a nova versão será publicada aqui com uma nova data."
+    ]
+   }
+  },
+  "it": {
+   "name": "I misteri di Mika: racconti",
+   "footer": "Il libro da detective che parla: ascoltare, trovare indizi e risolvere misteri.",
+   "privacy": {
+    "title": "Informativa sulla privacy",
+    "updated": "Ultimo aggiornamento",
+    "contactAsk": "Domande? Scrivici:",
+    "paragraphs": [
+     "I misteri di Mika: racconti, di DigiDaga Apps, è fatto per bambini dai 4 ai 7 anni, e non raccogliamo alcun dato su di loro o su di te.",
+     "Nessun dato personale: non raccogliamo nomi, indirizzi email, account, foto, registrazioni vocali, posizione, contatti o identificativi del dispositivo. Non abbiamo alcun server a cui l’app invii informazioni.",
+     "Niente microfono: Mika fa le domande ad alta voce e i bambini rispondono con un tocco. L’app non ascolta e non registra mai, e non usa fotocamera, posizione o contatti.",
+     "Niente pubblicità né tracciamento: l’app non contiene pubblicità né strumenti di analisi. Non ci sono chat, link esterni o modi per contattare altre persone.",
+     "Salvato sul tuo dispositivo: i misteri risolti, il punto in cui il gioco si è fermato, la lingua, l’impostazione dell’audio e una nota delle stagioni acquistate. Non possiamo vedere nulla di tutto questo. Se il backup è attivo nelle impostazioni del dispositivo, Android può conservarne una copia nel tuo account Google. Eliminando l’app si cancella ciò che è salvato sul dispositivo.",
+     "Quando l’app si collega: solo a Google Play, per controllare i prezzi e le stagioni acquistate, fare un acquisto e scaricare la voce di Mika per le tue stagioni. I misteri gratuiti funzionano senza internet, e anche le tue stagioni, una volta scaricate le voci.",
+     "Google Play: Google gestisce gli acquisti e i download, e può trattare dati tecnici a questo scopo secondo la propria informativa sulla privacy. Non vediamo né conserviamo i tuoi dati di pagamento.",
+     "Controllo per adulti: gli acquisti e le impostazioni sono protetti da un controllo per adulti, così i bambini non ci arrivano per sbaglio.",
+     "Conservazione ed eliminazione dei dati: non abbiamo dati su di te o su tuo figlio o tua figlia, quindi non c’è nulla da cancellare. Se ci scrivi un’email, usiamo il tuo indirizzo solo per risponderti e cancelliamo i messaggi se lo chiedi.",
+     "Modifiche: se questa informativa cambia, la nuova versione sarà pubblicata qui con una nuova data."
+    ]
+   }
+  }
+ }
+}
