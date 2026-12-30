@@ -1,5 +1,5 @@
 {
- "_note": "Mika's Mysteries texts for mikas-mysteries/privacy.html: privacy from the game repo's docs/privacy/privacy_policy.json, name and footer line from store-assets/store_copy.json (play_title, short). Edit them in the game repo (tools/privacy_page.py, tools/store_copy.py), then copy here again.",
+ "_note": "Mika's Mysteries texts for mikas-mysteries/privacy.html: privacy from the game repo's docs/privacy/privacy_policy.json, name and footer line from store-assets/store_copy.json (play_title, short, full: tagline, lead and sections of the overview page), screenshot captions from tools/make_store_shots.py CAPTIONS, film ids from store-assets/youtube_urls.json. Edit them in the game repo (tools/privacy_page.py, tools/store_copy.py), then copy here again.",
  "policy_date": "2026-12-30",
  "langs": {
   "en": {
@@ -21,6 +21,86 @@
      "Keeping and deleting data: we hold no data about you or your child, so there is nothing for us to delete. If you email us, we use your address only to answer you, and we delete the messages if you ask.",
      "Changes: if this policy changes, the new version will be published here with a new date."
     ]
+   },
+   "website": {
+    "tagline": "No reading needed! Mika tells the story, asks the questions, and your child solves the mystery.",
+    "lead": "Mika is a tiny hedgehog detective in the village of Sunny Hill. She sees the little things on the ground, but not the whole picture. So she needs a partner with big eyes: your child! Together they look, listen, find the clues and work out what really happened.",
+    "sections": [
+     {
+      "h": "A STORYBOOK THAT TALKS",
+      "bullets": true,
+      "items": [
+       "Every line is read aloud in a warm, friendly voice, even the answer cards",
+       "Mika asks, and your child answers with a tap. The game never uses the microphone",
+       "Made for ages 4–7, so children who can't read yet can play on their own"
+      ]
+     },
+     {
+      "h": "LOOK, LISTEN, THINK",
+      "bullets": true,
+      "items": [
+       "🔍 Find clues in hand-painted storybook scenes",
+       "👂 Listen closely: who made that sound?",
+       "🐾 Follow footprints, brush away sand and snow, look through the magnifier",
+       "🧩 Put clues together, spot patterns and shadows, and answer the Detective Question",
+       "⭐ Win a Detective Star for every mystery and meet 19 friends in the album"
+      ]
+     },
+     {
+      "h": "ONE SHORT MYSTERY BEFORE BED",
+      "bullets": false,
+      "items": [
+       "Each season mystery has about 6 minutes of story, a cozy length for bedtime, a car trip or a quiet afternoon. Clues are found at your child's own pace."
+      ]
+     },
+     {
+      "h": "A LITTLE LIFE LESSON EVERY TIME",
+      "bullets": false,
+      "items": [
+       "There are no villains in Sunny Hill, only friends who made a mistake, felt shy or needed help. Every mystery ends with one small idea to talk about together, like \"Lonely friend? Ask them to play!\""
+      ]
+     },
+     {
+      "h": "KIND BY DESIGN",
+      "bullets": true,
+      "items": [
+       "No timers, no losing, no scary moments. A wrong tap gets a friendly hint",
+       "No ads, no accounts, no tracking",
+       "Purchases and settings sit behind a grown-ups' gate",
+       "Plays offline. The voices of a season you buy download once, then work without internet"
+      ]
+     },
+     {
+      "h": "CLEAR PRICING FOR PARENTS",
+      "bullets": true,
+      "items": [
+       "2 full mysteries are free, with the Meet Mika story",
+       "12 more mysteries come in 4 seasons: Summer, Autumn, Winter and Spring",
+       "Buy one season or all four together. One-time purchase, no subscription"
+      ]
+     },
+     {
+      "h": "7 LANGUAGES, ALL FULLY VOICED",
+      "bullets": false,
+      "items": [
+       "English, Hebrew, Spanish, French, German, Italian and Portuguese. Switch at any time in the parents' settings."
+      ]
+     }
+    ],
+    "shotAlt": [
+     "No Reading Needed – Mika tells the story, your child solves it",
+     "Mika Asks, Kids Answer – Talking picture cards: just tap",
+     "Listen Closely… – Every sound can be a clue",
+     "Sharp Eyes Find Tiny Clues – Magnify, brush away, follow the trail",
+     "Mika Needs a Partner – She is tiny, so your child is her big eyes",
+     "One Short Mystery Before Bed – About 6 minutes of story in each",
+     "A Little Life Lesson Every Time – Something to talk about together",
+     "No Ads. Plays Offline. – Calm, kind and safe for ages 4–7"
+    ]
+   },
+   "video": {
+    "id": "O1JRtaHbeBE",
+    "uploaded": "2026-12-30T17:52:51"
    }
   },
   "he": {
@@ -42,6 +122,86 @@
      "שמירה ומחיקה של מידע: איננו מחזיקים מידע עליכם או על הילדים, ולכן אין לנו מה למחוק. אם כתבתם לנו דוא״ל, נשתמש בכתובת רק כדי לענות לכם, ונמחק את ההודעות אם תבקשו.",
      "שינויים: אם המדיניות תשתנה, הגרסה החדשה תפורסם כאן עם תאריך חדש."
     ]
+   },
+   "website": {
+    "tagline": "לא צריך לדעת לקרוא! מיקה מספרת את הסיפור, שואלת את השאלות, והילדים פותרים את התעלומה.",
+    "lead": "מיקה היא קיפודה בלשית קטנטנה מהכפר גבעת השמש. היא רואה את הדברים הקטנים שעל הקרקע, אבל לא את התמונה כולה. לכן היא צריכה שותפים עם עיניים גדולות: הילדים שלכם! יחד מסתכלים, מקשיבים, מוצאים רמזים ומגלים מה באמת קרה.",
+    "sections": [
+     {
+      "h": "ספר סיפורים שמדבר",
+      "bullets": true,
+      "items": [
+       "כל משפט מוקרא בקול חם וידידותי, גם כרטיסי התשובות",
+       "מיקה שואלת, והילדים עונים בנגיעה. המשחק לא משתמש במיקרופון",
+       "מתאים לגילאי ⁦4–7⁩, כך שגם מי שעוד לא קורא יכול לשחק לבד"
+      ]
+     },
+     {
+      "h": "מסתכלים, מקשיבים, חושבים",
+      "bullets": true,
+      "items": [
+       "🔍 מוצאים רמזים בציורים מאוירים כמו בספר",
+       "👂 מקשיבים היטב: מי השמיע את הקול הזה?",
+       "🐾 עוקבים אחרי עקבות, מנקים חול ושלג ומסתכלים בזכוכית מגדלת",
+       "🧩 מחברים רמזים, מזהים דוגמאות וצללים ועונים על שאלת הבלש",
+       "⭐ מקבלים כוכב בלש על כל תעלומה ומכירים ⁦19⁩ חברים באלבום"
+      ]
+     },
+     {
+      "h": "תעלומה קצרה לפני השינה",
+      "bullets": false,
+      "items": [
+       "בכל תעלומה מהעונות יש כ־⁦6⁩ דקות של סיפור: אורך נעים לשעת השינה, לנסיעה או לאחר צהריים שקט. את הרמזים מחפשים בקצב של הילדים."
+      ]
+     },
+     {
+      "h": "בכל תעלומה, משהו קטן לחיים",
+      "bullets": false,
+      "items": [
+       "בגבעת השמש אין רעים. יש רק חברים שטעו, התביישו או היו צריכים עזרה. כל תעלומה מסתיימת ברעיון קטן שנעים לדבר עליו יחד, כמו \"חבר בודד? הזמינו אותו לשחק!\""
+      ]
+     },
+     {
+      "h": "רגוע ונעים",
+      "bullets": true,
+      "items": [
+       "בלי שעון, בלי הפסדים ובלי רגעים מפחידים. על נגיעה לא נכונה מקבלים רמז ידידותי",
+       "בלי פרסומות, בלי חשבונות ובלי מעקב",
+       "רכישות והגדרות נמצאות מאחורי שער להורים",
+       "עובד בלי אינטרנט. הקולות של עונה שקניתם יורדים פעם אחת, ואז פועלים גם בלי חיבור"
+      ]
+     },
+     {
+      "h": "מחיר ברור להורים",
+      "bullets": true,
+      "items": [
+       "⁦2⁩ תעלומות מלאות בחינם, יחד עם הסיפור \"הכירו את מיקה\"",
+       "עוד ⁦12⁩ תעלומות ב־⁦4⁩ עונות: קיץ, סתיו, חורף ואביב",
+       "קונים עונה אחת או את כל הארבע יחד. רכישה חד־פעמית, בלי מנוי"
+      ]
+     },
+     {
+      "h": "⁦7⁩ שפות, כולן מדובבות במלואן",
+      "bullets": false,
+      "items": [
+       "עברית, אנגלית, ספרדית, צרפתית, גרמנית, איטלקית ופורטוגזית. מחליפים שפה בכל רגע בהגדרות ההורים."
+      ]
+     }
+    ],
+    "shotAlt": [
+     "לא צריך לדעת לקרוא – מיקה מספרת, והילדים פותרים",
+     "מיקה שואלת, הילדים עונים – כרטיסי תמונה מדברים: פשוט נוגעים",
+     "מקשיבים היטב… – כל צליל יכול להיות רמז",
+     "עיניים חדות מוצאות רמזים – מגדילים, מנקים ועוקבים אחרי השביל",
+     "מיקה מחפשת שותפים – היא קטנטונת וצריכה עיניים גדולות",
+     "תעלומה קצרה לפני השינה – כ־⁦6⁩ דקות של סיפור בכל אחת",
+     "בכל תעלומה, משהו קטן לחיים – ונושא טוב לשיחה משותפת",
+     "בלי פרסומות, גם בלי אינטרנט – רגוע, נעים ובטוח לגילאי ⁦4–7⁩"
+    ]
+   },
+   "video": {
+    "id": "BlhIH9ABJeY",
+    "uploaded": "2026-12-30T17:53:15"
    }
   },
   "es": {
@@ -63,6 +223,86 @@
      "Conservación y eliminación de datos: no tenemos datos sobre ti ni sobre tus hijos, así que no hay nada que debamos borrar. Si nos escribes un correo, usamos tu dirección solo para responderte y borramos los mensajes si lo pides.",
      "Cambios: si esta política cambia, la nueva versión se publicará aquí con una fecha nueva."
     ]
+   },
+   "website": {
+    "tagline": "¡No hace falta saber leer! Mika cuenta la historia, hace las preguntas y los niños resuelven el misterio.",
+    "lead": "Mika es una pequeña eriza detective del pueblo de Colina Soleada. Ve las cosas pequeñas del suelo, pero no la imagen completa. Por eso necesita a alguien con ojos grandes: ¡tu peque! Juntos miran, escuchan, encuentran pistas y descubren qué pasó de verdad.",
+    "sections": [
+     {
+      "h": "UN CUENTO QUE HABLA",
+      "bullets": true,
+      "items": [
+       "Cada frase se lee en voz alta con una voz cálida, también las tarjetas de respuesta",
+       "Mika pregunta y se responde con un toque. El juego nunca usa el micrófono",
+       "Para edades de 4 a 7 años: se puede jugar sin ayuda antes de saber leer"
+      ]
+     },
+     {
+      "h": "MIRAR, ESCUCHAR, PENSAR",
+      "bullets": true,
+      "items": [
+       "🔍 Buscar pistas en escenas ilustradas como las de un cuento",
+       "👂 Escuchar con atención: ¿quién hizo ese sonido?",
+       "🐾 Seguir huellas, apartar arena y nieve y mirar con la lupa",
+       "🧩 Unir pistas, reconocer dibujos y sombras y responder la pregunta detective",
+       "⭐ Ganar una estrella por cada misterio y conocer a 19 amigos en el álbum"
+      ]
+     },
+     {
+      "h": "UN MISTERIO CORTO ANTES DE DORMIR",
+      "bullets": false,
+      "items": [
+       "Cada misterio de temporada tiene unos 6 minutos de historia: ideal para la hora de dormir, un viaje en coche o una tarde tranquila. Las pistas se buscan sin prisa."
+      ]
+     },
+     {
+      "h": "UNA PEQUEÑA LECCIÓN CADA VEZ",
+      "bullets": false,
+      "items": [
+       "En Colina Soleada no hay villanos, solo amigos que se equivocaron, sintieron vergüenza o necesitaban ayuda. Cada misterio termina con una idea sencilla para hablar en familia."
+      ]
+     },
+     {
+      "h": "HECHO CON CARIÑO",
+      "bullets": true,
+      "items": [
+       "Sin tiempo límite, sin perder y sin sustos. Un toque equivocado recibe una pista amable",
+       "Sin anuncios, sin cuentas y sin seguimiento",
+       "Las compras y los ajustes están detrás de un control para adultos",
+       "Funciona sin conexión. Las voces de cada temporada comprada se descargan una sola vez"
+      ]
+     },
+     {
+      "h": "PRECIO CLARO PARA LAS FAMILIAS",
+      "bullets": true,
+      "items": [
+       "2 misterios completos gratis, con la historia para conocer a Mika",
+       "12 misterios más en 4 temporadas: verano, otoño, invierno y primavera",
+       "Compra una temporada o las cuatro juntas. Pago único, sin suscripción"
+      ]
+     },
+     {
+      "h": "7 IDIOMAS CON VOZ COMPLETA",
+      "bullets": false,
+      "items": [
+       "Español, inglés, hebreo, francés, alemán, italiano y portugués. Cambia de idioma cuando quieras en los ajustes para padres."
+      ]
+     }
+    ],
+    "shotAlt": [
+     "No hace falta saber leer – Mika cuenta y los niños resuelven",
+     "Mika pregunta, los niños responden – Tarjetas que hablan: solo hay que tocar",
+     "Escuchar con atención… – Cada sonido puede ser una pista",
+     "Ojos atentos, pistas diminutas – Con lupa, limpiando y siguiendo el rastro",
+     "Mika necesita ayuda – Es pequeñita y le hacen falta ojos grandes",
+     "Un misterio corto antes de dormir – Unos 6 minutos de historia en cada uno",
+     "Una pequeña lección cada vez – Y un buen tema para hablar en familia",
+     "Sin anuncios y sin internet – Tranquilo y seguro, de 4 a 7 años"
+    ]
+   },
+   "video": {
+    "id": "5HKTVe3_sWY",
+    "uploaded": "2026-12-30T17:54:02"
    }
   },
   "fr": {
@@ -84,6 +324,86 @@
      "Conservation et suppression des données : nous ne détenons aucune donnée sur vous ni sur votre enfant, nous n’avons donc rien à supprimer. Si vous nous écrivez, nous utilisons votre adresse uniquement pour vous répondre, et nous supprimons les messages sur demande.",
      "Modifications : si cette politique change, la nouvelle version sera publiée ici avec une nouvelle date."
     ]
+   },
+   "website": {
+    "tagline": "Pas besoin de savoir lire ! Mika raconte l'histoire, pose les questions, et votre enfant résout le mystère.",
+    "lead": "Mika est une toute petite hérissonne détective du village de la Colline Ensoleillée. Elle voit les petites choses au sol, mais pas l'image entière. Elle a donc besoin de quelqu'un avec de grands yeux : votre enfant ! Ensemble, ils regardent, écoutent, trouvent les indices et découvrent ce qui s'est vraiment passé.",
+    "sections": [
+     {
+      "h": "UN LIVRE QUI PARLE",
+      "bullets": true,
+      "items": [
+       "Chaque phrase est lue par une voix douce et chaleureuse, même les cartes-réponses",
+       "Mika demande, on répond d'un simple toucher. Le jeu n'utilise jamais le micro",
+       "Pour les 4–7 ans : on peut jouer en autonomie avant de savoir lire"
+      ]
+     },
+     {
+      "h": "REGARDER, ÉCOUTER, RÉFLÉCHIR",
+      "bullets": true,
+      "items": [
+       "🔍 Trouver des indices dans des scènes illustrées comme dans un album",
+       "👂 Bien écouter : qui a fait ce bruit ?",
+       "🐾 Suivre des traces, balayer le sable et la neige, regarder à la loupe",
+       "🧩 Relier les indices, reconnaître motifs et ombres, répondre à la question du détective",
+       "⭐ Gagner une étoile à chaque mystère et rencontrer 19 amis dans l'album"
+      ]
+     },
+     {
+      "h": "UN PETIT MYSTÈRE AVANT DE DORMIR",
+      "bullets": false,
+      "items": [
+       "Chaque mystère de saison contient environ 6 minutes d'histoire : parfait pour le soir, un trajet en voiture ou un après-midi calme. On cherche les indices à son rythme."
+      ]
+     },
+     {
+      "h": "UNE PETITE LEÇON DE VIE À CHAQUE FOIS",
+      "bullets": false,
+      "items": [
+       "À la Colline Ensoleillée, il n'y a pas de méchants, seulement des amis qui se sont trompés, qui étaient timides ou qui avaient besoin d'aide. Chaque mystère se termine par une idée simple à partager en famille."
+      ]
+     },
+     {
+      "h": "TOUT EN DOUCEUR",
+      "bullets": true,
+      "items": [
+       "Pas de chrono, pas de défaite, rien d'effrayant. Une erreur donne un indice gentil",
+       "Pas de publicité, pas de compte, pas de suivi",
+       "Les achats et les réglages sont derrière un contrôle parental",
+       "Fonctionne hors ligne. Les voix d'une saison achetée se téléchargent une seule fois"
+      ]
+     },
+     {
+      "h": "DES PRIX CLAIRS POUR LES PARENTS",
+      "bullets": true,
+      "items": [
+       "2 mystères complets gratuits, avec l'histoire pour rencontrer Mika",
+       "12 autres mystères en 4 saisons : été, automne, hiver et printemps",
+       "Une saison ou les quatre ensemble. Achat unique, sans abonnement"
+      ]
+     },
+     {
+      "h": "7 LANGUES, TOUTES ENTIÈREMENT PARLÉES",
+      "bullets": false,
+      "items": [
+       "Français, anglais, hébreu, espagnol, allemand, italien et portugais. Changez de langue à tout moment dans les réglages parents."
+      ]
+     }
+    ],
+    "shotAlt": [
+     "Pas besoin de savoir lire – Mika raconte, votre enfant résout",
+     "Mika demande, les enfants répondent – Des cartes qui parlent, à toucher",
+     "Bien écouter… – Chaque son peut être un indice",
+     "De bons yeux, de tout petits indices – On agrandit, on balaie, on suit la piste",
+     "Mika a besoin d’aide – Toute petite, elle cherche de grands yeux",
+     "Un petit mystère avant de dormir – Environ 6 minutes d’histoire chacun",
+     "Une petite leçon à chaque fois – Et de quoi discuter en famille",
+     "Sans pub, même hors ligne – Doux et rassurant, de 4 à 7 ans"
+    ]
+   },
+   "video": {
+    "id": "VD-mw7TGFZc",
+    "uploaded": "2026-12-30T17:54:22"
    }
   },
   "de": {
@@ -105,6 +425,86 @@
      "Speicherung und Löschung: Wir besitzen keine Daten über Sie oder Ihr Kind und haben daher nichts zu löschen. Wenn Sie uns eine E-Mail schreiben, nutzen wir Ihre Adresse nur für die Antwort und löschen die Nachrichten auf Wunsch.",
      "Änderungen: Ändert sich diese Erklärung, wird die neue Fassung hier mit neuem Datum veröffentlicht."
     ]
+   },
+   "website": {
+    "tagline": "Lesen ist nicht nötig! Mika erzählt die Geschichte, stellt die Fragen, und dein Kind löst das Rätsel.",
+    "lead": "Mika ist eine winzige Igel-Detektivin aus dem Dorf Sonnenhügel. Sie sieht die kleinen Dinge am Boden, aber nicht das ganze Bild. Darum braucht sie Hilfe von jemandem mit großen Augen: deinem Kind! Gemeinsam schauen sie, hören zu, finden Spuren und entdecken, was wirklich passiert ist.",
+    "sections": [
+     {
+      "h": "EIN BUCH, DAS SPRICHT",
+      "bullets": true,
+      "items": [
+       "Jeder Satz wird mit warmer, freundlicher Stimme vorgelesen, auch die Antwortkarten",
+       "Mika fragt, geantwortet wird durch Antippen. Das Spiel nutzt nie das Mikrofon",
+       "Für 4 bis 7 Jahre: Selbst spielen geht auch vor dem Lesenlernen"
+      ]
+     },
+     {
+      "h": "SCHAUEN, HÖREN, DENKEN",
+      "bullets": true,
+      "items": [
+       "🔍 Spuren in Szenen finden, die wie im Bilderbuch gemalt sind",
+       "👂 Genau hinhören: Wer hat das Geräusch gemacht?",
+       "🐾 Fußspuren folgen, Sand und Schnee wegwischen, durch die Lupe schauen",
+       "🧩 Hinweise verbinden, Muster und Schatten erkennen, die Detektivfrage beantworten",
+       "⭐ Für jedes Rätsel einen Stern gewinnen und 19 Freunde im Album kennenlernen"
+      ]
+     },
+     {
+      "h": "EIN KURZES RÄTSEL VOR DEM SCHLAFENGEHEN",
+      "bullets": false,
+      "items": [
+       "Jedes Staffel-Rätsel hat etwa 6 Minuten Geschichte: passend für den Abend, die Autofahrt oder einen ruhigen Nachmittag. Gesucht wird im eigenen Tempo."
+      ]
+     },
+     {
+      "h": "JEDES MAL EIN KLEINER GEDANKE FÜRS LEBEN",
+      "bullets": false,
+      "items": [
+       "Im Dorf Sonnenhügel gibt es keine Bösewichte, nur Freunde, die einen Fehler gemacht haben, schüchtern waren oder Hilfe brauchten. Jedes Rätsel endet mit einer einfachen Idee zum gemeinsamen Reden."
+      ]
+     },
+     {
+      "h": "RUHIG UND FREUNDLICH",
+      "bullets": true,
+      "items": [
+       "Keine Uhr, kein Verlieren, nichts Gruseliges. Bei einem falschen Tipp hilft ein netter Hinweis",
+       "Keine Werbung, keine Konten, kein Tracking",
+       "Käufe und Einstellungen liegen hinter einer Elternsperre",
+       "Spielt offline. Die Stimmen einer gekauften Staffel werden nur einmal geladen"
+      ]
+     },
+     {
+      "h": "KLARE PREISE FÜR ELTERN",
+      "bullets": true,
+      "items": [
+       "2 vollständige Rätsel sind kostenlos, dazu die Geschichte „Lerne Mika kennen“",
+       "12 weitere Rätsel in 4 Staffeln: Sommer, Herbst, Winter und Frühling",
+       "Eine Staffel oder alle vier zusammen. Einmaliger Kauf, kein Abo"
+      ]
+     },
+     {
+      "h": "7 SPRACHEN, ALLE KOMPLETT GESPROCHEN",
+      "bullets": false,
+      "items": [
+       "Deutsch, Englisch, Hebräisch, Spanisch, Französisch, Italienisch und Portugiesisch. Die Sprache lässt sich jederzeit in den Elterneinstellungen wechseln."
+      ]
+     }
+    ],
+    "shotAlt": [
+     "Lesen ist nicht nötig – Mika erzählt, dein Kind löst das Rätsel",
+     "Mika fragt, Kinder antworten – Sprechende Bildkarten: einfach antippen",
+     "Genau hinhören… – Jedes Geräusch kann ein Hinweis sein",
+     "Scharfe Augen finden Spuren – Vergrößern, freiwischen, der Spur folgen",
+     "Mika braucht Hilfe – Sie ist winzig und sucht große Augen",
+     "Ein kurzes Rätsel vor dem Schlafen – Mit je etwa 6 Minuten Geschichte",
+     "Jedes Mal etwas fürs Leben – Und etwas zum gemeinsamen Reden",
+     "Keine Werbung. Auch offline. – Ruhig, freundlich, sicher: 4–7 Jahre"
+    ]
+   },
+   "video": {
+    "id": "_-ZCZLF33hk",
+    "uploaded": "2026-12-30T17:54:42"
    }
   },
   "pt": {
@@ -126,6 +526,86 @@
      "Guarda e exclusão de dados: não temos dados sobre você nem sobre a criança, então não há nada para apagarmos. Se você nos enviar um e-mail, usamos seu endereço só para responder e apagamos as mensagens se você pedir.",
      "Alterações: se esta política mudar, a nova versão será publicada aqui com uma nova data."
     ]
+   },
+   "website": {
+    "tagline": "Não precisa saber ler! A Mika conta a história, faz as perguntas, e a criança resolve o mistério.",
+    "lead": "A Mika é uma ouriça detetive bem pequenina da Vila Colina do Sol. Ela vê as coisinhas no chão, mas não a imagem inteira. Por isso precisa de alguém com olhos grandes: a criança! Juntas, elas olham, escutam, acham as pistas e descobrem o que aconteceu de verdade.",
+    "sections": [
+     {
+      "h": "UM LIVRO QUE FALA",
+      "bullets": true,
+      "items": [
+       "Cada frase é lida por uma voz calorosa e amiga, até os cartões de resposta",
+       "A Mika pergunta e a resposta é um toque. O jogo nunca usa o microfone",
+       "Para 4 a 7 anos: dá para jogar com autonomia antes de aprender a ler"
+      ]
+     },
+     {
+      "h": "OLHAR, OUVIR, PENSAR",
+      "bullets": true,
+      "items": [
+       "🔍 Achar pistas em cenas ilustradas como as de um livro",
+       "👂 Ouvir com atenção: quem fez esse som?",
+       "🐾 Seguir pegadas, limpar areia e neve, olhar com a lupa",
+       "🧩 Juntar pistas, reconhecer padrões e sombras e responder à pergunta de detetive",
+       "⭐ Ganhar uma estrela em cada mistério e conhecer 19 amigos no álbum"
+      ]
+     },
+     {
+      "h": "UM MISTÉRIO CURTINHO ANTES DE DORMIR",
+      "bullets": false,
+      "items": [
+       "Cada mistério das temporadas tem cerca de 6 minutos de história: ótimo para a hora de dormir, uma viagem de carro ou uma tarde tranquila. As pistas são procuradas sem pressa."
+      ]
+     },
+     {
+      "h": "UMA PEQUENA LIÇÃO DE CADA VEZ",
+      "bullets": false,
+      "items": [
+       "Na Vila Colina do Sol não há vilões, só amigos que erraram, ficaram com vergonha ou precisavam de ajuda. Cada mistério termina com uma ideia simples para conversar em família."
+      ]
+     },
+     {
+      "h": "FEITO COM CARINHO",
+      "bullets": true,
+      "items": [
+       "Sem tempo limite, sem derrotas e sem sustos. Um toque errado recebe uma dica gentil",
+       "Sem anúncios, sem contas e sem rastreamento",
+       "Compras e configurações ficam atrás de um controle para adultos",
+       "Funciona offline. As vozes de uma temporada comprada são baixadas uma única vez"
+      ]
+     },
+     {
+      "h": "PREÇO CLARO PARA AS FAMÍLIAS",
+      "bullets": true,
+      "items": [
+       "2 mistérios completos grátis, com a história para conhecer a Mika",
+       "Mais 12 mistérios em 4 temporadas: verão, outono, inverno e primavera",
+       "Compre uma temporada ou as quatro juntas. Compra única, sem assinatura"
+      ]
+     },
+     {
+      "h": "7 IDIOMAS, TODOS COM VOZ COMPLETA",
+      "bullets": false,
+      "items": [
+       "Português, inglês, hebraico, espanhol, francês, alemão e italiano. Troque de idioma quando quiser nas configurações dos pais."
+      ]
+     }
+    ],
+    "shotAlt": [
+     "Não precisa saber ler – A Mika conta, a criança resolve",
+     "A Mika pergunta, a criança responde – Cartões que falam: é só tocar",
+     "Ouvir com atenção… – Cada som pode ser uma pista",
+     "Olhos atentos, pistas pequeninas – Com lupa, limpando e seguindo a trilha",
+     "A Mika precisa de ajuda – Ela é pequenina e procura olhos grandes",
+     "Um mistério antes de dormir – Cerca de 6 minutos de história em cada",
+     "Uma pequena lição de cada vez – E um bom assunto para a família",
+     "Sem anúncios e sem internet – Calmo e seguro, dos 4 aos 7 anos"
+    ]
+   },
+   "video": {
+    "id": "Vln88aFeJ-w",
+    "uploaded": "2026-12-30T17:55:21"
    }
   },
   "it": {
@@ -147,6 +627,86 @@
      "Conservazione ed eliminazione dei dati: non abbiamo dati su di te o su tuo figlio o tua figlia, quindi non c’è nulla da cancellare. Se ci scrivi un’email, usiamo il tuo indirizzo solo per risponderti e cancelliamo i messaggi se lo chiedi.",
      "Modifiche: se questa informativa cambia, la nuova versione sarà pubblicata qui con una nuova data."
     ]
+   },
+   "website": {
+    "tagline": "Non serve saper leggere! Mika racconta la storia, fa le domande e i bambini risolvono il mistero.",
+    "lead": "Mika è una minuscola riccia detective del villaggio di Collina del Sole. Vede le piccole cose per terra, ma non l'immagine intera. Per questo ha bisogno di qualcuno con gli occhi grandi: i vostri bambini! Insieme guardano, ascoltano, trovano gli indizi e scoprono che cosa è successo davvero.",
+    "sections": [
+     {
+      "h": "UN LIBRO CHE PARLA",
+      "bullets": true,
+      "items": [
+       "Ogni frase è letta da una voce calda e gentile, anche le carte delle risposte",
+       "Mika chiede e si risponde con un tocco. Il gioco non usa mai il microfono",
+       "Per i 4–7 anni: si può giocare in autonomia anche prima di saper leggere"
+      ]
+     },
+     {
+      "h": "GUARDARE, ASCOLTARE, PENSARE",
+      "bullets": true,
+      "items": [
+       "🔍 Trovare indizi in scene illustrate come in un libro",
+       "👂 Ascoltare bene: chi ha fatto quel suono?",
+       "🐾 Seguire le impronte, spazzare via sabbia e neve, guardare con la lente",
+       "🧩 Unire gli indizi, riconoscere motivi e ombre, rispondere alla domanda da detective",
+       "⭐ Vincere una stella per ogni mistero e conoscere 19 amici nell'album"
+      ]
+     },
+     {
+      "h": "UN BREVE MISTERO PRIMA DELLA NANNA",
+      "bullets": false,
+      "items": [
+       "Ogni mistero di stagione ha circa 6 minuti di storia: perfetto per la sera, un viaggio in auto o un pomeriggio tranquillo. Gli indizi si cercano senza fretta."
+      ]
+     },
+     {
+      "h": "OGNI VOLTA UNA PICCOLA LEZIONE",
+      "bullets": false,
+      "items": [
+       "A Collina del Sole non ci sono cattivi, solo amici che hanno sbagliato, erano timidi o avevano bisogno di aiuto. Ogni mistero finisce con un'idea semplice di cui parlare insieme."
+      ]
+     },
+     {
+      "h": "GENTILE E TRANQUILLO",
+      "bullets": true,
+      "items": [
+       "Niente tempo limite, niente sconfitte, niente paura. Un tocco sbagliato riceve un indizio gentile",
+       "Niente pubblicità, niente account, niente tracciamento",
+       "Acquisti e impostazioni sono dietro un controllo per adulti",
+       "Funziona offline. Le voci di una stagione acquistata si scaricano una sola volta"
+      ]
+     },
+     {
+      "h": "PREZZI CHIARI PER I GENITORI",
+      "bullets": true,
+      "items": [
+       "2 misteri completi gratis, con la storia per conoscere Mika",
+       "Altri 12 misteri in 4 stagioni: estate, autunno, inverno e primavera",
+       "Una stagione o tutte e quattro insieme. Acquisto unico, nessun abbonamento"
+      ]
+     },
+     {
+      "h": "7 LINGUE, TUTTE CON VOCE COMPLETA",
+      "bullets": false,
+      "items": [
+       "Italiano, inglese, ebraico, spagnolo, francese, tedesco e portoghese. Si cambia lingua quando si vuole nelle impostazioni per i genitori."
+      ]
+     }
+    ],
+    "shotAlt": [
+     "Non serve saper leggere – Mika racconta, i bambini risolvono",
+     "Mika chiede, i bambini rispondono – Carte che parlano: basta un tocco",
+     "Ascoltare bene… – Ogni suono può essere un indizio",
+     "Occhi attenti, indizi piccolissimi – Con la lente, spazzando, seguendo la pista",
+     "Mika ha bisogno di aiuto – È piccolina e cerca occhi grandi",
+     "Un breve mistero prima della nanna – Circa 6 minuti di storia ciascuno",
+     "Ogni volta una piccola lezione – E qualcosa di cui parlare insieme",
+     "Niente pubblicità, anche offline – Tranquillo e sicuro, dai 4 ai 7 anni"
+    ]
+   },
+   "video": {
+    "id": "Bc7u20OqQBQ",
+    "uploaded": "2026-12-30T17:55:01"
    }
   }
  }

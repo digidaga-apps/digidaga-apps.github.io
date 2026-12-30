@@ -1,3 +1,4 @@
+import { MK, MK_PLAY_LIVE } from './mikas.mjs';
 import { WO, WO_CARD, WO_PLAY_LIVE } from './wiggleout.mjs';
 // The studio home page (index.html), 7 languages, and the app list.
 // To add an app: add one entry to APPS (folder, icon, name, category + blurb per language) and give it its own folder
@@ -36,6 +37,13 @@ export const APPS = [
     nameL: Object.fromEntries(Object.entries(WO).map(([k, w]) => [k, w.name])),
     live: WO_PLAY_LIVE,   // flip with WO_PLAY_LIVE in wiggleout.mjs once the Play listing is public
     category: WO_CARD.category, blurb: WO_CARD.blurb,
+  },
+  {
+    slug: 'mikas-mysteries', icon: 'mikas-mysteries/img/icon-256.png', name: "Mika's Mysteries",
+    nameL: Object.fromEntries(Object.entries(MK).map(([k, c]) => [k, c.name])),
+    live: MK_PLAY_LIVE,   // flip MK_PLAY_LIVE in mikas.mjs on launch day
+    category: {"en": "Education · Kids 4–7", "he": "חינוך · ילדים 4–7", "es": "Educación · Niños de 4 a 7", "de": "Lernen · Kinder 4–7", "fr": "Éducation · Enfants de 4 à 7 ans", "pt": "Educação · Crianças de 4 a 7", "it": "Istruzione · Bambini 4–7"},
+    blurb: Object.fromEntries(Object.entries(MK).map(([k, c]) => [k, c.footer])),   // the approved Play short description
   },
 ];
 

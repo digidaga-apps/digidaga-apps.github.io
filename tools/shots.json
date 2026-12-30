@@ -148,5 +148,80 @@
     "Narrato in 7 lingue – Niente pubblicità · Funziona offline"
    ]
   }
+ },
+ "mikas-mysteries": {
+  "count": 8,
+  "alt": {
+   "en": [
+    "No Reading Needed – Mika tells the story, your child solves it",
+    "Mika Asks, Kids Answer – Talking picture cards: just tap",
+    "Listen Closely… – Every sound can be a clue",
+    "Sharp Eyes Find Tiny Clues – Magnify, brush away, follow the trail",
+    "Mika Needs a Partner – She is tiny, so your child is her big eyes",
+    "One Short Mystery Before Bed – About 6 minutes of story in each",
+    "A Little Life Lesson Every Time – Something to talk about together",
+    "No Ads. Plays Offline. – Calm, kind and safe for ages 4–7"
+   ],
+   "he": [
+    "לא צריך לדעת לקרוא – מיקה מספרת, והילדים פותרים",
+    "מיקה שואלת, הילדים עונים – כרטיסי תמונה מדברים: פשוט נוגעים",
+    "מקשיבים היטב… – כל צליל יכול להיות רמז",
+    "עיניים חדות מוצאות רמזים – מגדילים, מנקים ועוקבים אחרי השביל",
+    "מיקה מחפשת שותפים – היא קטנטונת וצריכה עיניים גדולות",
+    "תעלומה קצרה לפני השינה – כ־⁦6⁩ דקות של סיפור בכל אחת",
+    "בכל תעלומה, משהו קטן לחיים – ונושא טוב לשיחה משותפת",
+    "בלי פרסומות, גם בלי אינטרנט – רגוע, נעים ובטוח לגילאי ⁦4–7⁩"
+   ],
+   "es": [
+    "No hace falta saber leer – Mika cuenta y los niños resuelven",
+    "Mika pregunta, los niños responden – Tarjetas que hablan: solo hay que tocar",
+    "Escuchar con atención… – Cada sonido puede ser una pista",
+    "Ojos atentos, pistas diminutas – Con lupa, limpiando y siguiendo el rastro",
+    "Mika necesita ayuda – Es pequeñita y le hacen falta ojos grandes",
+    "Un misterio corto antes de dormir – Unos 6 minutos de historia en cada uno",
+    "Una pequeña lección cada vez – Y un buen tema para hablar en familia",
+    "Sin anuncios y sin internet – Tranquilo y seguro, de 4 a 7 años"
+   ],
+   "fr": [
+    "Pas besoin de savoir lire – Mika raconte, votre enfant résout",
+    "Mika demande, les enfants répondent – Des cartes qui parlent, à toucher",
+    "Bien écouter… – Chaque son peut être un indice",
+    "De bons yeux, de tout petits indices – On agrandit, on balaie, on suit la piste",
+    "Mika a besoin d’aide – Toute petite, elle cherche de grands yeux",
+    "Un petit mystère avant de dormir – Environ 6 minutes d’histoire chacun",
+    "Une petite leçon à chaque fois – Et de quoi discuter en famille",
+    "Sans pub, même hors ligne – Doux et rassurant, de 4 à 7 ans"
+   ],
+   "de": [
+    "Lesen ist nicht nötig – Mika erzählt, dein Kind löst das Rätsel",
+    "Mika fragt, Kinder antworten – Sprechende Bildkarten: einfach antippen",
+    "Genau hinhören… – Jedes Geräusch kann ein Hinweis sein",
+    "Scharfe Augen finden Spuren – Vergrößern, freiwischen, der Spur folgen",
+    "Mika braucht Hilfe – Sie ist winzig und sucht große Augen",
+    "Ein kurzes Rätsel vor dem Schlafen – Mit je etwa 6 Minuten Geschichte",
+    "Jedes Mal etwas fürs Leben – Und etwas zum gemeinsamen Reden",
+    "Keine Werbung. Auch offline. – Ruhig, freundlich, sicher: 4–7 Jahre"
+   ],
+   "pt": [
+    "Não precisa saber ler – A Mika conta, a criança resolve",
+    "A Mika pergunta, a criança responde – Cartões que falam: é só tocar",
+    "Ouvir com atenção… – Cada som pode ser uma pista",
+    "Olhos atentos, pistas pequeninas – Com lupa, limpando e seguindo a trilha",
+    "A Mika precisa de ajuda – Ela é pequenina e procura olhos grandes",
+    "Um mistério antes de dormir – Cerca de 6 minutos de história em cada",
+    "Uma pequena lição de cada vez – E um bom assunto para a família",
+    "Sem anúncios e sem internet – Calmo e seguro, dos 4 aos 7 anos"
+   ],
+   "it": [
+    "Non serve saper leggere – Mika racconta, i bambini risolvono",
+    "Mika chiede, i bambini rispondono – Carte che parlano: basta un tocco",
+    "Ascoltare bene… – Ogni suono può essere un indizio",
+    "Occhi attenti, indizi piccolissimi – Con la lente, spazzando, seguendo la pista",
+    "Mika ha bisogno di aiuto – È piccolina e cerca occhi grandi",
+    "Un breve mistero prima della nanna – Circa 6 minuti di storia ciascuno",
+    "Ogni volta una piccola lezione – E qualcosa di cui parlare insieme",
+    "Niente pubblicità, anche offline – Tranquillo e sicuro, dai 4 ai 7 anni"
+   ]
+  }
  }
 }
