@@ -36,6 +36,8 @@ const shotUrls = (slug, code) => [1, 2, 3].map((n) => `https://digidaga-apps.git
 const SITE = 'https://digidaga-apps.github.io';
 // Google Search Console ownership check: only the studio root (index.html) needs it.
 const GOOGLE_VERIFY = '_z3Pok1uV_3z_Iuw-fsvqXsyEW5w7mO15_mXhzZbYLs';
+// Pinterest claimed website (1 Jan 2027): the same root page.
+const PINTEREST_VERIFY = 'bf91dda1b997a6991e4a421e9ee3888b';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, code) => s.replace(/\{(\w+)\}/g, (_, k) => { const v = APPSTR[code][k]; if (v == null) throw new Error(`${code}: no app string ${k}`); return v; });
 const playUrl = (code) => `${PLAY_URL}&hl=${PLAY_HL[code]}`;
@@ -456,7 +458,7 @@ for (const P of PAGES) {
 <title>${esc(m.title)}</title>
 <meta name="description" content="${esc(m.desc)}">
 <meta name="keywords" content="${esc(P.app === COLORSPELL ? csKeywords(P.key, code) : P.app === WIGGLE ? woKeywords(P.key, code) : P.app === MIKA ? mkKeywords(P.key, code) : keywords(P.key, code))}">
-${P.studio && code === 'en' ? `<meta name="google-site-verification" content="${GOOGLE_VERIFY}" />\n` : ''}<link rel="canonical" href="${url}">
+${P.studio && code === 'en' ? `<meta name="google-site-verification" content="${GOOGLE_VERIFY}" />\n<meta name="p:domain_verify" content="${PINTEREST_VERIFY}"/>\n` : ''}<link rel="canonical" href="${url}">
 ${alts}
 <meta property="og:type" content="${P.article ? 'article' : 'website'}">
 <meta property="og:site_name" content="${STUDIO}">
