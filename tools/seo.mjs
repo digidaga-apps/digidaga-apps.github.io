@@ -31,6 +31,7 @@ const GUIDE_KW = { en: 'parent guide, screen time, learning through play', he: '
 export function keywords(page, code) {
   const base = ['DigiDaga Apps'];
   if (page === 'home') return [...base, 'Cryptex Vault', ...STUDIO_KW[code]].join(', ');
+  if (page === 'studio-privacy') return [...base, PRIVACY_KW[code], ...STUDIO_KW[code].slice(0, 2)].join(', ');
   const app = ['Cryptex Vault', ...base];
   if (page === 'privacy') return [...app, PRIVACY_KW[code]].join(', ');
   if (page === 'support') return [...app, SUPPORT_KW[code]].join(', ');

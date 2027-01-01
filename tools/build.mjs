@@ -19,6 +19,7 @@ import { PREFIX, OG_LOCALE, HREFLANG, keywords } from './seo.mjs';
 import { CS, CS_PLAY_LIVE, CS_PLAY_URL } from './colorspell.mjs';
 import { WO, WO_PLAY_LIVE, WO_PLAY_URL, WO_VIDEO, WO_VIDEO_UPLOADED } from './wiggleout.mjs';
 import { MK, MK_PLAY_LIVE, MK_PLAY_URL, MK_VIDEO } from './mikas.mjs';
+import { SP, SP_DATE } from './studio_privacy.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const APPSTR = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/app_strings.json'), 'utf8'));
@@ -74,7 +75,7 @@ const langButtons = (label, code, file) => `<nav class="langs" aria-label="${esc
 function studioHeader(st, code, file) {
   return `<header class="top"><div class="wrap top-in">
   <a class="brand" href="index.html"><span class="logo" aria-hidden="true">D</span><span>${STUDIO}</span></a>
-  <nav class="nav"><a href="index.html" aria-current="page">${esc(st.nav.home)}</a><a href="#apps">${esc(st.nav.apps)}</a><a href="#contact">${esc(st.nav.contact)}</a></nav>
+  <nav class="nav"><a href="index.html"${file === 'index.html' ? ' aria-current="page"' : ''}>${esc(st.nav.home)}</a><a href="${file === 'index.html' ? '' : 'index.html'}#apps">${esc(st.nav.apps)}</a><a href="${file === 'index.html' ? '' : 'index.html'}#contact">${esc(st.nav.contact)}</a></nav>
   ${langButtons(T[code].nav.lang, code, file)}
 </div></header>`;
 }
@@ -88,9 +89,9 @@ function appHeader(t, st, page, code, file, A = CRYPTEX) {
 </div></header>`;
 }
 const ytLink = `<a href="${esc(YT_CHANNEL)}" rel="noopener">YouTube</a>`;
-const studioFooter = (st) => `<footer class="foot"><div class="wrap">
+const studioFooter = (st, code) => `<footer class="foot"><div class="wrap">
   <p>${esc(st.footer)}</p>
-  <p>${mail} · ${ytLink}</p>
+  <p><a href="privacy.html">${esc(SP[code](spNames(code)).footerLink)}</a> · ${mail} · ${ytLink}</p>
   <p class="small">© 2026 ${STUDIO}</p>
 </div></footer>`;
 const appFooter = (t, st, A = CRYPTEX) => `<footer class="foot"><div class="wrap">
@@ -151,6 +152,26 @@ function privacyBody(t, code) {
   <p class="small">${esc(p.updated)} ${esc(UPDATED[code])}</p>
   <div class="summary"><h2>${esc(p.summaryH)}</h2><ul>${p.summary.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p>${mail}</p></div>
   ${p.s.map(([h, ps], i) => `<section><h2>${i + 1}. ${esc(h)}</h2>${ps.map((x, j) => `<p>${esc(x)}${i === p.s.length - 1 && j === ps.length - 1 ? mail : ''}</p>`).join('')}</section>`).join('\n  ')}
+</div></main>`;
+}
+
+// The studio-wide privacy policy (privacy.html at the root; texts in tools/studio_privacy.mjs). Its "This website"
+// paragraph is the Cryptex policy's, so the two pages never disagree about the site.
+function spNames(code) {
+  const nm = (slug) => { const a = APPS.find((x) => x.slug === slug); return (a.nameL && a.nameL[code]) || a.name; };
+  return { cx: 'Cryptex Vault', cs: nm('color-and-spell'), mk: nm('mikas-mysteries').split(':')[0].trim(), wo: 'Wiggle Out' };
+}
+function studioPrivacyBody(code) {
+  const p = SP[code](spNames(code));
+  const site = T[code].privacy.s.find(([, x]) => x.join(' ').includes('youtube-nocookie'))[1].join(' ');
+  const apps = APPS.map((a) => `<li><a href="${a.slug}/privacy.html">${esc((a.nameL && a.nameL[code]) || a.name)}</a></li>`).join('');
+  return `<main class="doc"><div class="wrap narrow">
+  <h1>${esc(p.h1)}</h1>
+  <p class="sub">${esc(p.sub)}</p>
+  <p class="small">${esc(p.updated)} ${esc(SP_DATE[code])}</p>
+  <div class="summary"><h2>${esc(p.summaryH)}</h2><ul>${p.summary.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p>${mail}</p></div>
+  <section><h2>${esc(p.appsH)}</h2><p>${esc(p.appsIntro)}</p><ul>${apps}</ul></section>
+  ${p.s.map(([h, ps], i) => `<section><h2>${i + 1}. ${esc(h)}</h2>${ps.map((x, j) => `<p>${esc(x === '{site}' ? site : x)}${i === p.s.length - 1 && j === ps.length - 1 ? mail : ''}</p>`).join('')}</section>`).join('\n  ')}
 </div></main>`;
 }
 
@@ -325,6 +346,8 @@ function woSupportBody(t, code) {
 
 const PAGES = [
   { file: 'index.html', key: 'home', studio: true, body: (t, st, code) => homeBody(st, code), meta: (t, st) => st },
+  { file: 'privacy.html', key: 'studio-privacy', studio: true, body: (t, st, code) => studioPrivacyBody(code),
+    meta: (t) => SP[t.code](spNames(t.code)) },
   { file: 'cryptex-vault/index.html', key: 'app', page: 'overview', body: (t, st, code) => appBody(t, code), meta: (t) => t.app },
   { file: 'cryptex-vault/privacy.html', key: 'privacy', page: 'privacy', body: (t, st, code) => privacyBody(t, code), meta: (t) => t.privacy },
   { file: 'cryptex-vault/support.html', key: 'support', page: 'support', body: (t, st, code) => supportBody(t, code), meta: (t) => t.support },
@@ -423,7 +446,7 @@ function graph(P, code, m) {
     ? { ...page, about: { '@id': WO_ID }, mainEntity: { '@id': WO_ID } } : { ...page, about: { '@id': WO_ID } }];
   if (P.app === COLORSPELL) return [org, website(code), csApp(code), ...(P.key === 'app' && csVideoOn ? [csVideo(code)] : []), P.key === 'app'
     ? { ...page, about: { '@id': CS_ID }, mainEntity: { '@id': CS_ID } } : { ...page, about: { '@id': CS_ID } }];
-  if (P.key === 'home') return [org, website(code), { ...page, about: { '@id': ORG_ID } }];
+  if (P.key === 'home' || P.key === 'studio-privacy') return [org, website(code), { ...page, about: { '@id': ORG_ID } }];
   if (P.key === 'app') return [org, website(code), app(code), video(code), { ...page, about: { '@id': APP_ID }, mainEntity: { '@id': APP_ID } }];
   if (P.article) return [org, website(code), app(code), { '@type': 'Article', '@id': `${url}#article`, headline: m.h1, description: m.desc, url,
     inLanguage: lang, image: `${SITE}/cryptex-vault/img/og-${code}.jpg`, datePublished: '2026-11-29', author: { '@id': ORG_ID },
@@ -458,7 +481,7 @@ for (const P of PAGES) {
 <title>${esc(m.title)}</title>
 <meta name="description" content="${esc(m.desc)}">
 <meta name="keywords" content="${esc(P.app === COLORSPELL ? csKeywords(P.key, code) : P.app === WIGGLE ? woKeywords(P.key, code) : P.app === MIKA ? mkKeywords(P.key, code) : keywords(P.key, code))}">
-${P.studio && code === 'en' ? `<meta name="google-site-verification" content="${GOOGLE_VERIFY}" />\n<meta name="p:domain_verify" content="${PINTEREST_VERIFY}"/>\n` : ''}<link rel="canonical" href="${url}">
+${P.file === 'index.html' && code === 'en' ? `<meta name="google-site-verification" content="${GOOGLE_VERIFY}" />\n<meta name="p:domain_verify" content="${PINTEREST_VERIFY}"/>\n` : ''}<link rel="canonical" href="${url}">
 ${alts}
 <meta property="og:type" content="${P.article ? 'article' : 'website'}">
 <meta property="og:site_name" content="${STUDIO}">
@@ -482,7 +505,7 @@ ${LANGS.filter((x) => x.code !== code).map((x) => `<meta property="og:locale:alt
 <div class="lang-block" data-lang="${code}">
 ${P.studio ? studioHeader(st, code, P.file) : appHeader(t, st, P.page, code, P.file, P.app)}
 ${P.body(t, st, code)}
-${P.studio ? studioFooter(st) : appFooter(t, st, P.app)}
+${P.studio ? studioFooter(st, code) : appFooter(t, st, P.app)}
 </div>
 </body>
 </html>
