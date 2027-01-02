@@ -446,7 +446,9 @@ function graph(P, code, m) {
     ? { ...page, about: { '@id': WO_ID }, mainEntity: { '@id': WO_ID } } : { ...page, about: { '@id': WO_ID } }];
   if (P.app === COLORSPELL) return [org, website(code), csApp(code), ...(P.key === 'app' && csVideoOn ? [csVideo(code)] : []), P.key === 'app'
     ? { ...page, about: { '@id': CS_ID }, mainEntity: { '@id': CS_ID } } : { ...page, about: { '@id': CS_ID } }];
-  if (P.key === 'home' || P.key === 'studio-privacy') return [org, website(code), { ...page, about: { '@id': ORG_ID } }];
+  // the studio's own description (STUDIO_T desc) on the home page's Organization; other pages keep the short one
+  if (P.key === 'home') return [{ ...org, description: STUDIO_T[code].desc }, website(code), { ...page, about: { '@id': ORG_ID } }];
+  if (P.key === 'studio-privacy') return [org, website(code), { ...page, about: { '@id': ORG_ID } }];
   if (P.key === 'app') return [org, website(code), app(code), video(code), { ...page, about: { '@id': APP_ID }, mainEntity: { '@id': APP_ID } }];
   if (P.article) return [org, website(code), app(code), { '@type': 'Article', '@id': `${url}#article`, headline: m.h1, description: m.desc, url,
     inLanguage: lang, image: `${SITE}/cryptex-vault/img/og-${code}.jpg`, datePublished: '2026-11-29', author: { '@id': ORG_ID },

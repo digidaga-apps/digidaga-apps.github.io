@@ -15,14 +15,14 @@ const APP_KW = {
   pt: ['jogos infantis', 'jogos educativos', 'quebra-cabeça infantil', 'alfabetização', 'aprender a ler', 'ABC', 'letras', 'matemática para crianças', 'contar', 'educação infantil', 'cores e formas', 'lógica', 'jogo sem anúncios', 'jogo offline'],
   it: ['giochi per bambini', 'giochi educativi', 'puzzle per bambini', 'imparare a leggere', 'alfabeto', 'lettere', 'matematica per bambini', 'contare', 'scuola dell’infanzia', 'prima elementare', 'colori e forme', 'logica', 'senza pubblicità', 'gioco offline'],
 };
-const STUDIO_KW = {
-  en: ['kids apps', 'educational apps', 'learning apps for kids', 'apps without ads', 'family apps'],
-  he: ['אפליקציות לילדים', 'אפליקציות חינוכיות', 'אפליקציות בלי פרסומות', 'אפליקציות למשפחה'],
-  es: ['apps para niños', 'apps educativas', 'apps sin anuncios', 'apps para familias'],
-  de: ['Apps für Kinder', 'Lern-Apps', 'Apps ohne Werbung', 'Familien-Apps'],
-  fr: ['applis pour enfants', 'applis éducatives', 'applis sans pub', 'applis pour la famille'],
-  pt: ['apps para crianças', 'apps educativos', 'apps sem anúncios', 'apps para a família'],
-  it: ['app per bambini', 'app educative', 'app senza pubblicità', 'app per la famiglia'],
+const STUDIO_KW = {   // the studio as a whole (kids + all ages + everyday apps); no-ads claims live on each kids app's pages
+  en: ['mobile games', 'puzzle games', 'everyday apps', 'educational apps for kids', 'brain games'],
+  he: ['משחקים לנייד', 'משחקי פאזל', 'אפליקציות ליומיום', 'אפליקציות חינוכיות לילדים', 'משחקי חשיבה'],
+  es: ['juegos para móvil', 'juegos de puzles', 'apps para el día a día', 'apps educativas para niños', 'juegos de lógica'],
+  de: ['Handyspiele', 'Puzzlespiele', 'Alltags-Apps', 'Lern-Apps für Kinder', 'Denkspiele'],
+  fr: ['jeux mobiles', 'jeux de réflexion', 'applis du quotidien', 'applis éducatives pour enfants', 'casse-têtes'],
+  pt: ['jogos para celular', 'jogos de quebra-cabeça', 'apps para o dia a dia', 'apps educativos para crianças', 'jogos de raciocínio'],
+  it: ['giochi per cellulare', 'giochi rompicapo', 'app per tutti i giorni', 'app educative per bambini', 'giochi di logica'],
 };
 const PRIVACY_KW = { en: 'privacy policy', he: 'מדיניות פרטיות', es: 'política de privacidad', de: 'Datenschutz', fr: 'politique de confidentialité', pt: 'política de privacidade', it: 'informativa sulla privacy' };
 const SUPPORT_KW = { en: 'help, support, FAQ', he: 'עזרה, תמיכה, שאלות נפוצות', es: 'ayuda, soporte, preguntas frecuentes', de: 'Hilfe, Support, FAQ', fr: 'aide, assistance, FAQ', pt: 'ajuda, suporte, perguntas frequentes', it: 'aiuto, assistenza, domande frequenti' };
